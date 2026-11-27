@@ -1,6 +1,12 @@
 services:
   web:
     image: ghcr.io/lzc452/vaultdock:${VAULTDOCK_VERSION:-release}
+    # 镜像未发布到 registry 时，`docker compose up -d --build` 会本地构建同一个 tag，
+    # 不需要改任何配置就能跑起来（构建需要能访问 Docker Hub 与 npm registry）。
+    build:
+      dockerfile: docker/Dockerfile
+      context: ..
+      target: aio
     restart: unless-stopped
     volumes:
       # By default, the data is stored in a docker volume called "data".

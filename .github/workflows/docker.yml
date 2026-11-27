@@ -34,7 +34,7 @@ jobs:
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
-          password: ${{ secrets.GHCR_GITHUB_PAT }}
+          password: ${{ github.token }}
 
       # Builds all the images in a single BuildKit session so that the stages
       # they share are only built once. Tags and caches are defined in the bake
@@ -63,20 +63,20 @@ jobs:
       matrix:
         include:
           - name: vaultdock-web
-            tags_latest: ghcr.io/hoarder-app/hoarder-web:latest,ghcr.io/lzc452/vaultdock-web:latest
-            tags_release: ghcr.io/hoarder-app/hoarder-web:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-web:${{ github.event.release.name }},ghcr.io/hoarder-app/hoarder-web:release,ghcr.io/lzc452/vaultdock-web:release
+            tags_latest: ghcr.io/lzc452/vaultdock-web:latest
+            tags_release: ghcr.io/lzc452/vaultdock-web:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-web:release
           - name: vaultdock-workers
-            tags_latest: ghcr.io/hoarder-app/hoarder-workers:latest,ghcr.io/lzc452/vaultdock-workers:latest
-            tags_release: ghcr.io/hoarder-app/hoarder-workers:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-workers:${{ github.event.release.name }},ghcr.io/hoarder-app/hoarder-workers:release,ghcr.io/lzc452/vaultdock-workers:release
+            tags_latest: ghcr.io/lzc452/vaultdock-workers:latest
+            tags_release: ghcr.io/lzc452/vaultdock-workers:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-workers:release
           - name: vaultdock-cli
-            tags_latest: ghcr.io/hoarder-app/hoarder-cli:latest,ghcr.io/lzc452/vaultdock-cli:latest
-            tags_release: ghcr.io/hoarder-app/hoarder-cli:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-cli:${{ github.event.release.name }},ghcr.io/hoarder-app/hoarder-cli:release,ghcr.io/lzc452/vaultdock-cli:release
+            tags_latest: ghcr.io/lzc452/vaultdock-cli:latest
+            tags_release: ghcr.io/lzc452/vaultdock-cli:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-cli:release
           - name: vaultdock-mcp
             tags_latest: ghcr.io/lzc452/vaultdock-mcp:latest
             tags_release: ghcr.io/lzc452/vaultdock-mcp:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock-mcp:release
           - name: vaultdock-aio
-            tags_latest: ghcr.io/hoarder-app/hoarder:latest,ghcr.io/lzc452/vaultdock:latest
-            tags_release: ghcr.io/hoarder-app/hoarder:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock:${{ github.event.release.name }},ghcr.io/hoarder-app/hoarder:release,ghcr.io/lzc452/vaultdock:release
+            tags_latest: ghcr.io/lzc452/vaultdock:latest
+            tags_release: ghcr.io/lzc452/vaultdock:${{ github.event.release.name }},ghcr.io/lzc452/vaultdock:release
     steps:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3.12.0
@@ -86,7 +86,7 @@ jobs:
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
-          password: ${{ secrets.GHCR_GITHUB_PAT }}
+          password: ${{ github.token }}
 
       - name: Create manifests for ${{ matrix.name }}
         env:

@@ -62,7 +62,7 @@ target "_common" {
 target "web" {
   inherits   = ["_common"]
   target     = "web"
-  tags       = tags(["ghcr.io/hoarder-app/hoarder-web", "ghcr.io/lzc452/vaultdock-web"])
+  tags       = tags(["ghcr.io/lzc452/vaultdock-web"])
   cache-from = cache_from("web")
   cache-to   = cache_to("web")
 }
@@ -70,7 +70,7 @@ target "web" {
 target "workers" {
   inherits   = ["_common"]
   target     = "workers"
-  tags       = tags(["ghcr.io/hoarder-app/hoarder-workers", "ghcr.io/lzc452/vaultdock-workers"])
+  tags       = tags(["ghcr.io/lzc452/vaultdock-workers"])
   cache-from = cache_from("workers")
   cache-to   = cache_to("workers")
 }
@@ -78,7 +78,7 @@ target "workers" {
 target "cli" {
   inherits   = ["_common"]
   target     = "cli"
-  tags       = tags(["ghcr.io/hoarder-app/hoarder-cli", "ghcr.io/lzc452/vaultdock-cli"])
+  tags       = tags(["ghcr.io/lzc452/vaultdock-cli"])
   cache-from = cache_from("cli")
   cache-to   = cache_to("cli")
 }
@@ -94,7 +94,7 @@ target "mcp" {
 target "aio" {
   inherits   = ["_common"]
   target     = "aio"
-  tags       = tags(["ghcr.io/hoarder-app/hoarder", "ghcr.io/lzc452/vaultdock"])
+  tags       = tags(["ghcr.io/lzc452/vaultdock"])
   cache-from = cache_from("aio")
   cache-to   = cache_to("aio")
 }

@@ -112,7 +112,7 @@ RUN (cd apps/mcp && pnpm build)
 
 ################# The All-in-one builder ##############
 FROM node:${NODE_VERSION}-slim AS aio_builder
-LABEL org.opencontainers.image.source="https://github.com/karakeep-app/karakeep"
+LABEL org.opencontainers.image.source="https://github.com/lzc452/personal_vault"
 WORKDIR /app
 
 # The runtime only needs node. The package managers bundled in the base image
@@ -268,7 +268,7 @@ ENV USING_LEGACY_SEPARATE_CONTAINERS=true
 
 ################# The cli ##############
 FROM node:${NODE_VERSION}-slim AS cli
-LABEL org.opencontainers.image.source="https://github.com/karakeep-app/karakeep"
+LABEL org.opencontainers.image.source="https://github.com/lzc452/personal_vault"
 WORKDIR /app
 
 # See aio_builder.
@@ -286,7 +286,7 @@ ENTRYPOINT ["node", "index.mjs"]
 
 ################# MCP server ##############
 FROM node:${NODE_VERSION}-slim AS mcp
-LABEL org.opencontainers.image.source="https://github.com/karakeep-app/karakeep"
+LABEL org.opencontainers.image.source="https://github.com/lzc452/personal_vault"
 WORKDIR /app
 
 # See aio_builder.

@@ -1,6 +1,7 @@
-# The web, web-remote and crawler services run the same aio image. BuildKit
-# reuses the layers, so building it for each of them is cheap.
+# The web, web-remote and crawler services run the same aio image, and they all
+# point at the same image name, so compose builds it once and reuses it.
 x-vaultdock: &vaultdock
+  image: ${VAULTDOCK_IMAGE:-vaultdock-aio:e2e}
   build:
     dockerfile: docker/Dockerfile
     context: ../../
