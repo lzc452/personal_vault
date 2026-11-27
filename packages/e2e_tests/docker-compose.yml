@@ -1,7 +1,6 @@
-# The web, web-remote and crawler services run the same aio image, and they all
-# point at the same image name, so compose builds it once and reuses it.
+# The web, web-remote and crawler services run the same aio image. BuildKit
+# reuses the layers, so building it for each of them is cheap.
 x-vaultdock: &vaultdock
-  image: ${VAULTDOCK_IMAGE:-vaultdock-aio:e2e}
   build:
     dockerfile: docker/Dockerfile
     context: ../../
@@ -18,6 +17,7 @@ x-vaultdock: &vaultdock
 services:
   web:
     <<: *vaultdock
+    image: ${VAULTDOCK_IMAGE:-vaultdock-aio:web-e2e}
     networks: [default, sites]
     ports:
       - "${VAULTDOCK_PORT:-3000}:3000"
@@ -44,6 +44,7 @@ services:
   # site or chrome itself: anything it fetched locally would fail.
   web-remote:
     <<: *vaultdock
+    image: ${VAULTDOCK_IMAGE:-vaultdock-aio:web-remote-e2e}
     ports:
       - "${VAULTDOCK_REMOTE_PORT:-3001}:3000"
     environment:
@@ -60,6 +61,7 @@ services:
   # assets are parsed are read here.
   sandbox:
     <<: *vaultdock
+    image: ${VAULTDOCK_IMAGE:-vaultdock-aio:sandbox-e2e}
     user: node
     working_dir: /app/apps/workers
     entrypoint: ["node", "dist/index.js"]
