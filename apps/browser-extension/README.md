@@ -14,8 +14,8 @@ pnpm ext:chrome                               # 构建 + 打包
 
 ```
 apps/browser-extension/release/
-├── VaultDock-Chrome-v1.2.14/       <- 开发者模式加载这个目录
-└── VaultDock-Chrome-v1.2.14.zip    <- 拷到别的机器上用
+├── VaultDock-Chrome-v1.3.0/       <- 开发者模式加载这个目录
+└── VaultDock-Chrome-v1.3.0.zip    <- 拷到别的机器上用
 ```
 
 加载步骤：
