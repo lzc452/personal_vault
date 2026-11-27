@@ -297,6 +297,15 @@ export default function SavePage() {
               <BookmarkPlus className="size-4" />
               Save bookmark
             </Button>
+            {/* 显式放弃的出口：原版只有提交按钮，关掉面板是唯一的中止方式 */}
+            <Button
+              type="button"
+              variant="outline"
+              className="w-full"
+              onClick={() => window.close()}
+            >
+              Cancel
+            </Button>
           </form>
         );
       }
