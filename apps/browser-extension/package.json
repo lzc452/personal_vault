@@ -11,7 +11,10 @@
     "lint": "oxlint --ignore-path=../../.gitignore .",
     "lint:fix": "oxlint --ignore-path=../../.gitignore . --fix",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "package:chrome": "node scripts/package-chrome.mjs",
+    "build:chrome": "tsc && vite build && node scripts/package-chrome.mjs",
+    "watch:chrome": "vite build --watch"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.14",
