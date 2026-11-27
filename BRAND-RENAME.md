@@ -223,19 +223,21 @@ docker compose up -d
 
 ### 7.3 e2e
 
-- 三个服务（web / web-remote / sandbox）现在共用同一个镜像名，compose 只构建一次
-- 支持 `VAULTDOCK_IMAGE` 复用已发布镜像，跳过构建：
+- 三个服务各自使用独立默认镜像名（共用同一个 tag 会让 `docker compose build web web-remote sandbox` 并发写同一个 tag，报 `already exists`）
+- 需要复用已发布镜像时指定 `VAULTDOCK_IMAGE`，三个服务会指向同一镜像，compose 直接复用、不再构建：
   ```bash
   cd packages/e2e_tests
-  VAULTDOCK_IMAGE=ghcr.io/lzc452/vaultdock:latest docker compose up -d
+  VAULTDOCK_IMAGE=ghcr.io/lzc452/vaultdock:latest docker compose up -d   # 注意：不要再加 build
   ```
-- 本机 Docker 不可用（Rancher 权限被拒），服务器能跑容器但访问不到 GitHub/npm，无法在本地或服务器构建测试栈，所以 e2e 由 GitHub Actions 的 `tests` job 执行。
+- 本机 Docker 不可用（Rancher 权限被拒），服务器访问不到 GitHub/npm，跑不了测试栈构建，所以 e2e 由 GitHub Actions 的 `tests` job 执行。
 
-**e2e 首轮结果（commit `build: publish VaultDock images...`）**：32 个测试文件 31 通过，1 个失败：
+**最终结果：CI 全绿，e2e `32/32` 测试文件通过（235s）。**
 
-```
-FAIL tests/workers/assetPreprocessing.test.ts > extracts a PDF's text and screenshots its first page
-AssertionError: expected 'Karakeep asset summarization end to…' to contain 'VaultDock asset summarization end to…'
-```
+过程中修掉两个问题：
 
-根因：`fixtures/test-with-text.pdf` 是二进制，被重命名脚本跳过，PDF 内嵌正文仍是 Karakeep；而测试断言已被替换成 VaultDock。**这正是"文案替换与二进制资产不同步"的典型问题**。已用最小合法 PDF 重新生成该 fixture（保持 `/Length` 与 xref 偏移正确），并用 pdfjs 验证抽取结果为 `VaultDock asset summarization end to end test document.`。
+| 问题 | 现象 | 根因 | 处理 |
+|---|---|---|---|
+| PDF fixture 未跟随改名 | `expected 'Karakeep asset summarization…' to contain 'VaultDock…'`（31/32 通过） | `fixtures/test-with-text.pdf` 是二进制，重命名脚本跳过；但测试断言已改 | 按原结构重新生成最小合法 PDF（`/Length`、xref 偏移全对），并用 pdfjs 验证抽取结果 |
+| e2e 三服务共用镜像名 | `image "docker.io/library/vaultdock-aio:e2e": already exists` | 三个服务并发构建同一个 tag | 改为每个服务独立默认 tag，`VAULTDOCK_IMAGE` 仍可统一覆盖 |
+
+> 第二个问题是我自己引入的，CI 直接拦下了——这也说明把 e2e 放进 CI 是有价值的：本地跑不了的东西，不能靠"看起来对"。
