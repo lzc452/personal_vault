@@ -85,7 +85,9 @@ export async function getPluginSettings() {
   const parsedSettings = zSettingsSchema.safeParse(
     (await STORAGE.get("settings")).settings,
   );
-  let settings = parsedSettings.success ? parsedSettings.data : DEFAULT_SETTINGS;
+  let settings = parsedSettings.success
+    ? parsedSettings.data
+    : DEFAULT_SETTINGS;
 
   // 幂等迁移：标记存在就跳过；只关掉 autoSave，不动其它字段。
   try {

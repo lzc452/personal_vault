@@ -25,7 +25,10 @@ import { dataUriToBuffer } from "data-uri-to-buffer";
 import type { MimeBuffer } from "data-uri-to-buffer";
 import { and, eq, sql } from "drizzle-orm";
 
-import type { AssetMetadata, ZCrawlLinkRequest } from "@vaultdock/shared-server";
+import type {
+  AssetMetadata,
+  ZCrawlLinkRequest,
+} from "@vaultdock/shared-server";
 import type { ZReaderViewReason } from "@vaultdock/shared/types/bookmarks";
 import { db } from "@vaultdock/db";
 import {

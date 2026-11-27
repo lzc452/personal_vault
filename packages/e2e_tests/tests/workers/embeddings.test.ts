@@ -24,7 +24,7 @@ describe("Embeddings Worker Tests", () => {
   beforeEach(async () => {
     apiKey = await createTestUser();
     client = createVaultDockClient({
-      baseUrl: `http://localhost:${karakeepPort}/api/v1/`,
+      baseUrl: `http://localhost:${vaultdockPort}/api/v1/`,
       headers: {
         "Content-Type": "application/json",
         authorization: `Bearer ${apiKey}`,

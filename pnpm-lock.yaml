@@ -25,7 +25,7 @@ pnpmfileChecksum: sha256-li5QSvbyxAAdY3nW3pVPsEA5oTvyakT0VRVO0VjFfhw=
 patchedDependencies:
   '@react-native-menu/menu@2.0.0': 6dd0aa63e24fcd6cbc3e458eb8dc7e82a2a9a2ba426b6ce9b9ecd84542ff600d
   expo-share-intent@9.0.0: 7a77009406d73f95d574ad39bece24ba765ae7cf262cf3e9767321e416b81f02
-  patchright-core@1.59.4: e9c5d33d907bd9189082dcc2d58060bbcbd1ec3d633715b0762970b0d8898f3a
+  patchright-core@1.59.4: 6cd9d5a11ed96f5c31a3fa6e53c0978938f7b11413b47f1131a7db58b166b956
   react-native-blob-util@0.21.2: af2bf8bc31749190e68d9ec920b4466ba11875e4a2443b275401bce60a0d72f7
   react-native@0.88.1: 491ba7dc2b54e34aae156987bef5916ac91c2440b53b0659f7504aea21f9f361
   react-tweet@3.2.2: d7b79c3ae412d8e700a8c176df42ee89112c9bdc91d2aad0ebb7d5b011b49993
@@ -55,15 +55,6 @@ importers:
 
   apps/browser-extension:
     dependencies:
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared
-      '@vaultdock/shared-react':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared-react
-      '@vaultdock/trpc':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/trpc
       '@radix-ui/react-dialog':
         specifier: ^1.1.14
         version: 1.1.14(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -97,6 +88,15 @@ importers:
       '@uidotdev/usehooks':
         specifier: ^2.4.1
         version: 2.4.1(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared
+      '@vaultdock/shared-react':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared-react
+      '@vaultdock/trpc':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/trpc
       class-variance-authority:
         specifier: ^0.7.0
         version: 0.7.0
@@ -137,12 +137,6 @@ importers:
       '@crxjs/vite-plugin':
         specifier: 3.0.0
         version: 3.0.0(supports-color@8.1.1)(vite@8.3.8(@types/node@24.10.3)(esbuild@0.28.2)(jiti@2.4.2)(sass@1.102.0)(terser@5.51.2)(tsx@4.23.13)(yaml@2.8.3))
-      '@vaultdock/tailwind-config':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/tailwind
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@types/chrome':
         specifier: ^0.0.260
         version: 0.0.260
@@ -152,6 +146,12 @@ importers:
       '@types/react-dom':
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.0)
+      '@vaultdock/tailwind-config':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/tailwind
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       '@vitejs/plugin-react-swc':
         specifier: ^4.3.3
         version: 4.3.3(@swc/helpers@0.5.23)(vite@8.3.8(@types/node@24.10.3)(esbuild@0.28.2)(jiti@2.4.2)(sass@1.102.0)(terser@5.51.2)(tsx@4.23.13)(yaml@2.8.3))
@@ -176,15 +176,6 @@ importers:
       '@commander-js/extra-typings':
         specifier: ^12.0.1
         version: 12.1.0(commander@12.1.0)
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared
-      '@vaultdock/trpc':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/trpc
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@trpc/client':
         specifier: ^11.9.0
         version: 11.9.0(@trpc/server@11.9.0)
@@ -194,6 +185,15 @@ importers:
       '@tsconfig/node22':
         specifier: ^22.0.0
         version: 22.0.2
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared
+      '@vaultdock/trpc':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/trpc
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       chalk:
         specifier: ^5.3.0
         version: 5.4.1
@@ -267,12 +267,6 @@ importers:
         specifier: ^1.0.7
         version: 1.0.7(tailwindcss@3.4.1)
     devDependencies:
-      '@vaultdock/tailwind-config':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/tailwind
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@tailwindcss/typography':
         specifier: ^0.5.10
         version: 0.5.16(tailwindcss@3.4.1)
@@ -282,6 +276,12 @@ importers:
       '@types/react-dom':
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.0)
+      '@vaultdock/tailwind-config':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/tailwind
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       autoprefixer:
         specifier: ^10.4.17
         version: 10.4.21(postcss@8.5.28)
@@ -306,12 +306,12 @@ importers:
 
   apps/mcp:
     dependencies:
-      '@vaultdock/sdk':
-        specifier: workspace:*
-        version: link:../../packages/sdk
       '@modelcontextprotocol/server':
         specifier: ^2.0.0
         version: 2.4.0
+      '@vaultdock/sdk':
+        specifier: workspace:*
+        version: link:../../packages/sdk
       turndown:
         specifier: ^7.2.0
         version: 7.2.0
@@ -319,18 +319,18 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@vaultdock/shared':
-        specifier: workspace:*
-        version: link:../../packages/shared
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@tsconfig/node22':
         specifier: ^22.0.0
         version: 22.0.2
       '@types/turndown':
         specifier: ^5.0.5
         version: 5.0.5
+      '@vaultdock/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       tsx:
         specifier: ^4.23.13
         version: 4.23.13
@@ -361,15 +361,6 @@ importers:
       '@expo/vector-icons':
         specifier: ^15.0.3
         version: 15.0.3(expo-font@58.0.12)(react-native@0.88.1(patch_hash=491ba7dc2b54e34aae156987bef5916ac91c2440b53b0659f7504aea21f9f361)(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared
-      '@vaultdock/shared-react':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared-react
-      '@vaultdock/trpc':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/trpc
       '@react-native-async-storage/async-storage':
         specifier: 2.2.0
         version: 2.2.0(react-native@0.88.1(patch_hash=491ba7dc2b54e34aae156987bef5916ac91c2440b53b0659f7504aea21f9f361)(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.0)(supports-color@8.1.1))
@@ -397,6 +388,15 @@ importers:
       '@tanstack/react-query-persist-client':
         specifier: 5.90.2
         version: 5.90.2(@tanstack/react-query@5.90.2(react@19.3.0))(react@19.3.0)
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared
+      '@vaultdock/shared-react':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared-react
+      '@vaultdock/trpc':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/trpc
       class-variance-authority:
         specifier: ^0.7.0
         version: 0.7.0
@@ -578,18 +578,18 @@ importers:
       '@babel/core':
         specifier: ^7.29.7
         version: 7.29.7(supports-color@8.1.1)
-      '@vaultdock/tailwind-config':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/tailwind
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@tailwindcss/typography':
         specifier: ^0.5.10
         version: 0.5.16(tailwindcss@3.4.1)
       '@types/react':
         specifier: 19.3.0
         version: 19.3.0
+      '@vaultdock/tailwind-config':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/tailwind
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       ajv:
         specifier: ^8.20.0
         version: 8.20.0
@@ -617,24 +617,6 @@ importers:
       '@hookform/resolvers':
         specifier: ^5.2.2
         version: 5.2.2(react-hook-form@7.62.0(react@19.3.0))
-      '@vaultdock/api':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/api
-      '@vaultdock/db':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/db
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared
-      '@vaultdock/shared-react':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared-react
-      '@vaultdock/shared-server':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared-server
-      '@vaultdock/trpc':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/trpc
       '@lexical/code':
         specifier: ^0.20.2
         version: 0.20.2
@@ -734,6 +716,24 @@ importers:
       '@trpc/tanstack-react-query':
         specifier: ^11.9.0
         version: 11.9.0(@tanstack/react-query@5.90.2(react@19.3.0))(@trpc/client@11.9.0(@trpc/server@11.9.0))(@trpc/server@11.9.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@vaultdock/api':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/api
+      '@vaultdock/db':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/db
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared
+      '@vaultdock/shared-react':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared-react
+      '@vaultdock/shared-server':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared-server
+      '@vaultdock/trpc':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/trpc
       better-auth:
         specifier: 1.7.16
         version: 1.7.16(@opentelemetry/api@1.9.0)(drizzle-kit@0.31.10)(drizzle-orm@0.45.4(@opentelemetry/api@1.9.0)(@types/better-sqlite3@7.6.13)(better-sqlite3@13.0.3)(kysely@0.29.6))(next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.9.0)(@types/node@24.10.3)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sass@1.102.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vitest@4.1.12(@opentelemetry/api@1.9.0)(@types/node@26.6.1)(jsdom@31.0.1(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@24.10.3)(esbuild@0.28.2)(jiti@2.4.2)(sass@1.102.0)(terser@5.51.2)(tsx@4.23.13)(yaml@2.8.3)))
@@ -852,12 +852,6 @@ importers:
         specifier: ^5.0.5
         version: 5.0.8(@types/react@19.3.0)(immer@11.1.15)(react@19.3.0)(use-sync-external-store@1.5.0(react@19.3.0))
     devDependencies:
-      '@vaultdock/tailwind-config':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/tailwind
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@next/bundle-analyzer':
         specifier: 16.4.6
         version: 16.4.6
@@ -876,6 +870,12 @@ importers:
       '@types/react-syntax-highlighter':
         specifier: ^15.5.13
         version: 15.5.13
+      '@vaultdock/tailwind-config':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/tailwind
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       autoprefixer:
         specifier: ^10.4.17
         version: 10.4.21(postcss@8.5.28)
@@ -918,21 +918,6 @@ importers:
       '@hono/prometheus':
         specifier: ^1.0.2
         version: 1.0.2(hono@4.13.16)(prom-client@15.1.3)
-      '@vaultdock/db':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/db
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared
-      '@vaultdock/shared-server':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/shared-server
-      '@vaultdock/trpc':
-        specifier: workspace:^0.1.0
-        version: link:../../packages/trpc
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@mozilla/readability':
         specifier: ^0.6.0
         version: 0.6.0
@@ -948,6 +933,21 @@ importers:
       '@tsconfig/node22':
         specifier: ^22.0.0
         version: 22.0.2
+      '@vaultdock/db':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/db
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared
+      '@vaultdock/shared-server':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/shared-server
+      '@vaultdock/trpc':
+        specifier: workspace:^0.1.0
+        version: link:../../packages/trpc
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       archiver:
         specifier: ^7.0.1
         version: 7.0.1
@@ -1157,6 +1157,9 @@ importers:
       '@hono/zod-validator':
         specifier: ^0.7.6
         version: 0.7.6(hono@4.13.16)(zod@4.6.7)
+      '@trpc/server':
+        specifier: ^11.9.0
+        version: 11.9.0
       '@vaultdock/db':
         specifier: workspace:*
         version: link:../db
@@ -1169,9 +1172,6 @@ importers:
       '@vaultdock/trpc':
         specifier: workspace:*
         version: link:../trpc
-      '@trpc/server':
-        specifier: ^11.9.0
-        version: 11.9.0
       drizzle-orm:
         specifier: ^0.45.4
         version: 0.45.4(@opentelemetry/api@1.9.0)(@types/better-sqlite3@7.6.13)(better-sqlite3@13.0.3)(kysely@0.29.6)
@@ -1191,15 +1191,15 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@types/bcryptjs':
         specifier: ^2.4.6
         version: 2.4.6
       '@types/rss':
         specifier: ^0.0.32
         version: 0.0.32
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -1212,15 +1212,15 @@ importers:
 
   packages/benchmarks:
     dependencies:
+      '@trpc/client':
+        specifier: ^11.9.0
+        version: 11.9.0(@trpc/server@11.9.0)
       '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../shared
       '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../trpc
-      '@trpc/client':
-        specifier: ^11.9.0
-        version: 11.9.0(@trpc/server@11.9.0)
       p-limit:
         specifier: ^7.2.0
         version: 7.2.0
@@ -1249,15 +1249,15 @@ importers:
 
   packages/db:
     dependencies:
-      '@vaultdock/shared':
-        specifier: workspace:*
-        version: link:../shared
       '@opentelemetry/api':
         specifier: ^1.9.0
         version: 1.9.0
       '@paralleldrive/cuid2':
         specifier: ^2.2.2
         version: 2.2.2
+      '@vaultdock/shared':
+        specifier: workspace:*
+        version: link:../shared
       better-sqlite3:
         specifier: ^13.0.3
         version: 13.0.3
@@ -1268,12 +1268,12 @@ importers:
         specifier: ^0.45.4
         version: 0.45.4(@opentelemetry/api@1.9.0)(@types/better-sqlite3@7.6.13)(better-sqlite3@13.0.3)(kysely@0.29.6)
     devDependencies:
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@types/better-sqlite3':
         specifier: ^7.6.11
         version: 7.6.13
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       drizzle-kit:
         specifier: ^0.31.10
         version: 0.31.10
@@ -1292,6 +1292,9 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1135.0
         version: 3.1135.0
+      '@trpc/client':
+        specifier: ^11.9.0
+        version: 11.9.0(@trpc/server@11.9.0)
       '@vaultdock/plugins':
         specifier: workspace:^0.1.0
         version: link:../plugins
@@ -1304,9 +1307,6 @@ importers:
       '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../trpc
-      '@trpc/client':
-        specifier: ^11.9.0
-        version: 11.9.0(@trpc/server@11.9.0)
       superjson:
         specifier: ^2.2.1
         version: 2.2.1
@@ -1314,12 +1314,12 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@types/adm-zip':
         specifier: ^0.5.7
         version: 0.5.7
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       adm-zip:
         specifier: ^0.6.1
         version: 0.6.1
@@ -1363,15 +1363,15 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1135.0
         version: 3.1135.0
-      '@vaultdock/shared':
-        specifier: workspace:*
-        version: link:../shared
       '@restatedev/restate-sdk':
         specifier: ^1.18.4
         version: 1.18.4
       '@restatedev/restate-sdk-clients':
         specifier: ^1.18.4
         version: 1.18.4
+      '@vaultdock/shared':
+        specifier: workspace:*
+        version: link:../shared
       async-mutex:
         specifier: ^0.4.1
         version: 0.4.1
@@ -1407,12 +1407,12 @@ importers:
         specifier: ^0.13.3
         version: 0.13.8
     devDependencies:
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@tsconfig/node22':
         specifier: ^22.0.0
         version: 22.0.2
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       tsx:
         specifier: ^4.23.13
         version: 4.23.13
@@ -1462,12 +1462,12 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@types/html-to-text':
         specifier: ^9.0.4
         version: 9.0.4
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -1480,12 +1480,6 @@ importers:
 
   packages/shared-react:
     dependencies:
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../shared
-      '@vaultdock/trpc':
-        specifier: workspace:^0.1.0
-        version: link:../trpc
       '@radix-ui/react-popover':
         specifier: ^1.1.14
         version: 1.1.14(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -1501,6 +1495,12 @@ importers:
       '@trpc/tanstack-react-query':
         specifier: ^11.9.0
         version: 11.9.0(@tanstack/react-query@5.90.2(react@19.3.0))(@trpc/client@11.9.0(@trpc/server@11.9.0))(@trpc/server@11.9.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../shared
+      '@vaultdock/trpc':
+        specifier: workspace:^0.1.0
+        version: link:../trpc
       class-variance-authority:
         specifier: ^0.7.0
         version: 0.7.0
@@ -1538,15 +1538,6 @@ importers:
 
   packages/shared-server:
     dependencies:
-      '@vaultdock/db':
-        specifier: workspace:^0.1.0
-        version: link:../db
-      '@vaultdock/plugins':
-        specifier: workspace:^0.1.0
-        version: link:../plugins
-      '@vaultdock/shared':
-        specifier: workspace:^0.1.0
-        version: link:../shared
       '@opentelemetry/api':
         specifier: ^1.9.0
         version: 1.9.0
@@ -1580,6 +1571,15 @@ importers:
       '@trpc/server':
         specifier: ^11.9.0
         version: 11.9.0
+      '@vaultdock/db':
+        specifier: workspace:^0.1.0
+        version: link:../db
+      '@vaultdock/plugins':
+        specifier: workspace:^0.1.0
+        version: link:../plugins
+      '@vaultdock/shared':
+        specifier: workspace:^0.1.0
+        version: link:../shared
       drizzle-orm:
         specifier: ^0.45.4
         version: 0.45.4(@opentelemetry/api@1.9.0)(@types/better-sqlite3@7.6.13)(better-sqlite3@13.0.3)(kysely@0.29.6)
@@ -1608,6 +1608,12 @@ importers:
 
   packages/trpc:
     dependencies:
+      '@opentelemetry/api':
+        specifier: ^1.9.0
+        version: 1.9.0
+      '@trpc/server':
+        specifier: ^11.9.0
+        version: 11.9.0
       '@vaultdock/db':
         specifier: workspace:*
         version: link:../db
@@ -1617,12 +1623,6 @@ importers:
       '@vaultdock/shared-server':
         specifier: workspace:*
         version: link:../shared-server
-      '@opentelemetry/api':
-        specifier: ^1.9.0
-        version: 1.9.0
-      '@trpc/server':
-        specifier: ^11.9.0
-        version: 11.9.0
       bcryptjs:
         specifier: ^2.4.3
         version: 2.4.3
@@ -1651,9 +1651,6 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@vaultdock/tsconfig':
-        specifier: workspace:^0.1.0
-        version: link:../../tooling/typescript
       '@types/bcryptjs':
         specifier: ^2.4.6
         version: 2.4.6
@@ -1663,6 +1660,9 @@ importers:
       '@types/turndown':
         specifier: ^5.0.5
         version: 5.0.5
+      '@vaultdock/tsconfig':
+        specifier: workspace:^0.1.0
+        version: link:../../tooling/typescript
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -1735,15 +1735,15 @@ importers:
 
   tools/seed-snapshot:
     dependencies:
+      '@trpc/client':
+        specifier: ^11.9.0
+        version: 11.9.0(@trpc/server@11.9.0)
       '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
       '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
-      '@trpc/client':
-        specifier: ^11.9.0
-        version: 11.9.0(@trpc/server@11.9.0)
       superjson:
         specifier: ^2.2.1
         version: 2.2.1
@@ -28590,11 +28590,11 @@ snapshots:
       no-case: 3.0.4
       tslib: 2.8.1
 
-  patchright-core@1.59.4(patch_hash=e9c5d33d907bd9189082dcc2d58060bbcbd1ec3d633715b0762970b0d8898f3a): {}
+  patchright-core@1.59.4(patch_hash=6cd9d5a11ed96f5c31a3fa6e53c0978938f7b11413b47f1131a7db58b166b956): {}
 
   patchright@1.59.4:
     dependencies:
-      patchright-core: 1.59.4(patch_hash=e9c5d33d907bd9189082dcc2d58060bbcbd1ec3d633715b0762970b0d8898f3a)
+      patchright-core: 1.59.4(patch_hash=6cd9d5a11ed96f5c31a3fa6e53c0978938f7b11413b47f1131a7db58b166b956)
     optionalDependencies:
       fsevents: 2.3.2
 

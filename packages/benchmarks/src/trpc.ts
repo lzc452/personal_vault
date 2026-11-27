@@ -14,7 +14,7 @@ export function getTrpcClient(apiKey?: string) {
     links: [
       httpBatchLink({
         transformer: superjson,
-        url: `http://localhost:${process.env.KARAKEEP_PORT}/api/trpc`,
+        url: `http://localhost:${process.env.VAULTDOCK_PORT}/api/trpc`,
         headers() {
           return {
             authorization: apiKey ? `Bearer ${apiKey}` : undefined,
@@ -31,7 +31,7 @@ export async function signUpUser(input: {
   email: string;
   password: string;
 }) {
-  const baseUrl = `http://localhost:${process.env.KARAKEEP_PORT}`;
+  const baseUrl = `http://localhost:${process.env.VAULTDOCK_PORT}`;
   const response = await fetch(`${baseUrl}/api/auth/sign-up/email`, {
     method: "POST",
     headers: {

@@ -266,7 +266,7 @@ index 3d343c633b4bb267a1ee994352516997f8e058b3..d528f6563370724abe47e830bd5cccb7
  }
 +// Extract the first http(s) URL from shared text. The upstream regex stopped at
 +// characters that are valid in URLs (e.g. parentheses), truncating links like
-+// https://en.wikipedia.org/wiki/Bug_(engineering) (vaultdock#2219).
++// https://en.wikipedia.org/wiki/Bug_(engineering) (karakeep#2219).
 +const TRAILING_PUNCTUATION = new Set(".,;:!?'*’‘…");
 +const CLOSER_TO_OPENER = { ")": "(", "]": "[" };
 +const isValidWebUrl = (url) => /^https?:\/\/[^/?#]+/i.test(url);

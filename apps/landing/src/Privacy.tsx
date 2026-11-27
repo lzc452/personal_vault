@@ -17,9 +17,9 @@ export default function PrivacyPolicy() {
         <h2 className="text-lg font-semibold text-gray-900">1. Scope</h2>
         <p className="text-base leading-relaxed text-gray-700">
           This page explains what data we collect, how we use it, and when we
-          share it for VaultDock Cloud. Localhost Labs Ltd is the data controller
-          for personal data processed under this policy. VaultDock Cloud is
-          operated by Localhost Labs Ltd (England & Wales, Company No.
+          share it for VaultDock Cloud. Localhost Labs Ltd is the data
+          controller for personal data processed under this policy. VaultDock
+          Cloud is operated by Localhost Labs Ltd (England & Wales, Company No.
           16403882).
         </p>
         <h2 className="text-lg font-semibold text-gray-900">
@@ -224,8 +224,8 @@ export default function PrivacyPolicy() {
 
         <h2 className="text-lg font-semibold text-gray-900">11. Children</h2>
         <p className="text-base leading-relaxed text-gray-700">
-          VaultDock Cloud is not intended for children under 16. If you believe a
-          child gave us personal data in violation of this policy, contact us
+          VaultDock Cloud is not intended for children under 16. If you believe
+          a child gave us personal data in violation of this policy, contact us
           and we will take appropriate action.
         </p>
 
@@ -250,10 +250,10 @@ export default function PrivacyPolicy() {
           13. Self-Hosted Deployments
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          This policy applies to VaultDock Cloud. If you self-host VaultDock, your
-          data stays entirely on your own infrastructure and we do not collect
-          or have access to any of it. You are responsible for your own data
-          practices and compliance.
+          This policy applies to VaultDock Cloud. If you self-host VaultDock,
+          your data stays entirely on your own infrastructure and we do not
+          collect or have access to any of it. You are responsible for your own
+          data practices and compliance.
         </p>
 
         <h2 className="text-lg font-semibold text-gray-900">

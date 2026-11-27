@@ -10,8 +10,8 @@ export default function Terms() {
         </p>
         <p className="text-base leading-relaxed text-gray-700">
           These Terms of Service (&ldquo;Terms&rdquo;) govern your use of
-          VaultDock Cloud (&ldquo;Service&rdquo;), operated by Localhost Labs Ltd
-          (&ldquo;We&rdquo;, &ldquo;Us&rdquo;, &ldquo;Our&rdquo;), a company
+          VaultDock Cloud (&ldquo;Service&rdquo;), operated by Localhost Labs
+          Ltd (&ldquo;We&rdquo;, &ldquo;Us&rdquo;, &ldquo;Our&rdquo;), a company
           incorporated in England & Wales (Company No. 16403882). By accessing
           or using the Service, you agree to be bound by these Terms.
         </p>
@@ -36,11 +36,12 @@ export default function Terms() {
           2. Description of Service
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          VaultDock Cloud is a hosted bookmarking and content-saving service that
-          allows you to save links, notes, and images, with automatic AI-powered
-          tagging and full-text search. These Terms apply to the cloud-hosted
-          version of VaultDock. Self-hosted instances of VaultDock are governed by
-          the open-source license under which the software is distributed.
+          VaultDock Cloud is a hosted bookmarking and content-saving service
+          that allows you to save links, notes, and images, with automatic
+          AI-powered tagging and full-text search. These Terms apply to the
+          cloud-hosted version of VaultDock. Self-hosted instances of VaultDock
+          are governed by the open-source license under which the software is
+          distributed.
         </p>
         <p className="text-base leading-relaxed text-gray-700">
           The Service uses automated systems, including third-party artificial

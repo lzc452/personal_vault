@@ -24,7 +24,7 @@ services:
       DATA_DIR: /tmp
       DB_WAL_MODE: "true"
       NEXTAUTH_SECRET: secret
-      NEXTAUTH_URL: http://localhost:${KARAKEEP_PORT:-3000}
+      NEXTAUTH_URL: http://localhost:${VAULTDOCK_PORT:-3000}
       MEILI_MASTER_KEY: dummy
       MEILI_ADDR: http://meilisearch:7700
       BROWSER_WEB_URL: http://chrome:9222
@@ -49,7 +49,7 @@ services:
       DATA_DIR: /tmp
       DB_WAL_MODE: "true"
       NEXTAUTH_SECRET: secret
-      NEXTAUTH_URL: http://localhost:${KARAKEEP_REMOTE_PORT:-3001}
+      NEXTAUTH_URL: http://localhost:${VAULTDOCK_REMOTE_PORT:-3001}
       CRAWLER_NUM_WORKERS: 6
       CRAWLER_VIDEO_DOWNLOAD: "true"
       SANDBOX_REMOTE_URL: http://sandbox:4000
