@@ -91,7 +91,7 @@ function rcCustomer(endDate: string, store = "app_store") {
   return {
     subscriptions: [
       {
-        product_id: "karakeep_monthly",
+        product_id: "vaultdock_monthly",
         starts_at: Date.parse("2019-12-01T00:00:00Z"),
         current_period_ends_at: endsAt,
         gives_access: endsAt > Date.now(),

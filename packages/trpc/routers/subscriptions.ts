@@ -789,7 +789,7 @@ export const subscriptionsRouter = router({
       });
 
       // The event payload is only used as a trigger; the subscriber state is
-      // always re-fetched from RevenueCat. Ignore IDs that aren't Karakeep
+      // always re-fetched from RevenueCat. Ignore IDs that aren't VaultDock
       // users (e.g. anonymous RevenueCat users).
       const appUserIds = getRevenueCatWebhookAppUserIds(event);
       const knownUsers =

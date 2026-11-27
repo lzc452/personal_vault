@@ -360,12 +360,12 @@
       "import_bookmarks_from_matter_export": "Importar favoritos da exportação do Matter",
       "import_bookmarks_from_omnivore_export": "Importar favoritos da exportação do Omnivore",
       "import_bookmarks_from_linkwarden_export": "Importar favoritos da exportação do Linkwarden",
-      "import_bookmarks_from_karakeep_export": "Importar favoritos da exportação do Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Importar favoritos da exportação do VaultDock",
       "export_links_and_notes": "O JSON inclui links, notas de texto, títulos, tags e listas. O HTML inclui apenas links, títulos e tags.",
       "imported_bookmarks": "Favoritos importados",
       "export_title": "Exportar",
       "export_format": "Formato",
-      "export_format_json": "JSON (formato Karakeep)",
+      "export_format_json": "JSON (formato VaultDock)",
       "export_format_netscape": "HTML (formato Netscape)",
       "export_action": "Exportar favoritos",
       "import_title": "Importar",
@@ -732,7 +732,7 @@
       "payment_failed_title": "Seu último pagamento falhou",
       "payment_failed_description": "Não conseguimos cobrar na sua forma de pagamento. Atualize-a para manter seu plano Pago. Enquanto isso, tentaremos a cobrança novamente, e seu plano mudará para Gratuito se todas as tentativas falharem.",
       "payment_failed_description_in_app": "Não conseguimos cobrar na sua forma de pagamento. Atualize-a nas configurações de assinatura da App Store ou do Google Play para manter seu plano Pago.",
-      "upgrade_from_mobile_app": "Para fazer upgrade para o plano Pago, use o app Karakeep para celular.",
+      "upgrade_from_mobile_app": "Para fazer upgrade para o plano Pago, use o app VaultDock para celular.",
       "managed_by_app_store": "Sua assinatura foi comprada pela App Store. Você pode gerenciá-la nas configurações de assinatura da sua conta Apple.",
       "managed_by_play_store": "Sua assinatura foi comprada pelo Google Play. Você pode gerenciá-la nas configurações de assinatura da Google Play Store.",
       "managed_by_mobile_app": "Sua assinatura foi comprada pelo app para celular. Você pode gerenciá-la nas configurações de assinatura do seu dispositivo.",
@@ -1370,7 +1370,7 @@
     "is_from_source": "Fonte é",
     "is_not_from_source": "A fonte não é",
     "mode_label": "Modo de busca",
-    "mode_label_description": "Escolha como o Karakeep encontra favoritos correspondentes.",
+    "mode_label_description": "Escolha como o VaultDock encontra favoritos correspondentes.",
     "mode_keyword": "Palavra-chave",
     "mode_keyword_description": "Corresponder palavras exatas em títulos, conteúdo, URLs e notas. Quase instantâneo.",
     "mode_hybrid": "Híbrido",
@@ -1692,7 +1692,7 @@
   },
   "wrapped": {
     "title": "Seu Resumo de {{year}}",
-    "subtitle": "Um ano no Karakeep",
+    "subtitle": "Um ano no VaultDock",
     "banner": {
       "title": "Seu Resumo de 2025 está pronto!",
       "description": "Veja seu ano em favoritos",
@@ -1733,7 +1733,7 @@
         "assets": "Ativos"
       }
     },
-    "footer": "Feito com Karakeep",
+    "footer": "Feito com VaultDock",
     "share": "Compartilhar",
     "download": "Baixar",
     "close": "Fechar",
@@ -1764,7 +1764,7 @@
   },
   "problem_report": {
     "title": "Relatar um problema",
-    "description": "Conte-nos o que deu errado. Seu relato será enviado por email ao administrador desta instância do Karakeep.",
+    "description": "Conte-nos o que deu errado. Seu relato será enviado por email ao administrador desta instância do VaultDock.",
     "category": "Que tipo de problema é?",
     "categories": {
       "bug": "Algo não está funcionando",

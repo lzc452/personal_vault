@@ -2,7 +2,7 @@ import * as fs from "fs";
 import * as path from "path";
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import { createTestUser } from "../../utils/api";
 import { waitUntil } from "../../utils/general";
@@ -17,14 +17,14 @@ const pdfFixture = fs.readFileSync(path.join(e2eDir, "fixtures/test.pdf"));
 // service in docker-compose.yml) and can't reach the test site or chrome
 // itself, so anything it fetched locally would fail.
 describe.each([
-  { mode: "local", port: inject("karakeepPort") },
-  { mode: "remote", port: inject("karakeepRemotePort") },
+  { mode: "local", port: inject("vaultdockPort") },
+  { mode: "remote", port: inject("vaultdockRemotePort") },
 ])("Crawler Tests ($mode)", ({ port }) => {
   if (!port) {
     throw new Error("Missing required environment variables");
   }
 
-  let client: ReturnType<typeof createKarakeepClient>;
+  let client: ReturnType<typeof createVaultDockClient>;
   let apiKey: string;
 
   async function getBookmark(bookmarkId: string) {
@@ -81,7 +81,7 @@ describe.each([
 
   beforeEach(async () => {
     apiKey = await createTestUser(undefined, String(port));
-    client = createKarakeepClient({
+    client = createVaultDockClient({
       baseUrl: `http://localhost:${port}/api/v1/`,
       headers: {
         "Content-Type": "application/json",

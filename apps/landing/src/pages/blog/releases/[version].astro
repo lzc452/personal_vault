@@ -40,7 +40,7 @@ const toLink = (r?: Release) =>
   date={date}
   eyebrow={isPatchRelease(release) ? "Patch release" : "Release notes"}
   meta={[readingTime(release.body)]}
-  author="The Karakeep Team"
+  author="The VaultDock Team"
   authorType="Organization"
   back={{ href: "/blog/releases/", title: "Release notes" }}
   newer={toLink(newer)}
@@ -59,7 +59,7 @@ const toLink = (r?: Release) =>
     {
       isHoarderEraRelease(release) && (
         <span class="text-neutral-500">
-          Karakeep was called Hoarder when this version shipped (renamed in <a href="/blog/releases/v0.23.1/" class="underline">v0.23.1</a>).
+          VaultDock was called Hoarder when this version shipped (renamed in <a href="/blog/releases/v0.23.1/" class="underline">v0.23.1</a>).
         </span>
       )
     }

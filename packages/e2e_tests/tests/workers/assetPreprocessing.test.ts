@@ -1,6 +1,6 @@
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import { createTestUser, uploadTestAsset } from "../../utils/api";
 import { createTestPdfFileWithText } from "../../utils/assets";
@@ -9,14 +9,14 @@ import { waitUntil } from "../../utils/general";
 // "local" parses the assets itself. "remote" has the remote sandbox (the
 // sandbox service in docker-compose.yml) parse them.
 describe.each([
-  { mode: "local", port: inject("karakeepPort") },
-  { mode: "remote", port: inject("karakeepRemotePort") },
+  { mode: "local", port: inject("vaultdockPort") },
+  { mode: "remote", port: inject("vaultdockRemotePort") },
 ])("Asset Preprocessing Tests ($mode)", ({ port }) => {
   if (!port) {
     throw new Error("Missing required environment variables");
   }
 
-  let client: ReturnType<typeof createKarakeepClient>;
+  let client: ReturnType<typeof createVaultDockClient>;
   let apiKey: string;
 
   async function getBookmark(bookmarkId: string) {
@@ -29,7 +29,7 @@ describe.each([
 
   beforeEach(async () => {
     apiKey = await createTestUser(undefined, String(port));
-    client = createKarakeepClient({
+    client = createVaultDockClient({
       baseUrl: `http://localhost:${port}/api/v1/`,
       headers: {
         "Content-Type": "application/json",
@@ -64,7 +64,7 @@ describe.each([
     const bookmark = await getBookmark(created.id);
     assert(bookmark.content.type === "asset");
     expect(bookmark.content.content).toContain(
-      "Karakeep asset summarization end to end test document.",
+      "VaultDock asset summarization end to end test document.",
     );
 
     const screenshot = bookmark.assets.find(

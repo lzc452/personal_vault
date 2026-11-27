@@ -1,6 +1,6 @@
 # Model Context Protocol Server (MCP)
 
-Karakeep comes with a Model Context Protocol server that can be used to interact with it through LLMs.
+VaultDock comes with a Model Context Protocol server that can be used to interact with it through LLMs.
 
 ## Supported Tools
 
@@ -18,14 +18,14 @@ From NPM:
 ```json
 {
   "mcpServers": {
-    "karakeep": {
+    "vaultdock": {
       "command": "npx",
       "args": [
         "@vaultdock/mcp"
       ],
       "env": {
-        "KARAKEEP_API_ADDR": "https://<YOUR_SERVER_ADDR>",
-        "KARAKEEP_API_KEY": "<YOUR_TOKEN>"
+        "VAULTDOCK_API_ADDR": "https://<YOUR_SERVER_ADDR>",
+        "VAULTDOCK_API_KEY": "<YOUR_TOKEN>"
       }
     }
   }
@@ -37,15 +37,15 @@ From Docker:
 ```json
 {
   "mcpServers": {
-    "karakeep": {
+    "vaultdock": {
       "command": "docker",
       "args": [
         "run",
         "-e",
-        "KARAKEEP_API_ADDR=https://<YOUR_SERVER_ADDR>",
+        "VAULTDOCK_API_ADDR=https://<YOUR_SERVER_ADDR>",
         "-e",
-        "KARAKEEP_API_KEY=<YOUR_TOKEN>",
-        "ghcr.io/karakeep-app/karakeep-mcp:latest"
+        "VAULTDOCK_API_KEY=<YOUR_TOKEN>",
+        "ghcr.io/lzc452/vaultdock-mcp:latest"
       ]
     }
   }

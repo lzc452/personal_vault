@@ -12,7 +12,7 @@ const { mockClient, mockTool } = vi.hoisted(() => ({
 }));
 
 vi.mock("./shared", () => ({
-  karakeepClient: mockClient,
+  vaultdockClient: mockClient,
   registerTool: mockTool,
 }));
 

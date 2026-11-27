@@ -3,21 +3,21 @@ export default function Terms() {
     <div className="mx-auto max-w-3xl p-4">
       <main className="space-y-6">
         <h1 className="text-3xl font-bold text-gray-900">
-          Karakeep – Terms of Service
+          VaultDock – Terms of Service
         </h1>
         <p className="text-base leading-relaxed text-gray-700">
           <em className="italic">Effective date: 2026-02-15</em>
         </p>
         <p className="text-base leading-relaxed text-gray-700">
           These Terms of Service (&ldquo;Terms&rdquo;) govern your use of
-          Karakeep Cloud (&ldquo;Service&rdquo;), operated by Localhost Labs Ltd
+          VaultDock Cloud (&ldquo;Service&rdquo;), operated by Localhost Labs Ltd
           (&ldquo;We&rdquo;, &ldquo;Us&rdquo;, &ldquo;Our&rdquo;), a company
           incorporated in England & Wales (Company No. 16403882). By accessing
           or using the Service, you agree to be bound by these Terms.
         </p>
         <p className="text-base leading-relaxed text-gray-700">
           <strong>In short:</strong> you own your content, we use it only to run
-          Karakeep Cloud (including search and tagging features), and you need
+          VaultDock Cloud (including search and tagging features), and you need
           to use the service responsibly. If you use a paid plan, it renews
           until you cancel.
         </p>
@@ -36,10 +36,10 @@ export default function Terms() {
           2. Description of Service
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          Karakeep Cloud is a hosted bookmarking and content-saving service that
+          VaultDock Cloud is a hosted bookmarking and content-saving service that
           allows you to save links, notes, and images, with automatic AI-powered
           tagging and full-text search. These Terms apply to the cloud-hosted
-          version of Karakeep. Self-hosted instances of Karakeep are governed by
+          version of VaultDock. Self-hosted instances of VaultDock are governed by
           the open-source license under which the software is distributed.
         </p>
         <p className="text-base leading-relaxed text-gray-700">
@@ -194,7 +194,7 @@ export default function Terms() {
 
         <h2 className="text-lg font-semibold text-gray-900">9. API Usage</h2>
         <p className="text-base leading-relaxed text-gray-700">
-          Access to the Karakeep API is governed by these Terms. We may impose
+          Access to the VaultDock API is governed by these Terms. We may impose
           rate limits on API usage to ensure fair access for all users. We
           reserve the right to suspend or revoke API access if we determine that
           usage is abusive, excessive, or otherwise harmful to the Service.
@@ -204,8 +204,8 @@ export default function Terms() {
           10. Intellectual Property
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          The Karakeep name, logo, and service features are the property of
-          Localhost Labs Ltd. The open-source code that powers Karakeep is
+          The VaultDock name, logo, and service features are the property of
+          Localhost Labs Ltd. The open-source code that powers VaultDock is
           governed by its own license terms, which are separate from these
           Terms. Nothing in these Terms grants you any right to use our
           trademarks, logos, or branding without our prior written consent.

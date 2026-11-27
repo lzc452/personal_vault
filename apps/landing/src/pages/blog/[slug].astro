@@ -50,7 +50,7 @@ const toLink = (p?: CollectionEntry<"blog">) =>
   eyebrow={tags[0] ?? "Article"}
   meta={[readingTime(post.body)]}
   author={author}
-  authorType={author === "The Karakeep Team" ? "Organization" : "Person"}
+  authorType={author === "The VaultDock Team" ? "Organization" : "Person"}
   back={{ href: "/blog/", title: "Blog" }}
   image={ogImage && new URL(ogImage, BASE_URL).toString()}
   imageAlt={coverAlt}

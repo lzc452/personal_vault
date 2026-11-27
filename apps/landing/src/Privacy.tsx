@@ -3,7 +3,7 @@ export default function PrivacyPolicy() {
     <div className="mx-auto max-w-3xl p-4">
       <main className="space-y-6">
         <h1 className="text-3xl font-bold text-gray-900">
-          Karakeep - Privacy Policy
+          VaultDock - Privacy Policy
         </h1>
         <p className="text-base leading-relaxed text-gray-700">
           <em className="italic">Effective date: 2026-02-15</em>
@@ -17,8 +17,8 @@ export default function PrivacyPolicy() {
         <h2 className="text-lg font-semibold text-gray-900">1. Scope</h2>
         <p className="text-base leading-relaxed text-gray-700">
           This page explains what data we collect, how we use it, and when we
-          share it for Karakeep Cloud. Localhost Labs Ltd is the data controller
-          for personal data processed under this policy. Karakeep Cloud is
+          share it for VaultDock Cloud. Localhost Labs Ltd is the data controller
+          for personal data processed under this policy. VaultDock Cloud is
           operated by Localhost Labs Ltd (England & Wales, Company No.
           16403882).
         </p>
@@ -47,7 +47,7 @@ export default function PrivacyPolicy() {
           <li>
             <strong>Technical and usage data</strong>: logs, device/browser
             details, IP address, and service events needed to run, secure, and
-            troubleshoot Karakeep.
+            troubleshoot VaultDock.
           </li>
           <li>
             <strong>Support communications</strong>: information you send when
@@ -58,7 +58,7 @@ export default function PrivacyPolicy() {
           3. How We Use Data
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          We use your data to run and improve Karakeep Cloud, including to:
+          We use your data to run and improve VaultDock Cloud, including to:
         </p>
         <ul className="ml-6 list-disc space-y-2 text-gray-700">
           <li>create and manage your account;</li>
@@ -103,7 +103,7 @@ export default function PrivacyPolicy() {
           5. Sharing and Processors
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          We use subprocessors to run Karakeep Cloud. They only process data on
+          We use subprocessors to run VaultDock Cloud. They only process data on
           our instructions and under contractual safeguards. Current key
           providers include:
         </p>
@@ -141,7 +141,7 @@ export default function PrivacyPolicy() {
           6. International Transfers
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          Karakeep Cloud stores primary data in Europe. Some subprocessors may
+          VaultDock Cloud stores primary data in Europe. Some subprocessors may
           process data outside your country (including outside the EEA/UK).
           Where required, we rely on recognised safeguards for cross-border
           transfers, such as Standard Contractual Clauses (SCCs) or adequacy
@@ -184,7 +184,7 @@ export default function PrivacyPolicy() {
         <h2 className="text-lg font-semibold text-gray-900">10. Your Rights</h2>
         <p className="text-base leading-relaxed text-gray-700">
           Regardless of where you live, we extend the following rights to all
-          Karakeep Cloud users:
+          VaultDock Cloud users:
         </p>
         <ul className="ml-6 list-disc space-y-2 text-gray-700">
           <li>
@@ -224,7 +224,7 @@ export default function PrivacyPolicy() {
 
         <h2 className="text-lg font-semibold text-gray-900">11. Children</h2>
         <p className="text-base leading-relaxed text-gray-700">
-          Karakeep Cloud is not intended for children under 16. If you believe a
+          VaultDock Cloud is not intended for children under 16. If you believe a
           child gave us personal data in violation of this policy, contact us
           and we will take appropriate action.
         </p>
@@ -233,11 +233,11 @@ export default function PrivacyPolicy() {
           12. Browser Extension
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          The Karakeep browser extension works with your Karakeep account. It
+          The VaultDock browser extension works with your VaultDock account. It
           includes an optional feature that, when enabled, sends URLs of pages
           you visit to check whether they already exist in your library. This
           feature is off by default and requires you to opt in. The data is sent
-          only to Karakeep Cloud and is not shared with third parties. Content
+          only to VaultDock Cloud and is not shared with third parties. Content
           is saved to your account only when you explicitly choose to save it.
         </p>
         <p className="text-base leading-relaxed text-gray-700">
@@ -250,7 +250,7 @@ export default function PrivacyPolicy() {
           13. Self-Hosted Deployments
         </h2>
         <p className="text-base leading-relaxed text-gray-700">
-          This policy applies to Karakeep Cloud. If you self-host Karakeep, your
+          This policy applies to VaultDock Cloud. If you self-host VaultDock, your
           data stays entirely on your own infrastructure and we do not collect
           or have access to any of it. You are responsible for your own data
           practices and compliance.

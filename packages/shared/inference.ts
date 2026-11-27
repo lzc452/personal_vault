@@ -196,7 +196,7 @@ const buildOpenAIClient = (config: OpenAIEmbeddingConfig) =>
     timeout:
       config.timeoutSec !== undefined ? config.timeoutSec * 1000 : undefined,
     defaultHeaders: {
-      "X-Title": "Karakeep",
+      "X-Title": "VaultDock",
       "HTTP-Referer": "https://karakeep.app",
     },
     fetch: createCustomFetch(

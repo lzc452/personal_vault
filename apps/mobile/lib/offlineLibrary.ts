@@ -25,7 +25,7 @@ const ARTICLE_PREFIX = `article:v${OFFLINE_LIBRARY_SCHEMA_VERSION}:`;
 const CONTENT_PREFIX = `content:v${OFFLINE_LIBRARY_SCHEMA_VERSION}:`;
 
 const offlineLibraryStorage = createMMKV({
-  id: "karakeep-offline-library",
+  id: "vaultdock-offline-library",
 });
 
 // Callers hand this in with the content populated; the body is split out before

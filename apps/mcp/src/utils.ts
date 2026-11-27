@@ -1,10 +1,10 @@
 import { CallToolResult } from "@modelcontextprotocol/server";
-import { KarakeepAPISchemas } from "@vaultdock/sdk";
+import { VaultDockAPISchemas } from "@vaultdock/sdk";
 
 import { turndownService } from "./shared";
 
 export function toMcpToolError(
-  error: KarakeepAPISchemas["Error"] | string | undefined,
+  error: VaultDockAPISchemas["Error"] | string | undefined,
 ): CallToolResult {
   return {
     isError: true,
@@ -32,7 +32,7 @@ export function pickDefined<T extends object>(input: T): Partial<T> {
   return out;
 }
 
-export function compactTag(tag: KarakeepAPISchemas["Tag"]): string {
+export function compactTag(tag: VaultDockAPISchemas["Tag"]): string {
   const aiCount = tag.numBookmarksByAttachedType.ai ?? 0;
   const humanCount = tag.numBookmarksByAttachedType.human ?? 0;
   return `Tag ID: ${tag.id}
@@ -40,7 +40,7 @@ Name: ${tag.name}
 Bookmarks: ${tag.numBookmarks} (human: ${humanCount}, ai: ${aiCount})`;
 }
 
-export function compactList(list: KarakeepAPISchemas["List"]): string {
+export function compactList(list: VaultDockAPISchemas["List"]): string {
   return `List ID: ${list.id}
 Name: ${list.name}
 Icon: ${list.icon}
@@ -54,7 +54,7 @@ User role: ${list.userRole}`;
 }
 
 export function compactHighlight(
-  highlight: KarakeepAPISchemas["Highlight"],
+  highlight: VaultDockAPISchemas["Highlight"],
 ): string {
   return `Highlight ID: ${highlight.id}
 Bookmark ID: ${highlight.bookmarkId}
@@ -66,7 +66,7 @@ Note: ${highlight.note ?? ""}`;
 }
 
 export function compactBookmark(
-  bookmark: KarakeepAPISchemas["Bookmark"],
+  bookmark: VaultDockAPISchemas["Bookmark"],
   options: { includeContent?: boolean } = {},
 ): string {
   const includeContent = options.includeContent ?? false;

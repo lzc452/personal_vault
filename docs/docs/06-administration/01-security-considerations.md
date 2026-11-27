@@ -13,11 +13,11 @@ To mitigate those risks, you can do one of the following:
 3. Host the browser container outside of your network.
 4. Use a hosted browser as a service (e.g. [browserless](https://browserless.io)). Note: I've never used them before.
 
-To mitigate some of the risks, Karakeep has basic Server-Side Request Forgery (SSRF) protections to avoid probing internal endpoints. However, those checks mitigate only some of the risks. If you want to harden your Karakeep instance, configure a crawler proxy that's running outside of your internal network.
+To mitigate some of the risks, VaultDock has basic Server-Side Request Forgery (SSRF) protections to avoid probing internal endpoints. However, those checks mitigate only some of the risks. If you want to harden your VaultDock instance, configure a crawler proxy that's running outside of your internal network.
 
-## Exposing Karakeep to the internet
+## Exposing VaultDock to the internet
 
-If Karakeep is reachable from the internet, put it behind a reverse proxy that terminates TLS (e.g. nginx, Caddy or Traefik) and set `NEXTAUTH_URL` to the public `https://` address. Then make sure the proxy is the only way in. The default `docker-compose.yml` publishes `3000:3000` on every network interface, so Karakeep stays reachable over plain HTTP at `http://<server-ip>:3000`, bypassing the proxy and its TLS. Docker writes its own firewall rules for published ports, so host firewalls such as `ufw` don't block this.
+If VaultDock is reachable from the internet, put it behind a reverse proxy that terminates TLS (e.g. nginx, Caddy or Traefik) and set `NEXTAUTH_URL` to the public `https://` address. Then make sure the proxy is the only way in. The default `docker-compose.yml` publishes `3000:3000` on every network interface, so VaultDock stays reachable over plain HTTP at `http://<server-ip>:3000`, bypassing the proxy and its TLS. Docker writes its own firewall rules for published ports, so host firewalls such as `ufw` don't block this.
 
 If the proxy runs directly on the host, publish the port on the loopback interface only and point the proxy at `127.0.0.1:3000`:
 
@@ -28,7 +28,7 @@ services:
       - 127.0.0.1:3000:3000
 ```
 
-If the proxy runs in a Docker container, remove the `ports:` section from the `web` service instead, and put the proxy and Karakeep on a shared Docker network (created once with `docker network create proxy`). The proxy then reaches Karakeep at `http://web:3000`:
+If the proxy runs in a Docker container, remove the `ports:` section from the `web` service instead, and put the proxy and VaultDock on a shared Docker network (created once with `docker network create proxy`). The proxy then reaches VaultDock at `http://web:3000`:
 
 ```yaml
 services:

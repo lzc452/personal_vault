@@ -21,7 +21,7 @@ export type OfflineDownloadPrefs = z.infer<typeof zOfflineDownloadPrefs>;
 // Download prefs and status live apart from the library so that wiping the
 // articles never loses the user's choices (and vice versa).
 export const offlineDownloadStorage = createMMKV({
-  id: "karakeep-offline-downloads",
+  id: "vaultdock-offline-downloads",
 });
 
 function prefsKey(scope: string) {

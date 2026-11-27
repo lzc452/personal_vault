@@ -323,12 +323,12 @@
       "import_bookmarks_from_pocket_export": "Importovať záložky z Pocket exportu",
       "import_bookmarks_from_matter_export": "Importovať záložky z Matter exportu",
       "import_bookmarks_from_linkwarden_export": "Importovať záložky z Linkwarden exportu",
-      "import_bookmarks_from_karakeep_export": "Importovať záložky z Karakeep exportu",
+      "import_bookmarks_from_vaultdock_export": "Importovať záložky z VaultDock exportu",
       "export_links_and_notes": "JSON obsahuje odkazy, textové poznámky, názvy, značky a zoznamy. HTML obsahuje iba odkazy, názvy a značky.",
       "imported_bookmarks": "Importované záložky",
       "export_title": "Export",
       "export_format": "Formát",
-      "export_format_json": "JSON (formát Karakeep)",
+      "export_format_json": "JSON (formát VaultDock)",
       "export_format_netscape": "HTML (formát Netscape)",
       "export_action": "Exportovať záložky",
       "import_title": "Import",
@@ -907,7 +907,7 @@
       "payment_failed_title": "Tvoja posledná platba zlyhala",
       "payment_failed_description": "Nepodarilo sa nám strhnúť platbu z tvojho platobného prostriedku. Aktualizuj ho, aby si si ponechal plán Paid. Medzitým sa pokúsime platbu zopakovať a ak všetky pokusy zlyhajú, tvoj plán sa prepne na Free.",
       "payment_failed_description_in_app": "Nepodarilo sa nám strhnúť platbu z tvojho platobného prostriedku. Aktualizuj ho v nastaveniach predplatného v App Store alebo Google Play, aby si si ponechal plán Paid.",
-      "upgrade_from_mobile_app": "Na prechod na plán Paid použi mobilnú aplikáciu Karakeep.",
+      "upgrade_from_mobile_app": "Na prechod na plán Paid použi mobilnú aplikáciu VaultDock.",
       "managed_by_app_store": "Tvoje predplatné bolo zakúpené cez App Store. Môžeš ho spravovať v nastaveniach predplatného svojho účtu Apple.",
       "managed_by_play_store": "Tvoje predplatné bolo zakúpené cez Google Play. Môžeš ho spravovať v nastaveniach predplatného v Obchode Google Play.",
       "managed_by_mobile_app": "Tvoje predplatné bolo zakúpené cez mobilnú aplikáciu. Môžeš ho spravovať v nastaveniach predplatného na svojom zariadení.",
@@ -1140,7 +1140,7 @@
     "is_from_source": "Zdroj je",
     "is_not_from_source": "Zdroj nie je",
     "mode_label": "Režim vyhľadávania",
-    "mode_label_description": "Vyberte si, ako Karakeep hľadá zodpovedajúce záložky.",
+    "mode_label_description": "Vyberte si, ako VaultDock hľadá zodpovedajúce záložky.",
     "mode_keyword": "Kľúčové slovo",
     "mode_keyword_description": "Vyhľadať presné slová v názvoch, obsahu, adresách URL a poznámkach. Takmer okamžité.",
     "mode_hybrid": "Hybridný",
@@ -1712,7 +1712,7 @@
   },
   "wrapped": {
     "title": "Tvoj {{year}} Wrapped",
-    "subtitle": "Rok v Karakeep",
+    "subtitle": "Rok v VaultDock",
     "banner": {
       "title": "Tvoj 2025 Wrapped je pripravený!",
       "description": "Pozri si svoj rok v záložkách",
@@ -1753,7 +1753,7 @@
         "assets": "Aktíva"
       }
     },
-    "footer": "Vyrobené pomocou Karakeep",
+    "footer": "Vyrobené pomocou VaultDock",
     "share": "Zdieľať",
     "download": "Stiahnuť",
     "close": "Zavrieť",
@@ -1784,7 +1784,7 @@
   },
   "problem_report": {
     "title": "Nahlásiť problém",
-    "description": "Povedz nám, čo sa pokazilo. Tvoje hlásenie bude odoslané e-mailom administrátorovi tejto inštancie Karakeep.",
+    "description": "Povedz nám, čo sa pokazilo. Tvoje hlásenie bude odoslané e-mailom administrátorovi tejto inštancie VaultDock.",
     "category": "O aký druh problému ide?",
     "categories": {
       "bug": "Niečo nefunguje",

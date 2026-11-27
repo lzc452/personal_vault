@@ -1,6 +1,6 @@
 # Command Line Tool (CLI)
 
-Karakeep comes with a simple CLI for those users who want to do more advanced manipulation.
+VaultDock comes with a simple CLI for those users who want to do more advanced manipulation.
 
 ## Features
 
@@ -17,23 +17,23 @@ npm install -g @vaultdock/cli
 ## Installation (Docker)
 
 ```
-docker run --rm ghcr.io/karakeep-app/karakeep-cli:release --help
+docker run --rm ghcr.io/lzc452/vaultdock-cli:release --help
 ```
 
 ## Usage
 
 ```
-karakeep
+vaultdock
 ```
 
 ```
-Usage: karakeep [options] [command]
+Usage: vaultdock [options] [command]
 
-A CLI interface to interact with the karakeep api
+A CLI interface to interact with the vaultdock api
 
 Options:
-  --api-key <key>       the API key to interact with the API (env: KARAKEEP_API_KEY)
-  --server-addr <addr>  the address of the server to connect to (env: KARAKEEP_SERVER_ADDR)
+  --api-key <key>       the API key to interact with the API (env: VAULTDOCK_API_KEY)
+  --server-addr <addr>  the address of the server to connect to (env: VAULTDOCK_SERVER_ADDR)
   --json                to output the result as JSON
   -V, --version         output the version number
   -h, --help            display help for command
@@ -50,11 +50,11 @@ Commands:
 And some of the subcommands:
 
 ```
-karakeep bookmarks
+vaultdock bookmarks
 ```
 
 ```
-Usage: karakeep bookmarks [options] [command]
+Usage: vaultdock bookmarks [options] [command]
 
 Manipulating bookmarks
 
@@ -72,11 +72,11 @@ Commands:
 ```
 
 ```
-karakeep lists
+vaultdock lists
 ```
 
 ```
-Usage: karakeep lists [options] [command]
+Usage: vaultdock lists [options] [command]
 
 Manipulating lists
 
@@ -93,16 +93,16 @@ Commands:
 
 ## Obtaining an API Key
 
-To use the CLI, you'll need to get an API key from your karakeep settings. You can validate that it's working by running:
+To use the CLI, you'll need to get an API key from your vaultdock settings. You can validate that it's working by running:
 
 ```
-karakeep --api-key <key> --server-addr <addr> whoami
+vaultdock --api-key <key> --server-addr <addr> whoami
 ```
 
 For example:
 
 ```
-karakeep --api-key mysupersecretkey --server-addr https://try.karakeep.app whoami
+vaultdock --api-key mysupersecretkey --server-addr https://try.karakeep.app whoami
 {
   id: 'j29gnbzxxd01q74j2lu88tnb',
   name: 'Test User',
@@ -111,8 +111,8 @@ karakeep --api-key mysupersecretkey --server-addr https://try.karakeep.app whoam
 ```
 
 You can also store the server address and API key in
-`$XDG_CONFIG_HOME/karakeep/config.json`. If `XDG_CONFIG_HOME` is not set, the
-CLI reads `~/.config/karakeep/config.json`.
+`$XDG_CONFIG_HOME/vaultdock/config.json`. If `XDG_CONFIG_HOME` is not set, the
+CLI reads `~/.config/vaultdock/config.json`.
 
 ```json
 {
@@ -129,10 +129,10 @@ If no server address is provided, the CLI defaults to
 To create or update this file interactively, run:
 
 ```bash
-karakeep auth init
+vaultdock auth init
 ```
 
 
 ## Other clients
 
-There also exists a **non-official**, community-maintained, python package called [karakeep-python-api](https://github.com/thiswillbeyourgithub/karakeep_python_api) that can be accessed from the CLI, but is **not** official.
+There also exists a **non-official**, community-maintained, python package called [vaultdock-python-api](https://github.com/thiswillbeyourgithub/karakeep_python_api) that can be accessed from the CLI, but is **not** official.

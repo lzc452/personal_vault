@@ -15,7 +15,7 @@ const REVENUECAT_API_KEY = Platform.select({
 });
 
 async function identifyPurchasesUser(apiKey: string, userId: string) {
-  // The Karakeep user ID is the RevenueCat app user ID, which is how the
+  // The VaultDock user ID is the RevenueCat app user ID, which is how the
   // server links purchases to accounts.
   if (!(await Purchases.isConfigured())) {
     Purchases.configure({ apiKey, appUserID: userId });

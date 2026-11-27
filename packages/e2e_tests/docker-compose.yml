@@ -1,6 +1,6 @@
 # The web, web-remote and crawler services run the same aio image. BuildKit
 # reuses the layers, so building it for each of them is cheap.
-x-karakeep: &karakeep
+x-vaultdock: &vaultdock
   build:
     dockerfile: docker/Dockerfile
     context: ../../
@@ -11,15 +11,15 @@ x-karakeep: &karakeep
     # without credentials (e.g. from fork PRs). If it's unavailable, buildkit
     # just warns and builds from scratch.
     cache_from:
-      - type=registry,ref=ghcr.io/karakeep-app/karakeep-build-cache:aio-amd64
+      - type=registry,ref=ghcr.io/lzc452/vaultdock-build-cache:aio-amd64
   restart: unless-stopped
 
 services:
   web:
-    <<: *karakeep
+    <<: *vaultdock
     networks: [default, sites]
     ports:
-      - "${KARAKEEP_PORT:-3000}:3000"
+      - "${VAULTDOCK_PORT:-3000}:3000"
     environment:
       DATA_DIR: /tmp
       DB_WAL_MODE: "true"
@@ -42,9 +42,9 @@ services:
   # crawler below. It's only on the default network, so it can't reach the test
   # site or chrome itself: anything it fetched locally would fail.
   web-remote:
-    <<: *karakeep
+    <<: *vaultdock
     ports:
-      - "${KARAKEEP_REMOTE_PORT:-3001}:3000"
+      - "${VAULTDOCK_REMOTE_PORT:-3001}:3000"
     environment:
       DATA_DIR: /tmp
       DB_WAL_MODE: "true"
@@ -58,7 +58,7 @@ services:
   # settings for how pages are fetched and captured, videos are downloaded and
   # assets are parsed are read here.
   sandbox:
-    <<: *karakeep
+    <<: *vaultdock
     user: node
     working_dir: /app/apps/workers
     entrypoint: ["node", "dist/index.js"]
@@ -94,7 +94,7 @@ services:
       MEILI_NO_ANALYTICS: "true"
       MEILI_MASTER_KEY: dummy
   chrome:
-    image: ${KARAKEEP_CHROME_IMAGE:-karakeep-chrome:e2e}
+    image: ${VAULTDOCK_CHROME_IMAGE:-vaultdock-chrome:e2e}
     networks: [sites]
     build:
       context: ../..
@@ -124,13 +124,13 @@ services:
       # Fixed credentials for local tests only.
       GARAGE_DEFAULT_ACCESS_KEY: GK0123456789abcdef0123456789abcdef
       GARAGE_DEFAULT_SECRET_KEY: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
-      GARAGE_DEFAULT_BUCKET: karakeep-test
+      GARAGE_DEFAULT_BUCKET: vaultdock-test
     command: /garage server --single-node --default-bucket
     volumes:
       - ../../docker/garage/garage.toml:/etc/garage.toml:ro
       - garage_data:/data
     healthcheck:
-      test: ["CMD", "/garage", "bucket", "info", "karakeep-test"]
+      test: ["CMD", "/garage", "bucket", "info", "vaultdock-test"]
       interval: 1s
       timeout: 5s
       retries: 30

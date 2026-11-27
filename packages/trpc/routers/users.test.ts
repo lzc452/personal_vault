@@ -41,7 +41,7 @@ vi.mock("@vaultdock/shared/config", async (original) => {
     default: {
       ...mod.default,
       assetsDir: fs.mkdtempSync(
-        path.join(os.tmpdir(), "karakeep-users-test-assets-"),
+        path.join(os.tmpdir(), "vaultdock-users-test-assets-"),
       ),
       auth: {
         ...mod.default.auth,

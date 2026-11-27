@@ -1,6 +1,6 @@
-# Karakeep SDK
+# VaultDock SDK
 
-This package contains the official typescript SDK for the karakeep API.
+This package contains the official typescript SDK for the vaultdock API.
 
 ## Installation
 
@@ -11,12 +11,12 @@ npm install @vaultdock/sdk
 ## Usage
 
 ```typescript
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 // Create a client
 const apiKey = "my-super-secret-key";
-const addr = `https://karakeep.mydomain.com`;
-const client = createKarakeepClient({
+const addr = `https://vaultdock.mydomain.com`;
+const client = createVaultDockClient({
   baseUrl: `${addr}/api/v1/`,
   headers: {
     "Content-Type": "application/json",
@@ -60,5 +60,5 @@ API docs can be found [here](https://docs.karakeep.com/api/karakeep-api).
 
 ## Versioning
 
-- This package follows the minor version of the karakeep server. So new APIs introduced in Karakeep version `0.21.0` will be available in this package starting from version `0.21.0`.
-- Karakeep strives to maintain backward compatibility in its APIs, so older versions of this package should continue working with newer karakeep server versions.
+- This package follows the minor version of the vaultdock server. So new APIs introduced in VaultDock version `0.21.0` will be available in this package starting from version `0.21.0`.
+- VaultDock strives to maintain backward compatibility in its APIs, so older versions of this package should continue working with newer vaultdock server versions.

@@ -1,6 +1,6 @@
 # Model Context Protocol Server (MCP)
 
-Karakeep comes with a Model Context Protocol server that can allow LLMs (like claude and codex) to interact with your karakeep data.
+VaultDock comes with a Model Context Protocol server that can allow LLMs (like claude and codex) to interact with your vaultdock data.
 
 ## Supported Tools
 
@@ -35,14 +35,14 @@ From NPM:
 ```json
 {
   "mcpServers": {
-    "karakeep": {
+    "vaultdock": {
       "command": "npx",
       "args": [
         "@vaultdock/mcp"
       ],
       "env": {
-        "KARAKEEP_API_ADDR": "https://cloud.karakeep.com",
-        "KARAKEEP_API_KEY": "<YOUR_TOKEN>"
+        "VAULTDOCK_API_ADDR": "https://cloud.karakeep.com",
+        "VAULTDOCK_API_KEY": "<YOUR_TOKEN>"
       }
     }
   }
@@ -54,15 +54,15 @@ From Docker:
 ```json
 {
   "mcpServers": {
-    "karakeep": {
+    "vaultdock": {
       "command": "docker",
       "args": [
         "run",
         "-e",
-        "KARAKEEP_API_ADDR=https://cloud.karakeep.com",
+        "VAULTDOCK_API_ADDR=https://cloud.karakeep.com",
         "-e",
-        "KARAKEEP_API_KEY=<YOUR_TOKEN>",
-        "ghcr.io/karakeep-app/karakeep-mcp:latest"
+        "VAULTDOCK_API_KEY=<YOUR_TOKEN>",
+        "ghcr.io/lzc452/vaultdock-mcp:latest"
       ]
     }
   }
@@ -71,7 +71,7 @@ From Docker:
 
 # Usage with Codex Desktop
 
-1. Get an API Key from your Karakeep settings page.
+1. Get an API Key from your VaultDock settings page.
 2. Go to Codex Settings > Integrations > Plugins > Add > Add MCP Server.
 3. Use the following configuration, replacing the placeholder with your API key.
 

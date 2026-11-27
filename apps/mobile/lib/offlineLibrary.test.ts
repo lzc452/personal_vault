@@ -46,7 +46,7 @@ describe("offline library", () => {
   it("treats copies saved before automatic downloads as manual", () => {
     const scope = "legacy";
     save(scope, "a");
-    const storage = instances.get("karakeep-offline-library");
+    const storage = instances.get("vaultdock-offline-library");
     const manifestKey = storage
       ?.getAllKeys()
       .find((key) => key.startsWith("manifest:") && key.endsWith(scope));

@@ -1,6 +1,6 @@
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import { createTestUser, uploadTestAsset } from "../../utils/api";
 import { createTestPdfFileWithText } from "../../utils/assets";
@@ -8,19 +8,19 @@ import { waitUntil } from "../../utils/general";
 import { getTrpcClient } from "../../utils/trpc";
 
 describe("Inference Worker Tests", () => {
-  const port = inject("karakeepPort");
+  const port = inject("vaultdockPort");
 
   if (!port) {
     throw new Error("Missing required environment variables");
   }
 
-  let client: ReturnType<typeof createKarakeepClient>;
+  let client: ReturnType<typeof createVaultDockClient>;
   let trpc: ReturnType<typeof getTrpcClient>;
   let apiKey: string;
 
   beforeEach(async () => {
     apiKey = await createTestUser();
-    client = createKarakeepClient({
+    client = createVaultDockClient({
       baseUrl: `http://localhost:${port}/api/v1/`,
       headers: {
         "Content-Type": "application/json",
@@ -39,7 +39,7 @@ describe("Inference Worker Tests", () => {
       body: {
         type: "text",
         title: "Inference text bookmark",
-        text: "Karakeep should tag this bookmark through the inference worker.",
+        text: "VaultDock should tag this bookmark through the inference worker.",
       },
     });
 
@@ -71,7 +71,7 @@ describe("Inference Worker Tests", () => {
     assert(bookmark);
     expect(bookmark.taggingStatus).toBe("success");
     expect(bookmark.tags.map((tag) => tag.name)).toEqual(
-      expect.arrayContaining(["ai-generated", "karakeep", "worker-test"]),
+      expect.arrayContaining(["ai-generated", "vaultdock", "worker-test"]),
     );
   }, 120000);
 
@@ -84,7 +84,7 @@ describe("Inference Worker Tests", () => {
       body: {
         type: "text",
         title: "Inference text bookmark",
-        text: "Karakeep should summarize this bookmark through the inference worker.",
+        text: "VaultDock should summarize this bookmark through the inference worker.",
       },
     });
 
@@ -120,7 +120,7 @@ describe("Inference Worker Tests", () => {
     assert(bookmark);
     expect(bookmark.summarizationStatus).toBe("success");
     expect(bookmark.summary).toBe(
-      "This page contains a short Hello World test document used to verify Karakeep's inference worker end-to-end.",
+      "This page contains a short Hello World test document used to verify VaultDock's inference worker end-to-end.",
     );
   }, 120000);
 
@@ -228,7 +228,7 @@ describe("Inference Worker Tests", () => {
     assert(bookmark);
     expect(bookmark.summarizationStatus).toBe("success");
     expect(bookmark.summary).toBe(
-      "This page contains a short Hello World test document used to verify Karakeep's inference worker end-to-end.",
+      "This page contains a short Hello World test document used to verify VaultDock's inference worker end-to-end.",
     );
   }, 120000);
 
@@ -282,10 +282,10 @@ describe("Inference Worker Tests", () => {
     expect(bookmark.taggingStatus).toBe("success");
     expect(bookmark.summarizationStatus).toBe("success");
     expect(bookmark.summary).toBe(
-      "This page contains a short Hello World test document used to verify Karakeep's inference worker end-to-end.",
+      "This page contains a short Hello World test document used to verify VaultDock's inference worker end-to-end.",
     );
     expect(bookmark.tags.map((tag) => tag.name)).toEqual(
-      expect.arrayContaining(["ai-generated", "karakeep", "worker-test"]),
+      expect.arrayContaining(["ai-generated", "vaultdock", "worker-test"]),
     );
   }, 120000);
 });

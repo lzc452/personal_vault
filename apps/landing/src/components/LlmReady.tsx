@@ -70,8 +70,8 @@ export default function LlmReady() {
         <div className="w-full flex-1">
           <TerminalCard
             lines={[
-              "npx skills add karakeep-app/karakeep",
-              "karakeep bookmarks list --json",
+              "npx skills add lzc452/personal_vault",
+              "vaultdock bookmarks list --json",
             ]}
           />
         </div>

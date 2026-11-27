@@ -1,5 +1,5 @@
 name: Question / Support Request
-description: Get help with anything related to Karakeep
+description: Get help with anything related to VaultDock
 labels: ["question"]
 body:
   - type: markdown

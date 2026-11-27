@@ -16,7 +16,7 @@ function subscription(
   overrides: Partial<RevenueCatSubscription> = {},
 ): RevenueCatSubscription {
   return {
-    product_id: "karakeep_monthly",
+    product_id: "vaultdock_monthly",
     starts_at: Date.parse("2026-01-01T00:00:00Z"),
     current_period_ends_at: Date.parse("2026-02-01T00:00:00Z"),
     gives_access: true,
@@ -33,7 +33,7 @@ function purchase(
   overrides: Partial<RevenueCatPurchase> = {},
 ): RevenueCatPurchase {
   return {
-    product_id: "karakeep_lifetime",
+    product_id: "vaultdock_lifetime",
     purchased_at: Date.parse("2026-01-01T00:00:00Z"),
     status: "owned",
     environment: "production",
@@ -72,7 +72,7 @@ describe("computeInAppSubscriptionState", () => {
     expect(computeInAppSubscriptionState(customer(), opts)).toEqual({
       status: "active",
       store: "app_store",
-      productId: "karakeep_monthly",
+      productId: "vaultdock_monthly",
       cancelAtPeriodEnd: false,
       billingIssue: false,
       isSandbox: false,
@@ -98,7 +98,7 @@ describe("computeInAppSubscriptionState", () => {
       customer({
         subscriptions: [
           subscription({
-            product_id: "karakeep_yearly",
+            product_id: "vaultdock_yearly",
             current_period_ends_at: Date.parse("2027-01-01T00:00:00Z"),
             gives_access: false,
             status: "expired",
@@ -110,7 +110,7 @@ describe("computeInAppSubscriptionState", () => {
     );
     expect(state).toMatchObject({
       status: "active",
-      productId: "karakeep_monthly",
+      productId: "vaultdock_monthly",
     });
   });
 
@@ -138,7 +138,7 @@ describe("computeInAppSubscriptionState", () => {
     expect(state).toMatchObject({
       status: "active",
       store: "app_store",
-      productId: "karakeep_lifetime",
+      productId: "vaultdock_lifetime",
       endDate: null,
     });
   });

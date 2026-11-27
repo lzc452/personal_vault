@@ -6,8 +6,8 @@ import type { AppRouter } from "@vaultdock/trpc/routers/_app";
 export type TrpcClient = ReturnType<typeof getTrpcClient>;
 
 export function getTrpcClient(apiKey?: string) {
-  if (!process.env.KARAKEEP_PORT) {
-    throw new Error("KARAKEEP_PORT is not set. Did you start the containers?");
+  if (!process.env.VAULTDOCK_PORT) {
+    throw new Error("VAULTDOCK_PORT is not set. Did you start the containers?");
   }
 
   return createTRPCClient<AppRouter>({

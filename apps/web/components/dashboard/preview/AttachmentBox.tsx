@@ -71,7 +71,7 @@ function EmptyActionSlot() {
   );
 }
 
-const OPEN_STORAGE_KEY = "karakeep.preview.attachmentsOpen";
+const OPEN_STORAGE_KEY = "vaultdock.preview.attachmentsOpen";
 
 /** Collapsed until opened, and stays as it was last left. */
 function useRememberedOpen() {

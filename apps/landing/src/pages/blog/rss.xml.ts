@@ -27,9 +27,9 @@ export const GET: APIRoute = async () => {
   ].sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
 
   return rss({
-    title: "Karakeep Blog",
+    title: "VaultDock Blog",
     description:
-      "Release notes, guides, and stories from building Karakeep, the open-source, self-hostable bookmark manager with AI tagging.",
+      "Release notes, guides, and stories from building VaultDock, the open-source, self-hostable bookmark manager with AI tagging.",
     site: BASE_URL,
     trailingSlash: true,
     items,

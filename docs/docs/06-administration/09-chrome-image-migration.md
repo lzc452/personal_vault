@@ -1,6 +1,6 @@
-# Migrating to the Karakeep Chrome Image
+# Migrating to the VaultDock Chrome Image
 
-Karakeep now publishes its own tested Chrome image instead of relying on the
+VaultDock now publishes its own tested Chrome image instead of relying on the
 unmaintained Alpine Chrome image. If you maintain a custom Compose file, update
 the `chrome` service with the following diff:
 
@@ -8,7 +8,7 @@ the `chrome` service with the following diff:
  services:
    chrome:
 -    image: gcr.io/zenika-hub/alpine-chrome:124
-+    image: ghcr.io/karakeep-app/karakeep-chrome:release
++    image: ghcr.io/lzc452/vaultdock-chrome:release
      restart: unless-stopped
 +    init: true
      command:
@@ -28,7 +28,7 @@ that port conflicts with the forwarding setup. The entrypoint also supplies
 `--no-sandbox`, so removing the duplicate Compose argument does not enable the
 Chromium sandbox.
 
-The connection used by Karakeep does not change:
+The connection used by VaultDock does not change:
 
 ```yaml
 environment:
@@ -42,8 +42,8 @@ docker compose pull chrome
 docker compose up -d chrome
 ```
 
-The migration does not change Karakeep data or require a database migration.
-The `release` tag follows the browser image promoted for stable Karakeep
+The migration does not change VaultDock data or require a database migration.
+The `release` tag follows the browser image promoted for stable VaultDock
 deployments. To control browser upgrades independently, replace `release` with
 an immutable versioned tag from the
-[Karakeep Chrome package](https://github.com/karakeep-app/karakeep/pkgs/container/karakeep-chrome).
+[VaultDock Chrome package](https://github.com/karakeep-app/karakeep/pkgs/container/karakeep-chrome).

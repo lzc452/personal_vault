@@ -6,7 +6,7 @@ const SAME_ORIGIN_BASE = "http://redirect-check.invalid";
  * Validates a redirect URL to prevent open redirect attacks.
  * Only allows:
  * - Relative paths that stay on the current origin (returned normalized)
- * - The karakeep:// scheme for the mobile app
+ * - The vaultdock:// scheme for the mobile app
  *
  * @returns The validated URL if valid, otherwise undefined.
  */
@@ -42,8 +42,8 @@ export function validateRedirectUrl(
     return `${resolved.pathname}${resolved.search}${resolved.hash}`;
   }
 
-  // Allow karakeep:// scheme for mobile app deep links
-  if (url.startsWith("karakeep://")) {
+  // Allow vaultdock:// scheme for mobile app deep links
+  if (url.startsWith("vaultdock://")) {
     return url;
   }
 
@@ -55,5 +55,5 @@ export function validateRedirectUrl(
  * Checks if the redirect URL is a mobile app deep link.
  */
 export function isMobileAppRedirect(url: string): boolean {
-  return url.startsWith("karakeep://");
+  return url.startsWith("vaultdock://");
 }

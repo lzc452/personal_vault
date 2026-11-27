@@ -322,12 +322,12 @@
       "import_bookmarks_from_pocket_export": "从 Pocket 导出文件导入书签",
       "import_bookmarks_from_matter_export": "从 Matter 导出文件导入书签",
       "import_bookmarks_from_omnivore_export": "从 Omnivore 导出文件导入书签",
-      "import_bookmarks_from_karakeep_export": "从 Karakeep 导出文件导入书签",
+      "import_bookmarks_from_vaultdock_export": "从 VaultDock 导出文件导入书签",
       "export_links_and_notes": "JSON 包含链接、文本笔记、标题、标签和列表。HTML 仅包含链接、标题和标签。",
       "imported_bookmarks": "已导入的书签",
       "export_title": "导出",
       "export_format": "格式",
-      "export_format_json": "JSON（Karakeep 格式）",
+      "export_format_json": "JSON（VaultDock 格式）",
       "export_format_netscape": "HTML（Netscape 格式）",
       "export_action": "导出书签",
       "import_title": "导入",
@@ -718,7 +718,7 @@
       "payment_failed_title": "您的上次付款失败",
       "payment_failed_description": "我们无法从您的付款方式扣款。请更新付款方式以保留付费计划。在此期间我们会重试扣款，如果所有重试均失败，您的计划将切换为免费计划。",
       "payment_failed_description_in_app": "我们无法从您的付款方式扣款。请在 App Store 或 Google Play 的订阅设置中更新付款方式，以保留付费计划。",
-      "upgrade_from_mobile_app": "如需升级到付费计划，请使用 Karakeep 移动应用。",
+      "upgrade_from_mobile_app": "如需升级到付费计划，请使用 VaultDock 移动应用。",
       "managed_by_app_store": "您的订阅是通过 App Store 购买的。您可以在 Apple 账户的订阅设置中管理它。",
       "managed_by_play_store": "您的订阅是通过 Google Play 购买的。您可以在 Google Play 商店的订阅设置中管理它。",
       "managed_by_mobile_app": "您的订阅是通过移动应用购买的。您可以在设备的订阅设置中管理它。",
@@ -1558,7 +1558,7 @@
     "is_from_source": "来源是",
     "is_not_from_source": "来源不是",
     "mode_label": "搜索模式",
-    "mode_label_description": "选择 Karakeep 查找匹配书签的方式。",
+    "mode_label_description": "选择 VaultDock 查找匹配书签的方式。",
     "mode_keyword": "关键词",
     "mode_keyword_description": "匹配标题、内容、URL 和备注中的精确词汇。几乎瞬间完成。",
     "mode_hybrid": "混合",
@@ -1655,7 +1655,7 @@
   },
   "wrapped": {
     "title": "你的 {{year}} 年终报告",
-    "subtitle": "Karakeep 年度回顾",
+    "subtitle": "VaultDock 年度回顾",
     "banner": {
       "title": "你的 2025 年度报告已准备就绪！",
       "description": "查看你一年来的书签",
@@ -1696,7 +1696,7 @@
         "assets": "资产"
       }
     },
-    "footer": "用 Karakeep 制作",
+    "footer": "用 VaultDock 制作",
     "share": "分享",
     "download": "下载",
     "close": "关闭",
@@ -1727,7 +1727,7 @@
   },
   "problem_report": {
     "title": "报告问题",
-    "description": "告诉我们出了什么问题。您的报告将通过电子邮件发送给此 Karakeep 实例的管理员。",
+    "description": "告诉我们出了什么问题。您的报告将通过电子邮件发送给此 VaultDock 实例的管理员。",
     "category": "这是哪类问题？",
     "categories": {
       "bug": "某些功能无法正常工作",

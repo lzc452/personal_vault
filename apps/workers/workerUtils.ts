@@ -1,13 +1,13 @@
 import { eq } from "drizzle-orm";
 
-import { db, KarakeepDBTransaction } from "@vaultdock/db";
+import { db, VaultDockDBTransaction } from "@vaultdock/db";
 import { assets, AssetTypes, bookmarks } from "@vaultdock/db/schema";
 
 type DBAssetType = typeof assets.$inferInsert;
 export function updateAsset(
   oldAssetId: string | undefined,
   newAsset: DBAssetType,
-  txn: KarakeepDBTransaction,
+  txn: VaultDockDBTransaction,
 ) {
   if (oldAssetId) {
     txn.delete(assets).where(eq(assets.id, oldAssetId)).run();

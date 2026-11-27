@@ -13,8 +13,8 @@ ARG GOOGLE_CHROME_VERSION=158.0.8127.88
 ARG BUILD_REVISION=unknown
 ARG BUILD_CREATED=unknown
 
-LABEL org.opencontainers.image.title="Karakeep Chrome" \
-      org.opencontainers.image.description="Headless Chrome tested and distributed for Karakeep" \
+LABEL org.opencontainers.image.title="VaultDock Chrome" \
+      org.opencontainers.image.description="Headless Chrome tested and distributed for VaultDock" \
       org.opencontainers.image.source="https://github.com/karakeep-app/karakeep" \
       org.opencontainers.image.revision="${BUILD_REVISION}" \
       org.opencontainers.image.created="${BUILD_CREATED}" \
@@ -36,10 +36,10 @@ RUN apt-get update \
         "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_${GOOGLE_CHROME_VERSION}-1_amd64.deb" \
       && apt-get install -y --no-install-recommends /tmp/google-chrome.deb \
       && rm /tmp/google-chrome.deb \
-      && ln -s /usr/bin/google-chrome-stable /usr/local/bin/karakeep-chrome; \
+      && ln -s /usr/bin/google-chrome-stable /usr/local/bin/vaultdock-chrome; \
     else \
       apt-get install -y --no-install-recommends chromium \
-      && ln -s /usr/bin/chromium /usr/local/bin/karakeep-chrome; \
+      && ln -s /usr/bin/chromium /usr/local/bin/vaultdock-chrome; \
     fi \
  && apt-get purge -y curl \
  && apt-get autoremove -y \

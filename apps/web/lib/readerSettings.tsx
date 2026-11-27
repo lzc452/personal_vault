@@ -17,7 +17,7 @@ import {
   ReaderSettingsPartial,
 } from "@vaultdock/shared/types/readers";
 
-const LOCAL_STORAGE_KEY = "karakeep-reader-settings";
+const LOCAL_STORAGE_KEY = "vaultdock-reader-settings";
 
 function getLocalOverridesFromStorage(): ReaderSettingsPartial {
   if (typeof window === "undefined") return {};

@@ -2,23 +2,23 @@
 sidebar_label: "Arch Linux"
 ---
 
-# Install Karakeep on Arch Linux
+# Install VaultDock on Arch Linux
 
 ## Installation
 
-> [Karakeep on AUR](https://aur.archlinux.org/packages/karakeep) is not maintained by the karakeep official.
+> [VaultDock on AUR](https://aur.archlinux.org/packages/karakeep) is not maintained by the vaultdock official.
 
-1. Install karakeep
+1. Install vaultdock
 
     ```shell
-    paru -S karakeep
+    paru -S vaultdock
     ```
 
 2. (**Optional**) Install optional dependencies
 
     ```shell
-    # karakeep-cli: karakeep cli tool
-    paru -S karakeep-cli
+    # vaultdock-cli: vaultdock cli tool
+    paru -S vaultdock-cli
 
     # ollama: for automatic tagging
     sudo pacman -S ollama
@@ -31,31 +31,31 @@ sidebar_label: "Arch Linux"
 
 3. Set up
 
-    Environment variables can be set in `/etc/karakeep/karakeep.env` according to [configuration page](../03-configuration/01-environment-variables.md). **The environment variables that are not specified in `/etc/karakeep/karakeep.env` need to be added by yourself.**
+    Environment variables can be set in `/etc/vaultdock/vaultdock.env` according to [configuration page](../03-configuration/01-environment-variables.md). **The environment variables that are not specified in `/etc/vaultdock/vaultdock.env` need to be added by yourself.**
 
 4. Enable service
 
     ```shell
-    sudo systemctl enable --now karakeep.target
+    sudo systemctl enable --now vaultdock.target
     ```
 
     Then visit `http://localhost:3000` and you should be greated with the sign in page.
 
 ## Services and Ports
 
-`karakeep.target` include 3 services: `karakeep-web.service`, `karakeep-works.service`, `karakeep-browser.service`.
+`vaultdock.target` include 3 services: `vaultdock-web.service`, `vaultdock-works.service`, `vaultdock-browser.service`.
 
-- `karakeep-web.service`: Provide karakeep webui service, uses `3000` port by default.
+- `vaultdock-web.service`: Provide vaultdock webui service, uses `3000` port by default.
 
-- `karakeep-workers.service`: Provide karakeep workers service, no port.
+- `vaultdock-workers.service`: Provide vaultdock workers service, no port.
 
-- `karakeep-browser.service`: Provide browser headless service, uses `9222` port by default.
+- `vaultdock-browser.service`: Provide browser headless service, uses `9222` port by default.
 
-Now `karakeep` depends on `meilisearch`, and `karakeep-workers.service` wants `meilisearch.service`, starting `karakeep.target` will start `meilisearch.service` at the same time.
+Now `vaultdock` depends on `meilisearch`, and `vaultdock-workers.service` wants `meilisearch.service`, starting `vaultdock.target` will start `meilisearch.service` at the same time.
 
-## How to Migrate from Hoarder to Karakeep
+## How to Migrate from Hoarder to VaultDock
 
-The PKGBUILD has been fully updated to replace all references to `hoarder` with `karakeep`. If you want to preserve your existing `hoarder` data during the upgrade, please follow the steps below:
+The PKGBUILD has been fully updated to replace all references to `hoarder` with `vaultdock`. If you want to preserve your existing `hoarder` data during the upgrade, please follow the steps below:
 
 **1. Stop the old services**
 
@@ -72,28 +72,28 @@ paru -R hoarder
 
 **3. Rename the old data directory**
 ```shell
-sudo mv /var/lib/hoarder /var/lib/karakeep
+sudo mv /var/lib/hoarder /var/lib/vaultdock
 ```
 
-**4. Install Karakeep**
+**4. Install VaultDock**
 ```shell
-paru -S karakeep
+paru -S vaultdock
 ```
 
 **5. Fix ownership of the data directory**
 ```shell
-sudo chown -R karakeep:karakeep /var/lib/karakeep
+sudo chown -R vaultdock:vaultdock /var/lib/vaultdock
 ```
 
-**6. Set Karakeep**  
-Edit `/etc/karakeep/karakeep.env` according to [configuration page](../03-configuration/01-environment-variables.md). **The environment variables that are not specified in `/etc/karakeep/karakeep.env` need to be added by yourself.**
+**6. Set VaultDock**  
+Edit `/etc/vaultdock/vaultdock.env` according to [configuration page](../03-configuration/01-environment-variables.md). **The environment variables that are not specified in `/etc/vaultdock/vaultdock.env` need to be added by yourself.**
 
-Or you can copy old hoarder env file to karakeep:
+Or you can copy old hoarder env file to vaultdock:
 ```shell
-sudo cp -f /etc/hoarder/hoarder.env /etc/karakeep/karakeep.env
+sudo cp -f /etc/hoarder/hoarder.env /etc/vaultdock/vaultdock.env
 ```
 
-**7. Start Karakeep**
+**7. Start VaultDock**
 ```shell
-sudo systemctl enable --now karakeep.target
+sudo systemctl enable --now vaultdock.target
 ```

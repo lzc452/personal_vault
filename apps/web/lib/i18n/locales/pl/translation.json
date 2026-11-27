@@ -256,12 +256,12 @@
       "page_description": "Przenieś zakładki z innych usług lub pobierz kopię swoich.",
       "import_export_bookmarks": "Import / eksport zakładek",
       "import_bookmarks_from_omnivore_export": "Importuj zakładki z eksportu Omnivore",
-      "import_bookmarks_from_karakeep_export": "Importuj zakładki z eksportu Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Importuj zakładki z eksportu VaultDock",
       "export_links_and_notes": "JSON zawiera linki, notatki tekstowe, tytuły, tagi i listy. HTML zawiera tylko linki, tytuły i tagi.",
       "imported_bookmarks": "Zaimportowane zakładki",
       "export_title": "Eksport",
       "export_format": "Format",
-      "export_format_json": "JSON (format Karakeep)",
+      "export_format_json": "JSON (format VaultDock)",
       "export_format_netscape": "HTML (format Netscape)",
       "export_action": "Eksportuj zakładki",
       "import_title": "Import",
@@ -742,7 +742,7 @@
       "payment_failed_title": "Twoja ostatnia płatność nie powiodła się",
       "payment_failed_description": "Nie udało się obciążyć Twojej metody płatności. Zaktualizuj ją, aby zachować plan płatny. W międzyczasie ponowimy próbę obciążenia, a jeśli wszystkie próby się nie powiodą, Twój plan zmieni się na darmowy.",
       "payment_failed_description_in_app": "Nie udało się obciążyć Twojej metody płatności. Zaktualizuj ją w ustawieniach subskrypcji App Store lub Google Play, aby zachować plan płatny.",
-      "upgrade_from_mobile_app": "Aby przejść na plan płatny, użyj aplikacji mobilnej Karakeep.",
+      "upgrade_from_mobile_app": "Aby przejść na plan płatny, użyj aplikacji mobilnej VaultDock.",
       "managed_by_app_store": "Twoja subskrypcja została kupiona przez App Store. Możesz nią zarządzać w ustawieniach subskrypcji swojego konta Apple.",
       "managed_by_play_store": "Twoja subskrypcja została kupiona przez Google Play. Możesz nią zarządzać w ustawieniach subskrypcji Sklepu Google Play.",
       "managed_by_mobile_app": "Twoja subskrypcja została kupiona przez aplikację mobilną. Możesz nią zarządzać w ustawieniach subskrypcji swojego urządzenia.",
@@ -1630,7 +1630,7 @@
     "is_from_source": "Źródło to",
     "is_not_from_source": "To nie jest źródło",
     "mode_label": "Tryb wyszukiwania",
-    "mode_label_description": "Wybierz, w jaki sposób Karakeep znajduje pasujące zakładki.",
+    "mode_label_description": "Wybierz, w jaki sposób VaultDock znajduje pasujące zakładki.",
     "mode_keyword": "Słowo kluczowe",
     "mode_keyword_description": "Dopasuj dokładne słowa w tytułach, treści, adresach URL i notatkach. Prawie natychmiastowe.",
     "mode_hybrid": "Hybrydowy",
@@ -1712,7 +1712,7 @@
   },
   "wrapped": {
     "title": "Podsumowanie {{year}}",
-    "subtitle": "Rok w Karakeep",
+    "subtitle": "Rok w VaultDock",
     "banner": {
       "title": "Twoje podsumowanie 2025 jest gotowe!",
       "description": "Zobacz swój rok w zakładkach",
@@ -1753,7 +1753,7 @@
         "assets": "Zasoby"
       }
     },
-    "footer": "Stworzone z Karakeep",
+    "footer": "Stworzone z VaultDock",
     "share": "Udostępnij",
     "download": "Pobierz",
     "close": "Zamknij",
@@ -1784,7 +1784,7 @@
   },
   "problem_report": {
     "title": "Zgłoś problem",
-    "description": "Opisz, co poszło nie tak. Twoje zgłoszenie zostanie wysłane e-mailem do administratora tej instancji Karakeep.",
+    "description": "Opisz, co poszło nie tak. Twoje zgłoszenie zostanie wysłane e-mailem do administratora tej instancji VaultDock.",
     "category": "Jakiego rodzaju jest to problem?",
     "categories": {
       "bug": "Coś nie działa",

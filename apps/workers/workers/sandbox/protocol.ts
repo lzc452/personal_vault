@@ -174,7 +174,7 @@ export function jsonPart<N extends JsonPartName>(
 
 /** Writes a multipart body, one part at a time. */
 export class MultipartWriter {
-  readonly boundary = `karakeep-${randomUUID()}`;
+  readonly boundary = `vaultdock-${randomUUID()}`;
   readonly contentType = `multipart/form-data; boundary=${this.boundary}`;
 
   /** The whole body, for when all the parts are ready. */

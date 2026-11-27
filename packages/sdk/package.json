@@ -2,11 +2,11 @@
   "$schema": "https://json.schemastore.org/package.json",
   "name": "@vaultdock/sdk",
   "version": "0.35.0",
-  "description": "Typescript SDK for Karakeep",
+  "description": "Typescript SDK for VaultDock",
   "license": "GNU Affero General Public License version 3",
   "keywords": [
     "hoarder",
-    "karakeep",
+    "vaultdock",
     "sdk"
   ],
   "main": "./src/index.ts",
@@ -31,8 +31,8 @@
   },
   "//": "`generate` runs openapi-typescript through pnpm dlx on TypeScript 6 because openapi-typescript doesn't support TypeScript 7 yet (https://github.com/openapi-ts/openapi-typescript/issues/2841). Once a release does, make it a devDependency again and run it directly.",
   "scripts": {
-    "build": "vite build && tsc -p tsconfig.build.json && node -e \"require('node:fs').copyFileSync('src/karakeep-api.d.ts', 'dist/karakeep-api.d.ts')\"",
-    "generate": "pnpm dlx --package=typescript@6.0.3 --package=openapi-typescript@7.13.0 openapi-typescript ../open-api/karakeep-openapi-spec.json -o src/karakeep-api.d.ts && oxfmt src/karakeep-api.d.ts",
+    "build": "vite build && tsc -p tsconfig.build.json && node -e \"require('node:fs').copyFileSync('src/vaultdock-api.d.ts', 'dist/vaultdock-api.d.ts')\"",
+    "generate": "pnpm dlx --package=typescript@6.0.3 --package=openapi-typescript@7.13.0 openapi-typescript ../open-api/vaultdock-openapi-spec.json -o src/vaultdock-api.d.ts && oxfmt src/vaultdock-api.d.ts",
     "run": "node --import tsx src/index.ts",
     "lint": "oxlint --ignore-path=../../.gitignore .",
     "lint:fix": "oxlint --ignore-path=../../.gitignore . --fix",

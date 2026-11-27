@@ -21,8 +21,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Karakeep",
-  applicationName: "Karakeep",
+  title: "VaultDock",
+  applicationName: "VaultDock",
   description:
     "The Bookmark Everything app. Hoard links, notes, and images and they will get automatically tagged with AI.",
   icons: {
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   appleWebApp: {
     capable: true,
-    title: "Karakeep",
+    title: "VaultDock",
   },
   formatDetection: {
     telephone: false,

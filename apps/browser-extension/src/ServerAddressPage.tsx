@@ -109,7 +109,7 @@ export default function ServerAddressPage() {
           id="address"
           name="address"
           value={serverAddress}
-          placeholder="https://cloud.karakeep.com"
+          placeholder="https://vault.appdockai.cn"
           autoComplete="url"
           autoFocus
           onChange={(e) => {
@@ -118,7 +118,7 @@ export default function ServerAddressPage() {
           }}
         />
         <p className="text-xs text-muted-foreground">
-          Use https://cloud.karakeep.com for Karakeep Cloud, or the address of
+          Use https://vault.appdockai.cn for the self-hosted instance, or the address of
           your self-hosted instance.
         </p>
       </section>

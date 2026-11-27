@@ -1,7 +1,7 @@
-# Karakeep MCP Server
+# VaultDock MCP Server
 
-This is the Karakeep MCP server, which is a server that can be used to interact
-with Karakeep from other tools.
+This is the VaultDock MCP server, which is a server that can be used to interact
+with VaultDock from other tools.
 
 ## Supported Tools
 
@@ -48,15 +48,15 @@ From NPM:
 ```json
 {
   "mcpServers": {
-    "karakeep": {
+    "vaultdock": {
       "command": "npx",
       "args": [
         "@vaultdock/mcp"
       ],
       "env": {
-        "KARAKEEP_API_ADDR": "https://<YOUR_SERVER_ADDR>",
-        "KARAKEEP_API_KEY": "<YOUR_TOKEN>",
-        "KARAKEEP_CUSTOM_HEADERS": "{\"CF-Access-Client-Id\": \"...\", \"CF-Access-Client-Secret\": \"...\"}"
+        "VAULTDOCK_API_ADDR": "https://<YOUR_SERVER_ADDR>",
+        "VAULTDOCK_API_KEY": "<YOUR_TOKEN>",
+        "VAULTDOCK_CUSTOM_HEADERS": "{\"CF-Access-Client-Id\": \"...\", \"CF-Access-Client-Secret\": \"...\"}"
       }
     }
   }
@@ -68,17 +68,17 @@ From Docker:
 ```json
 {
   "mcpServers": {
-    "karakeep": {
+    "vaultdock": {
       "command": "docker",
       "args": [
         "run",
         "-e",
-        "KARAKEEP_API_ADDR=https://<YOUR_SERVER_ADDR>",
+        "VAULTDOCK_API_ADDR=https://<YOUR_SERVER_ADDR>",
         "-e",
-        "KARAKEEP_API_KEY=<YOUR_TOKEN>",
+        "VAULTDOCK_API_KEY=<YOUR_TOKEN>",
         "-e",
-        "KARAKEEP_CUSTOM_HEADERS={\"CF-Access-Client-Id\": \"...\", \"CF-Access-Client-Secret\": \"...\"}",
-        "ghcr.io/karakeep-app/karakeep-mcp:latest"
+        "VAULTDOCK_CUSTOM_HEADERS={\"CF-Access-Client-Id\": \"...\", \"CF-Access-Client-Secret\": \"...\"}",
+        "ghcr.io/lzc452/vaultdock-mcp:latest"
       ]
     }
   }

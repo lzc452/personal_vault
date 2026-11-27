@@ -30,11 +30,11 @@ jobs:
       - name: Upload Extension Archive (chrome)
         uses: actions/upload-artifact@v4.6.2
         with:
-          name: karakeep-extension-chrome
+          name: vaultdock-extension-chrome
           path: apps/browser-extension/dist-chrome/*
 
       - name: Upload Extension Archive (firefox)
         uses: actions/upload-artifact@v4.6.2
         with:
-          name: karakeep-extension-firefox
+          name: vaultdock-extension-firefox
           path: apps/browser-extension/dist-firefox/*

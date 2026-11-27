@@ -28,7 +28,7 @@ declare global {
   // initialized logger state on globalThis lets instrumentation and routes share
   // the same logger instance.
   // eslint-disable-next-line no-var
-  var __karakeepEventLogger: EventLoggerState | undefined;
+  var __vaultdockEventLogger: EventLoggerState | undefined;
 }
 
 type EventLogFields<T extends EventLogType> = Omit<
@@ -37,8 +37,8 @@ type EventLogFields<T extends EventLogType> = Omit<
 >;
 
 const eventLoggerState =
-  globalThis.__karakeepEventLogger ??
-  (globalThis.__karakeepEventLogger = {
+  globalThis.__vaultdockEventLogger ??
+  (globalThis.__vaultdockEventLogger = {
     eventStorage: new AsyncLocalStorage<LogEventContext>(),
     winstonLogger: null,
     loggerProvider: null,

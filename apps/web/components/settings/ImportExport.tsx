@@ -41,7 +41,7 @@ const IMPORT_PROVIDERS: {
   accept: string;
 }[] = [
   { source: "html", name: "HTML", accept: ".html" },
-  { source: "karakeep", name: "Karakeep", accept: ".json" },
+  { source: "vaultdock", name: "VaultDock", accept: ".json" },
   { source: "instapaper", name: "Instapaper", accept: ".csv" },
   { source: "linkwarden", name: "Linkwarden", accept: ".json" },
   { source: "matter", name: "Matter", accept: ".csv" },
@@ -74,7 +74,7 @@ function ExportSection() {
         ?.match(/filename\*?=(?:UTF-8''|")?([^"]+)/i);
       const filename = match
         ? match[1]
-        : `karakeep-export-${new Date().toISOString()}.${format}`;
+        : `vaultdock-export-${new Date().toISOString()}.${format}`;
       return { blob: res.blob(), filename };
     },
     enabled: false,

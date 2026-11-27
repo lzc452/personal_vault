@@ -5,7 +5,7 @@ import type { AppRouter } from "@vaultdock/trpc/routers/_app";
 
 export function getTrpcClient(
   apiKey?: string,
-  port = process.env.KARAKEEP_PORT,
+  port = process.env.VAULTDOCK_PORT,
 ) {
   return createTRPCClient<AppRouter>({
     links: [

@@ -1,6 +1,6 @@
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import { createTestUser } from "../../utils/api";
 import { waitUntil } from "../../utils/general";
@@ -11,19 +11,19 @@ interface MeiliVectorDocument {
 }
 
 describe("Embeddings Worker Tests", () => {
-  const karakeepPort = inject("karakeepPort");
+  const vaultdockPort = inject("vaultdockPort");
   const meiliPort = inject("meiliPort");
 
-  if (!karakeepPort || !meiliPort) {
+  if (!vaultdockPort || !meiliPort) {
     throw new Error("Missing required environment variables");
   }
 
-  let client: ReturnType<typeof createKarakeepClient>;
+  let client: ReturnType<typeof createVaultDockClient>;
   let apiKey: string;
 
   beforeEach(async () => {
     apiKey = await createTestUser();
-    client = createKarakeepClient({
+    client = createVaultDockClient({
       baseUrl: `http://localhost:${karakeepPort}/api/v1/`,
       headers: {
         "Content-Type": "application/json",
@@ -37,7 +37,7 @@ describe("Embeddings Worker Tests", () => {
       body: {
         type: "text",
         title: "Embedding worker text bookmark",
-        text: "Karakeep should generate and index an embedding for this bookmark.",
+        text: "VaultDock should generate and index an embedding for this bookmark.",
       },
     });
 

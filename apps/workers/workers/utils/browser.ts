@@ -284,7 +284,7 @@ async function loadAdblocker(): Promise<void> {
   logger.info("[crawler] Loading adblocker ...");
   const globalBlockerResult = await tryCatch(
     PlaywrightBlocker.fromPrebuiltFull(fetchWithProxy, {
-      path: path.join(os.tmpdir(), "karakeep_adblocker.bin"),
+      path: path.join(os.tmpdir(), "vaultdock_adblocker.bin"),
       read: fs.readFile,
       write: fs.writeFile,
     }),

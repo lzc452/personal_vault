@@ -1,12 +1,12 @@
-# Karakeep
+# VaultDock
 
-> Karakeep is an open source, self-hostable bookmark manager for saving links, notes, images, and PDFs. It supports archival, full-text and semantic search, rules, and optional AI tagging and summaries.
+> VaultDock is an open source, self-hostable bookmark manager for saving links, notes, images, and PDFs. It supports archival, full-text and semantic search, rules, and optional AI tagging and summaries.
 
 For AI agents and automation, use the tools below.
 
 ## Command line tool
 
-Use the Karakeep CLI to manage bookmarks, lists, tags, and imports from the terminal.
+Use the VaultDock CLI to manage bookmarks, lists, tags, and imports from the terminal.
 
 - [CLI documentation](https://docs.karakeep.com/integrations/command-line)
 - [npm package](https://www.npmjs.com/package/@vaultdock/cli)
@@ -14,7 +14,7 @@ Use the Karakeep CLI to manage bookmarks, lists, tags, and imports from the term
 
 ## MCP server
 
-Connect Karakeep to Claude Desktop and other MCP clients.
+Connect VaultDock to Claude Desktop and other MCP clients.
 
 - [MCP documentation](https://docs.karakeep.com/integrations/mcp)
 - [npm package](https://www.npmjs.com/package/@vaultdock/mcp)
@@ -22,16 +22,16 @@ Connect Karakeep to Claude Desktop and other MCP clients.
 
 ## Skills
 
-Teach compatible agents how to search, save, and organize content in Karakeep.
+Teach compatible agents how to search, save, and organize content in VaultDock.
 
 - [Agent skills documentation](https://docs.karakeep.com/integrations/agentic-skills)
-- [Karakeep skill](https://raw.githubusercontent.com/karakeep-app/karakeep/refs/heads/main/skills/SKILL.md)
+- [VaultDock skill](https://raw.githubusercontent.com/karakeep-app/karakeep/refs/heads/main/skills/SKILL.md)
 - [skills.sh](https://skills.sh/karakeep-app/karakeep/karakeep)
 - [ClawHub](https://clawhub.ai/karakeep/karakeep-app)
 
 ## Documentation
 
-Guides for installing, configuring, using, and administering Karakeep.
+Guides for installing, configuring, using, and administering VaultDock.
 
 - [Documentation](https://docs.karakeep.com)
 - [Installation](https://docs.karakeep.com/installation/docker)
@@ -49,14 +49,14 @@ Use the authenticated HTTP API to manage bookmarks, lists, tags, highlights, ass
 
 ## TypeScript SDK
 
-The official TypeScript client for the Karakeep API.
+The official TypeScript client for the VaultDock API.
 
 - [npm package](https://www.npmjs.com/package/@vaultdock/sdk)
 - [Repository](https://github.com/karakeep-app/karakeep/tree/main/packages/sdk)
 
 ## Self-hosting
 
-Run Karakeep on your own infrastructure using Docker, Kubernetes, or a supported community package.
+Run VaultDock on your own infrastructure using Docker, Kubernetes, or a supported community package.
 
 - [Docker installation](https://docs.karakeep.com/installation/docker)
 - [Kubernetes installation](https://docs.karakeep.com/installation/kubernetes)
@@ -65,9 +65,9 @@ Run Karakeep on your own infrastructure using Docker, Kubernetes, or a supported
 
 ## Cloud and pricing
 
-Use the managed Karakeep service without running your own server.
+Use the managed VaultDock service without running your own server.
 
-- [Karakeep Cloud](https://cloud.karakeep.com)
+- [VaultDock Cloud](https://cloud.karakeep.com)
 - [Pricing (Markdown)](https://karakeep.com/pricing.md)
 - [Pricing (HTML)](https://karakeep.com/pricing)
 

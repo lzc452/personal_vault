@@ -1,6 +1,6 @@
-# Karakeep Benchmarks
+# VaultDock Benchmarks
 
-This package spins up a production-like Karakeep stack in Docker, seeds it with a sizeable dataset, then benchmarks a handful of high-signal APIs.
+This package spins up a production-like VaultDock stack in Docker, seeds it with a sizeable dataset, then benchmarks a handful of high-signal APIs.
 
 ## Usage
 

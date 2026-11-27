@@ -37,7 +37,7 @@ describe("getClientIp", () => {
 
   test("skips every trusted proxy in a chain", () => {
     // Two inner proxies on private addresses in front of the one connecting
-    // to Karakeep (which never appears in the header).
+    // to VaultDock (which never appears in the header).
     expect(
       ipFor(
         { "x-forwarded-for": "1.2.3.4, 203.0.113.7, 127.0.0.1, 172.18.0.5" },

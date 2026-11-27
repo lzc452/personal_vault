@@ -81,7 +81,7 @@ export default function CreateInviteDialog({
         <DialogHeader>
           <DialogTitle>{t("admin.invites.send_user_invitation")}</DialogTitle>
           <DialogDescription>
-            Send an invitation to a new user to join Karakeep. They&apos;ll
+            Send an invitation to a new user to join VaultDock. They&apos;ll
             receive an email with instructions to create their account and will
             be assigned the &quot;user&quot; role.
           </DialogDescription>

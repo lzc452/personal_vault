@@ -1,6 +1,6 @@
 import { eq } from "drizzle-orm";
 
-import type { KarakeepDBTransaction } from "@vaultdock/db";
+import type { VaultDockDBTransaction } from "@vaultdock/db";
 import { inAppSubscriptions, subscriptions, users } from "@vaultdock/db/schema";
 import serverConfig from "@vaultdock/shared/config";
 
@@ -13,7 +13,7 @@ export function isPaidStatus(status: string | null | undefined) {
 }
 
 export function getActivePaidSubscriptionProvider(
-  trx: KarakeepDBTransaction,
+  trx: VaultDockDBTransaction,
   userId: string,
 ): "stripe" | "in_app" | null {
   const stripeSubscription = trx
@@ -48,7 +48,7 @@ export function getActivePaidSubscriptionProvider(
  * - Otherwise, the user is moved to the free tier.
  */
 export function applyUserTierQuotas(
-  trx: KarakeepDBTransaction,
+  trx: VaultDockDBTransaction,
   userId: string,
 ): "paid" | "free" | "manual" {
   if (getActivePaidSubscriptionProvider(trx, userId) !== null) {

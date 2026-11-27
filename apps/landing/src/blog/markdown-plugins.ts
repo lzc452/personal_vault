@@ -33,7 +33,7 @@ function releaseNoteHeadings(source: string): MdastPlugin {
   const h1Count = source.match(/^# /gm)?.length ?? 0;
   const shift = h1Count > (startsWithH1 ? 1 : 0);
   return {
-    name: "karakeep-release-note-headings",
+    name: "vaultdock-release-note-headings",
     heading(node, ctx) {
       if (
         startsWithH1 &&
@@ -62,7 +62,7 @@ function releaseNoteHeadings(source: string): MdastPlugin {
  * a numeric width (screenshots with their intrinsic size) scale fine as is.
  */
 const releaseNoteImageSizes: MdastPlugin = {
-  name: "karakeep-release-note-image-sizes",
+  name: "vaultdock-release-note-image-sizes",
   html(node, ctx) {
     const value = node.value.replace(/<img\b[^>]*>/g, (tag) => {
       const height = /\sheight="(\d+)"/.exec(tag)?.[1];
@@ -85,7 +85,7 @@ const GITHUB_REF =
  * here so the credits and issue references stay clickable on the blog.
  */
 const githubReferences: MdastPlugin = {
-  name: "karakeep-github-references",
+  name: "vaultdock-github-references",
   text(node, ctx) {
     let parent: ReturnType<typeof ctx.parent> = ctx.parent(node);
     for (; parent; parent = ctx.parent(parent)) {

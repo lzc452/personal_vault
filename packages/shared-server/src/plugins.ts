@@ -1,6 +1,6 @@
 import { PluginManager } from "@vaultdock/shared/plugins";
 
-const pluginLoaderStateKey = "__karakeep_plugins_loader_state__";
+const pluginLoaderStateKey = "__vaultdock_plugins_loader_state__";
 
 const globalPluginLoaderState = globalThis as typeof globalThis & {
   [pluginLoaderStateKey]?: {

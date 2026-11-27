@@ -2,7 +2,7 @@ import * as fs from "fs";
 import * as path from "path";
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import { createTestUser } from "../../utils/api";
 import { waitUntil } from "../../utils/general";
@@ -15,14 +15,14 @@ const videoFixture = fs.readFileSync(
 // sandbox service in docker-compose.yml) download them, and can't reach the
 // test site itself.
 describe.each([
-  { mode: "local", port: inject("karakeepPort") },
-  { mode: "remote", port: inject("karakeepRemotePort") },
+  { mode: "local", port: inject("vaultdockPort") },
+  { mode: "remote", port: inject("vaultdockRemotePort") },
 ])("Video Worker Tests ($mode)", ({ port }) => {
   if (!port) {
     throw new Error("Missing required environment variables");
   }
 
-  let client: ReturnType<typeof createKarakeepClient>;
+  let client: ReturnType<typeof createVaultDockClient>;
   let apiKey: string;
 
   async function getBookmark(bookmarkId: string) {
@@ -41,7 +41,7 @@ describe.each([
 
   beforeEach(async () => {
     apiKey = await createTestUser(undefined, String(port));
-    client = createKarakeepClient({
+    client = createVaultDockClient({
       baseUrl: `http://localhost:${port}/api/v1/`,
       headers: {
         "Content-Type": "application/json",

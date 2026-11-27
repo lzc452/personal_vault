@@ -492,7 +492,7 @@ describe("importBookmarksFromFile", () => {
 
   it("creates smart lists with their queries during import", async () => {
     const parsers = {
-      karakeep: vi.fn().mockReturnValue({
+      vaultdock: vi.fn().mockReturnValue({
         bookmarks: [
           {
             title: "Bookmark 1",
@@ -553,7 +553,7 @@ describe("importBookmarksFromFile", () => {
     await importBookmarksFromFile(
       {
         file: fakeFile,
-        source: "karakeep",
+        source: "vaultdock",
         rootListName: "Imported",
         deps: {
           createList,

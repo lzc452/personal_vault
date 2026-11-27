@@ -27,8 +27,8 @@ type TrpcClient = ReturnType<typeof getTrpcClient>;
 type CrawlStatus = NonNullable<ZBookmarkedLink["crawlStatus"]>;
 
 const PASSWORD = "test1234";
-const RELEASE_IMAGE_REPO = "ghcr.io/karakeep-app/karakeep";
-const LOCAL_IMAGE = "karakeep-seed-snapshot:local";
+const RELEASE_IMAGE_REPO = "ghcr.io/lzc452/vaultdock";
+const LOCAL_IMAGE = "vaultdock-seed-snapshot:local";
 
 const USER_DATASETS = {
   test1: {
@@ -58,7 +58,7 @@ const USER_DATASETS = {
     texts: [
       {
         title: "Seed snapshot note 1",
-        text: "Karakeep keeps everything in one place. The quick brown fox jumps over the lazy dog, and the highlights in this note should survive every upgrade.",
+        text: "VaultDock keeps everything in one place. The quick brown fox jumps over the lazy dog, and the highlights in this note should survive every upgrade.",
         note: "A text bookmark with highlights",
         highlights: [
           { text: "quick brown fox", color: "yellow", note: null },
@@ -67,7 +67,7 @@ const USER_DATASETS = {
             color: "green",
             note: "The whole point of this snapshot",
           },
-          { text: "Karakeep", color: "blue", note: null },
+          { text: "VaultDock", color: "blue", note: null },
         ],
       },
       {
@@ -193,9 +193,9 @@ interface SharingManifest {
 
 interface SnapshotManifest {
   createdAt: string;
-  // The Karakeep version whose image generated the data, or "dev" for a
+  // The VaultDock version whose image generated the data, or "dev" for a
   // local build of the working tree.
-  karakeepVersion: string;
+  vaultdockVersion: string;
   image: string;
   // The commit the data was generated from: the release tag's commit, or HEAD
   // for local builds.
@@ -296,9 +296,9 @@ async function getRandomPort(): Promise<number> {
 }
 
 function getBaseUrl(): string {
-  const port = process.env.KARAKEEP_PORT;
+  const port = process.env.VAULTDOCK_PORT;
   if (!port) {
-    throw new Error("KARAKEEP_PORT is not set. Did you start the containers?");
+    throw new Error("VAULTDOCK_PORT is not set. Did you start the containers?");
   }
   return `http://localhost:${port}`;
 }
@@ -327,7 +327,7 @@ async function waitForHealthy(port: number): Promise<void> {
       const res = await fetch(`http://localhost:${port}/api/health`);
       return res.status === 200;
     },
-    "Karakeep stack to become healthy",
+    "VaultDock stack to become healthy",
     Number(process.env.SEED_SNAPSHOT_HEALTH_TIMEOUT_MS ?? 120_000),
     1_000,
   );
@@ -369,7 +369,7 @@ async function startContainers(
     process.env.SEED_SNAPSHOT_SKIP_BUILD === "1";
   const composeEnv = {
     ...process.env,
-    KARAKEEP_PORT: String(port),
+    VAULTDOCK_PORT: String(port),
     SEED_SNAPSHOT_DATA_DIR: dataDir,
     SEED_SNAPSHOT_IMAGE: image,
   };
@@ -392,15 +392,15 @@ async function startContainers(
     env: composeEnv,
   });
 
-  process.env.KARAKEEP_PORT = String(port);
+  process.env.VAULTDOCK_PORT = String(port);
 
   try {
-    logInfo("Waiting for Karakeep to report healthy...");
+    logInfo("Waiting for VaultDock to report healthy...");
     await waitForHealthy(port);
     await sleep(5_000);
     logSuccess("Containers are ready");
   } catch (error) {
-    logWarn("Karakeep did not become healthy; stopping docker compose");
+    logWarn("VaultDock did not become healthy; stopping docker compose");
     await captureDockerLogs(composeDir, composeEnv);
     execSync("docker compose down", {
       cwd: composeDir,
@@ -999,7 +999,7 @@ async function seedSettingsAndAutomation(state: SeededUserState) {
 
   // Disabled so the feed worker doesn't import a moving set of bookmarks.
   await client.feeds.create.mutate({
-    name: "Karakeep releases",
+    name: "VaultDock releases",
     url: "https://github.com/karakeep-app/karakeep/releases.atom",
     enabled: false,
     importTags: false,
@@ -1219,7 +1219,7 @@ async function writeSnapshot(params: {
   const headCommit = gitRevParse(params.repoRoot, "HEAD");
   const manifest: SnapshotManifest = {
     createdAt: createdAt.toISOString(),
-    karakeepVersion: release ?? "dev",
+    vaultdockVersion: release ?? "dev",
     image: params.image,
     sourceCommit: release
       ? gitRevParse(params.repoRoot, `v${release}^{commit}`)

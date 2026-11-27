@@ -6,7 +6,7 @@ import { createTestUser } from "../../utils/api";
 import { getTrpcClient } from "../../utils/trpc";
 
 describe("RSS Feed API", () => {
-  const port = inject("karakeepPort");
+  const port = inject("vaultdockPort");
 
   if (!port) {
     throw new Error("Missing required environment variables");

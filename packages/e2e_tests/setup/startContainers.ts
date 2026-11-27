@@ -45,23 +45,23 @@ async function waitForAimockHealthy(
 
 export default async function ({ provide }: TestProject) {
   const __dirname = path.dirname(fileURLToPath(import.meta.url));
-  const karakeepPort = await getRandomPort();
-  const karakeepRemotePort = await getRandomPort();
+  const vaultdockPort = await getRandomPort();
+  const vaultdockRemotePort = await getRandomPort();
   const aimockPort = await getRandomPort();
   const meiliPort = await getRandomPort();
 
   const buildArg = process.env.E2E_TEST_NO_BUILD ? "" : "--build";
 
   console.log(
-    `Starting docker compose on ports karakeep=${karakeepPort} karakeep-remote=${karakeepRemotePort} aimock=${aimockPort} meili=${meiliPort}...`,
+    `Starting docker compose on ports vaultdock=${vaultdockPort} vaultdock-remote=${vaultdockRemotePort} aimock=${aimockPort} meili=${meiliPort}...`,
   );
   execSync(`docker compose up ${buildArg} -d --wait --wait-timeout 60`, {
     cwd: __dirname,
     stdio: "inherit",
     env: {
       ...process.env,
-      KARAKEEP_PORT: karakeepPort.toString(),
-      KARAKEEP_REMOTE_PORT: karakeepRemotePort.toString(),
+      VAULTDOCK_PORT: vaultdockPort.toString(),
+      VAULTDOCK_REMOTE_PORT: vaultdockRemotePort.toString(),
       AIMOCK_PORT: aimockPort.toString(),
       MEILI_PORT: meiliPort.toString(),
     },
@@ -69,20 +69,20 @@ export default async function ({ provide }: TestProject) {
 
   console.log("Waiting for services to become healthy...");
   await Promise.all([
-    waitForHealthy(karakeepPort),
-    waitForHealthy(karakeepRemotePort),
+    waitForHealthy(vaultdockPort),
+    waitForHealthy(vaultdockRemotePort),
     waitForAimockHealthy(aimockPort),
   ]);
 
   // Wait 5 seconds for the worker to start
   await new Promise((resolve) => setTimeout(resolve, 5000));
 
-  provide("karakeepPort", karakeepPort);
-  provide("karakeepRemotePort", karakeepRemotePort);
+  provide("vaultdockPort", vaultdockPort);
+  provide("vaultdockRemotePort", vaultdockRemotePort);
   provide("aimockPort", aimockPort);
   provide("meiliPort", meiliPort);
 
-  process.env.KARAKEEP_PORT = karakeepPort.toString();
+  process.env.VAULTDOCK_PORT = vaultdockPort.toString();
   process.env.AIMOCK_PORT = aimockPort.toString();
   process.env.MEILI_PORT = meiliPort.toString();
 
@@ -130,8 +130,8 @@ export default async function ({ provide }: TestProject) {
 
 declare module "vitest" {
   export interface ProvidedContext {
-    karakeepPort: number;
-    karakeepRemotePort: number;
+    vaultdockPort: number;
+    vaultdockRemotePort: number;
     aimockPort: number;
     meiliPort: number;
   }

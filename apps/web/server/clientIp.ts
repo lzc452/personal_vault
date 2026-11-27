@@ -69,7 +69,7 @@ let trustedProxies: net.BlockList | undefined;
  * and is ignored. Other client-IP headers (X-Real-IP, X-Client-IP, ...) are
  * never read, since any client can set them.
  *
- * The proxy that connects to Karakeep never appears in the header (it's the
+ * The proxy that connects to VaultDock never appears in the header (it's the
  * socket peer), so with a single proxy the right-most entry is already the
  * client and nothing needs to be trusted. TRUSTED_PROXIES is only needed for
  * chains, to skip the entries the inner proxies were added under.

@@ -23,9 +23,9 @@ spec:
               name: meilisearch
           envFrom:
             - secretRef:
-                name: karakeep-secrets
+                name: vaultdock-secrets
             - configMapRef:
-                name: karakeep-configuration
+                name: vaultdock-configuration
       volumes:
         - name: meilisearch
           persistentVolumeClaim:

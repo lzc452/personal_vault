@@ -586,13 +586,13 @@
       "import_bookmarks_from_matter_export": "Iompórtáil leabharmharcanna ó easpórtáil Matter",
       "import_bookmarks_from_omnivore_export": "Iompórtáil leabharmharcanna ó easpórtáil Omnivore",
       "import_bookmarks_from_linkwarden_export": "Iompórtáil leabharmharcanna ó easpórtáil Linkwarden",
-      "import_bookmarks_from_karakeep_export": "Iompórtáil leabharmharcanna ó easpórtáil Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Iompórtáil leabharmharcanna ó easpórtáil VaultDock",
       "import_bookmarks_from_tab_session_manager_export": "Iompórtáil leabharmharcanna ó Tab Session Manager",
       "export_links_and_notes": "Áirítear naisc, nótaí téacs, teidil, clibeanna agus liostaí in JSON. Ní áirítear in HTML ach naisc, teidil agus clibeanna.",
       "imported_bookmarks": "Leabharmharcanna iompórtáilte",
       "export_title": "Easpórtáil",
       "export_format": "Formáid",
-      "export_format_json": "JSON (formáid Karakeep)",
+      "export_format_json": "JSON (formáid VaultDock)",
       "export_format_netscape": "HTML (formáid Netscape)",
       "export_action": "Easpórtáil leabharmharcanna",
       "import_title": "Iompórtáil",
@@ -752,7 +752,7 @@
       "payment_failed_title": "Theip ar d'íocaíocht dheireanach",
       "payment_failed_description": "Níorbh fhéidir linn do mhodh íocaíochta a ghearradh. Nuashonraigh é chun do phlean Íoctha a choinneáil. Bainfimid triail eile as an muirear idir an dá linn, agus aistreofar do phlean go dtí an plean Saor in Aisce má theipeann ar gach iarracht.",
       "payment_failed_description_in_app": "Níorbh fhéidir linn do mhodh íocaíochta a ghearradh. Nuashonraigh é i socruithe síntiúis an App Store nó Google Play chun do phlean Íoctha a choinneáil.",
-      "upgrade_from_mobile_app": "Chun uasghrádú go dtí an plean Íoctha, úsáid aip shoghluaiste Karakeep.",
+      "upgrade_from_mobile_app": "Chun uasghrádú go dtí an plean Íoctha, úsáid aip shoghluaiste VaultDock.",
       "managed_by_app_store": "Ceannaíodh do shíntiús tríd an App Store. Is féidir leat é a bhainistiú ó shocruithe síntiúis do chuntais Apple.",
       "managed_by_play_store": "Ceannaíodh do shíntiús trí Google Play. Is féidir leat é a bhainistiú ó shocruithe síntiúis an Google Play Store.",
       "managed_by_mobile_app": "Ceannaíodh do shíntiús tríd an aip shoghluaiste. Is féidir leat é a bhainistiú ó shocruithe síntiúis do ghléis.",
@@ -1190,7 +1190,7 @@
     "is_from_source": "Is é an fhoinse",
     "is_not_from_source": "Ní hé an fhoinse",
     "mode_label": "Mód cuardaigh",
-    "mode_label_description": "Roghnaigh an chaoi a n-aimsíonn Karakeep leabharmharcanna a mheaitseálann.",
+    "mode_label_description": "Roghnaigh an chaoi a n-aimsíonn VaultDock leabharmharcanna a mheaitseálann.",
     "mode_keyword": "Eochairfhocal",
     "mode_keyword_description": "Meaitseáil focail bheachta i dteidil, in ábhar, in URLanna agus i nótaí. Beagnach láithreach.",
     "mode_hybrid": "Hibrideach",
@@ -1732,7 +1732,7 @@
   },
   "wrapped": {
     "title": "{{year}} Fillte agat",
-    "subtitle": "Bliain in Karakeep",
+    "subtitle": "Bliain in VaultDock",
     "banner": {
       "title": "Tá do Fillte 2025 réidh!",
       "description": "Féach ar do bhliain i leabharmharcanna",
@@ -1773,7 +1773,7 @@
         "assets": "Sócmhainní"
       }
     },
-    "footer": "Déanta le Karakeep",
+    "footer": "Déanta le VaultDock",
     "share": "Comhroinn",
     "download": "Íoslódáil",
     "close": "Dún",
@@ -1804,7 +1804,7 @@
   },
   "problem_report": {
     "title": "Tuairiscigh fadhb",
-    "description": "Inis dúinn cad a chuaigh mícheart. Seolfar do thuairisc trí ríomhphost chuig riarthóir an chóip seo de Karakeep.",
+    "description": "Inis dúinn cad a chuaigh mícheart. Seolfar do thuairisc trí ríomhphost chuig riarthóir an chóip seo de VaultDock.",
     "category": "Cén cineál fadhbe atá ann?",
     "categories": {
       "bug": "Níl rud éigin ag obair",

@@ -63,7 +63,7 @@ export async function runParseSubprocess(
       // file is only needed while the subprocess runs, so it's removed as soon
       // as it exits (including on abort/timeout).
       const tmpDir = await fs.mkdtemp(
-        path.join(os.tmpdir(), "karakeep-parse-"),
+        path.join(os.tmpdir(), "vaultdock-parse-"),
       );
       const htmlPath = path.join(tmpDir, "page.html");
       const result = await (async () => {

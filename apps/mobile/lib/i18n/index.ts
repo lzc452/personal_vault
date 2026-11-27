@@ -1,4 +1,4 @@
-// Shared i18n singleton for the Karakeep mobile app.
+// Shared i18n singleton for the VaultDock mobile app.
 //
 // Design notes:
 // - We import the web app's `translation` namespace straight from

@@ -11,13 +11,13 @@ import serverConfig from "@vaultdock/shared/config";
 type PrometheusHandlers = ReturnType<typeof prometheus>;
 
 const globalForPrometheus = globalThis as typeof globalThis & {
-  __karakeepApiPrometheus?: PrometheusHandlers;
+  __vaultdockApiPrometheus?: PrometheusHandlers;
 };
 
-const prometheusHandlers = (globalForPrometheus.__karakeepApiPrometheus ??=
+const prometheusHandlers = (globalForPrometheus.__vaultdockApiPrometheus ??=
   prometheus({
     registry: register,
-    prefix: "karakeep_",
+    prefix: "vaultdock_",
     collectDefaultMetrics: serverConfig.prometheus.enabled,
   }));
 

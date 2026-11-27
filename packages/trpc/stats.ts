@@ -35,10 +35,10 @@ function getOrCreateMetric<T extends Metric>(
 
 // Queue metrics
 const queuePendingJobsGauge = getOrCreateMetric(
-  "karakeep_queue_jobs",
+  "vaultdock_queue_jobs",
   () =>
     new Gauge({
-      name: "karakeep_queue_jobs",
+      name: "vaultdock_queue_jobs",
       help: "Number of jobs in each background queue",
       labelNames: ["queue_name", "status"],
       async collect() {
@@ -92,10 +92,10 @@ const queuePendingJobsGauge = getOrCreateMetric(
 
 // User metrics
 const totalUsersGauge = getOrCreateMetric(
-  "karakeep_total_users",
+  "vaultdock_total_users",
   () =>
     new Gauge({
-      name: "karakeep_total_users",
+      name: "vaultdock_total_users",
       help: "Total number of users in the system",
       async collect() {
         try {
@@ -118,10 +118,10 @@ if (serverConfig.stripe.isConfigured) {
     end
   `;
   getOrCreateMetric(
-    "karakeep_subscription_status",
+    "vaultdock_subscription_status",
     () =>
       new Gauge({
-        name: "karakeep_subscription_status",
+        name: "vaultdock_subscription_status",
         help: "Total number of users per subscription status and tier",
         labelNames: ["status", "tier"],
         async collect() {
@@ -162,10 +162,10 @@ if (serverConfig.stripe.isConfigured) {
 if (serverConfig.revenueCat.isConfigured) {
   const store = sql<string>`coalesce(${inAppSubscriptions.store}, 'unknown')`;
   getOrCreateMetric(
-    "karakeep_in_app_subscription_status",
+    "vaultdock_in_app_subscription_status",
     () =>
       new Gauge({
-        name: "karakeep_in_app_subscription_status",
+        name: "vaultdock_in_app_subscription_status",
         help: "Total number of users per in-app subscription status and store",
         labelNames: ["status", "store"],
         async collect() {
@@ -195,10 +195,10 @@ if (serverConfig.revenueCat.isConfigured) {
 
 // Asset metrics
 const totalAssetSizeGauge = getOrCreateMetric(
-  "karakeep_total_asset_size_bytes",
+  "vaultdock_total_asset_size_bytes",
   () =>
     new Gauge({
-      name: "karakeep_total_asset_size_bytes",
+      name: "vaultdock_total_asset_size_bytes",
       help: "Total size of all assets in bytes",
       async collect() {
         try {
@@ -216,10 +216,10 @@ const totalAssetSizeGauge = getOrCreateMetric(
 
 // Bookmark metrics
 const totalBookmarksGauge = getOrCreateMetric(
-  "karakeep_total_bookmarks",
+  "vaultdock_total_bookmarks",
   () =>
     new Gauge({
-      name: "karakeep_total_bookmarks",
+      name: "vaultdock_total_bookmarks",
       help: "Total number of bookmarks in the system",
       async collect() {
         try {
@@ -235,10 +235,10 @@ const totalBookmarksGauge = getOrCreateMetric(
 
 // Bookmark creation metrics
 const bookmarkCreationCounter = getOrCreateMetric(
-  "karakeep_bookmark_creations_total",
+  "vaultdock_bookmark_creations_total",
   () =>
     new Counter({
-      name: "karakeep_bookmark_creations_total",
+      name: "vaultdock_bookmark_creations_total",
       help: "Total number of bookmarks created",
       labelNames: ["source"],
     }),
@@ -246,30 +246,30 @@ const bookmarkCreationCounter = getOrCreateMetric(
 
 // Api metrics
 const apiRequestsTotalCounter = getOrCreateMetric(
-  "karakeep_trpc_requests_total",
+  "vaultdock_trpc_requests_total",
   () =>
     new Counter({
-      name: "karakeep_trpc_requests_total",
+      name: "vaultdock_trpc_requests_total",
       help: "Total number of API requests",
       labelNames: ["type", "path", "is_error"],
     }),
 );
 
 const apiErrorsTotalCounter = getOrCreateMetric(
-  "karakeep_trpc_errors_total",
+  "vaultdock_trpc_errors_total",
   () =>
     new Counter({
-      name: "karakeep_trpc_errors_total",
+      name: "vaultdock_trpc_errors_total",
       help: "Total number of API requests",
       labelNames: ["type", "path", "code"],
     }),
 );
 
 const apiRequestDurationSummary = getOrCreateMetric(
-  "karakeep_trpc_request_duration_seconds",
+  "vaultdock_trpc_request_duration_seconds",
   () =>
     new Histogram({
-      name: "karakeep_trpc_request_duration_seconds",
+      name: "vaultdock_trpc_request_duration_seconds",
       help: "Duration of tRPC requests in seconds",
       labelNames: ["type", "path"],
       buckets: [

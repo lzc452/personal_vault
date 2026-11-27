@@ -1,7 +1,7 @@
 import { CallToolResult } from "@modelcontextprotocol/server";
 import { z } from "zod";
 
-import { karakeepClient, registerTool, turndownService } from "./shared";
+import { vaultdockClient, registerTool, turndownService } from "./shared";
 import { compactBookmark, compactList, toMcpToolError } from "./utils";
 
 // Tools
@@ -60,7 +60,7 @@ export async function searchBookmarksHandler({
   sortOrder,
   searchMode,
 }: SearchBookmarksInput): Promise<CallToolResult> {
-  const res = await karakeepClient.GET("/bookmarks/search", {
+  const res = await vaultdockClient.GET("/bookmarks/search", {
     params: {
       query: {
         q: query,
@@ -107,7 +107,7 @@ registerTool(
     }),
   },
   async ({ bookmarkId }): Promise<CallToolResult> => {
-    const res = await karakeepClient.GET(`/bookmarks/{bookmarkId}`, {
+    const res = await vaultdockClient.GET(`/bookmarks/{bookmarkId}`, {
       params: {
         path: {
           bookmarkId,
@@ -143,7 +143,7 @@ export async function getBookmarkListsHandler({
 }: {
   bookmarkId: string;
 }): Promise<CallToolResult> {
-  const res = await karakeepClient.GET("/bookmarks/{bookmarkId}/lists", {
+  const res = await vaultdockClient.GET("/bookmarks/{bookmarkId}/lists", {
     params: { path: { bookmarkId } },
   });
   if (!res.data) {
@@ -189,7 +189,7 @@ registerTool(
     }),
   },
   async ({ title, type, content }): Promise<CallToolResult> => {
-    const res = await karakeepClient.POST(`/bookmarks`, {
+    const res = await vaultdockClient.POST(`/bookmarks`, {
       body:
         type === "link"
           ? {
@@ -266,7 +266,7 @@ registerTool(
     }),
   },
   async ({ bookmarkId, ...fields }): Promise<CallToolResult> => {
-    const patchRes = await karakeepClient.PATCH(`/bookmarks/{bookmarkId}`, {
+    const patchRes = await vaultdockClient.PATCH(`/bookmarks/{bookmarkId}`, {
       params: {
         path: {
           bookmarkId,
@@ -277,7 +277,7 @@ registerTool(
     if (!patchRes.data) {
       return toMcpToolError(patchRes.error);
     }
-    const getRes = await karakeepClient.GET(`/bookmarks/{bookmarkId}`, {
+    const getRes = await vaultdockClient.GET(`/bookmarks/{bookmarkId}`, {
       params: {
         path: {
           bookmarkId,
@@ -310,7 +310,7 @@ export async function getBookmarkContentHandler({
 }: {
   bookmarkId: string;
 }): Promise<CallToolResult> {
-  const res = await karakeepClient.GET(`/bookmarks/{bookmarkId}`, {
+  const res = await vaultdockClient.GET(`/bookmarks/{bookmarkId}`, {
     params: {
       path: { bookmarkId },
       query: { includeContent: true },
@@ -356,7 +356,7 @@ export async function deleteBookmarkHandler({
 }: {
   bookmarkId: string;
 }): Promise<CallToolResult> {
-  const getRes = await karakeepClient.GET("/bookmarks/{bookmarkId}", {
+  const getRes = await vaultdockClient.GET("/bookmarks/{bookmarkId}", {
     params: { path: { bookmarkId }, query: { includeContent: false } },
   });
   if (!getRes.data) {
@@ -367,7 +367,7 @@ export async function deleteBookmarkHandler({
     getRes.data.content.type === "link" ? getRes.data.content.title : undefined;
   const label = getRes.data.title ?? titleFromContent ?? id;
 
-  const delRes = await karakeepClient.DELETE("/bookmarks/{bookmarkId}", {
+  const delRes = await vaultdockClient.DELETE("/bookmarks/{bookmarkId}", {
     params: { path: { bookmarkId: id } },
   });
   if (delRes.error) {

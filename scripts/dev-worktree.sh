@@ -23,7 +23,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
 WORKTREE_ID="$(basename "$ROOT")"
-LOG_DIR="${TMPDIR:-/tmp}/karakeep-dev-$WORKTREE_ID"
+LOG_DIR="${TMPDIR:-/tmp}/vaultdock-dev-$WORKTREE_ID"
 
 log() {
     printf '==> %s\n' "$*"
@@ -157,7 +157,7 @@ start() {
 
     cat <<EOF
 
-Karakeep is ready at $NEXTAUTH_URL
+VaultDock is ready at $NEXTAUTH_URL
 
 Seed users (password: test1234):
   test1@example.com  admin, 24 bookmarks, owns a shared list

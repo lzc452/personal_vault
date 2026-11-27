@@ -1,17 +1,17 @@
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import type { Bookmark } from "./types";
 import { config } from "./config";
 
-export class KarakeepAPIClient {
-  private readonly client: ReturnType<typeof createKarakeepClient>;
+export class VaultDockAPIClient {
+  private readonly client: ReturnType<typeof createVaultDockClient>;
 
   constructor() {
-    this.client = createKarakeepClient({
-      baseUrl: `${config.KARAKEEP_SERVER_ADDR}/api/v1/`,
+    this.client = createVaultDockClient({
+      baseUrl: `${config.VAULTDOCK_SERVER_ADDR}/api/v1/`,
       headers: {
         "Content-Type": "application/json",
-        authorization: `Bearer ${config.KARAKEEP_API_KEY}`,
+        authorization: `Bearer ${config.VAULTDOCK_API_KEY}`,
       },
     });
   }

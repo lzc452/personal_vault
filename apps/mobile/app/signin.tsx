@@ -127,9 +127,9 @@ export default function Signin() {
   const serverAddress = settings.address ?? DEFAULT_SERVER_ADDRESS;
 
   const onSignUp = async () => {
-    const signupUrl = `${serverAddress}/signup?redirectUrl=${encodeURIComponent("karakeep://signin")}&skipSessionRedirect=1`;
+    const signupUrl = `${serverAddress}/signup?redirectUrl=${encodeURIComponent("vaultdock://signin")}&skipSessionRedirect=1`;
 
-    await WebBrowser.openAuthSessionAsync(signupUrl, "karakeep://signin");
+    await WebBrowser.openAuthSessionAsync(signupUrl, "vaultdock://signin");
   };
 
   const onSignin = () => {
@@ -345,7 +345,7 @@ export default function Signin() {
             className="active:opacity-60"
           >
             <Text variant="footnote" color="tertiary">
-              {t("auth.new_to_karakeep")}{" "}
+              {t("auth.new_to_vaultdock")}{" "}
               <Text variant="footnote" className="font-medium text-primary">
                 {t("auth.create_account_title")}
               </Text>

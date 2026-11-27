@@ -42,7 +42,7 @@ services:
       chrome:
         condition: service_started
   chrome:
-    image: ghcr.io/karakeep-app/karakeep-chrome:release
+    image: ghcr.io/lzc452/vaultdock-chrome:release
     restart: unless-stopped
     init: true
     ports:

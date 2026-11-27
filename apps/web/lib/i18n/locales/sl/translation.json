@@ -125,12 +125,12 @@
       "your_key": "Tvoj API ključ"
     },
     "import": {
-      "import_bookmarks_from_karakeep_export": "Uvozi zaznamke iz izvoza Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Uvozi zaznamke iz izvoza VaultDock",
       "import_bookmarks_from_linkwarden_export": "Uvozi zaznamke iz izvoza Linkwarden",
       "imported_bookmarks": "Uvoženi zaznamki",
       "export_title": "Izvoz",
       "export_format": "Oblika",
-      "export_format_json": "JSON (oblika Karakeep)",
+      "export_format_json": "JSON (oblika VaultDock)",
       "export_format_netscape": "HTML (oblika Netscape)",
       "export_action": "Izvozi zaznamke",
       "import_title": "Uvoz",
@@ -591,7 +591,7 @@
       "payment_failed_title": "Tvoje zadnje plačilo ni uspelo",
       "payment_failed_description": "Tvojega načina plačila nismo mogli bremeniti. Posodobi ga, da obdržiš plačljiv paket. Medtem bomo bremenitev poskusili znova, če pa vsi poskusi spodletijo, bo tvoj paket preklopljen na brezplačnega.",
       "payment_failed_description_in_app": "Tvojega načina plačila nismo mogli bremeniti. Posodobi ga v nastavitvah naročnine v App Store ali Google Play, da obdržiš plačljiv paket.",
-      "upgrade_from_mobile_app": "Za nadgradnjo na plačljiv paket uporabi mobilno aplikacijo Karakeep.",
+      "upgrade_from_mobile_app": "Za nadgradnjo na plačljiv paket uporabi mobilno aplikacijo VaultDock.",
       "managed_by_app_store": "Tvoja naročnina je bila kupljena prek App Store. Upravljaš jo lahko v nastavitvah naročnin svojega računa Apple.",
       "managed_by_play_store": "Tvoja naročnina je bila kupljena prek Google Play. Upravljaš jo lahko v nastavitvah naročnin v Trgovini Google Play.",
       "managed_by_mobile_app": "Tvoja naročnina je bila kupljena prek mobilne aplikacije. Upravljaš jo lahko v nastavitvah naročnin na svoji napravi.",
@@ -998,7 +998,7 @@
     "is_from_source": "Vir je",
     "is_not_from_source": "Vir ni",
     "mode_label": "Način iskanja",
-    "mode_label_description": "Izberite, kako Karakeep išče ujemajoče se zaznamke.",
+    "mode_label_description": "Izberite, kako VaultDock išče ujemajoče se zaznamke.",
     "mode_keyword": "Ključna beseda",
     "mode_keyword_description": "Iskanje natančnih besed v naslovih, vsebini, URL-jih in opombah. Skoraj trenutno.",
     "mode_hybrid": "Hibridno",
@@ -1712,7 +1712,7 @@
   },
   "wrapped": {
     "title": "Tvoj zavitek {{year}}",
-    "subtitle": "Leto v Karakeepu",
+    "subtitle": "Leto v VaultDocku",
     "banner": {
       "title": "Tvoj zavitek 2025 je pripravljen!",
       "description": "Oglej si svoje leto v zaznamkih",
@@ -1753,7 +1753,7 @@
         "assets": "Sredstva"
       }
     },
-    "footer": "Izdelano s programom Karakeep",
+    "footer": "Izdelano s programom VaultDock",
     "share": "Deli",
     "download": "Prenesi",
     "close": "Zapri",
@@ -1784,7 +1784,7 @@
   },
   "problem_report": {
     "title": "Prijavi težavo",
-    "description": "Povej nam, kaj je šlo narobe. Tvoja prijava bo poslana po e-pošti skrbniku te namestitve Karakeep.",
+    "description": "Povej nam, kaj je šlo narobe. Tvoja prijava bo poslana po e-pošti skrbniku te namestitve VaultDock.",
     "category": "Za kakšno težavo gre?",
     "categories": {
       "bug": "Nekaj ne deluje",

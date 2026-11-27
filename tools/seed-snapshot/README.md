@@ -2,13 +2,13 @@
 
 Generates the data dirs in `snapshots/`. The dev env (`pnpm dev:worktree`)
 applies one of them, and they double as upgrade fixtures: each one is a real
-database written by a released Karakeep version, so migrating it to HEAD shows
+database written by a released VaultDock version, so migrating it to HEAD shows
 whether a user on that release can upgrade.
 
 ## Generating
 
 ```sh
-# From a released image (ghcr.io/karakeep-app/karakeep:<version>)
+# From a released image (ghcr.io/lzc452/vaultdock:<version>)
 pnpm seed:snapshot --release 0.34.1
 
 # From a local build of the working tree

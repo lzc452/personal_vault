@@ -46,7 +46,7 @@ jobs:
       - name: Upload AAB artifact
         uses: actions/upload-artifact@v4.6.2
         with:
-          name: karakeep-android
+          name: vaultdock-android
           path: ${{ github.workspace }}/app-release.aab
 
       - name: Submit to Google Play internal testing

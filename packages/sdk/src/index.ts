@@ -1,12 +1,12 @@
 import createClient from "openapi-fetch";
 
-import type { components, paths } from "./karakeep-api.d.ts";
+import type { components, paths } from "./vaultdock-api.d.ts";
 
 /**
- * @deprecated Use createKarakeepClient instead.
+ * @deprecated Use createVaultDockClient instead.
  */
 export const createHoarderClient = createClient<paths>;
 
-export const createKarakeepClient = createClient<paths>;
+export const createVaultDockClient = createClient<paths>;
 
-export type KarakeepAPISchemas = components["schemas"];
+export type VaultDockAPISchemas = components["schemas"];

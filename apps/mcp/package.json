@@ -2,16 +2,16 @@
   "$schema": "https://json.schemastore.org/package.json",
   "name": "@vaultdock/mcp",
   "version": "0.35.0",
-  "description": "MCP server for Karakeep",
+  "description": "MCP server for VaultDock",
   "license": "GNU Affero General Public License version 3",
   "type": "module",
   "keywords": [
     "hoarder",
-    "karakeep",
+    "vaultdock",
     "mcp"
   ],
   "bin": {
-    "karakeep-mcp": "dist/index.js"
+    "vaultdock-mcp": "dist/index.js"
   },
   "devDependencies": {
     "@vaultdock/shared": "workspace:*",

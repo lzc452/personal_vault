@@ -10,9 +10,9 @@ function formatPrice(price: string, period?: string) {
 
 export function renderPricingMarkdown() {
   const lines = [
-    "# Karakeep pricing",
+    "# VaultDock pricing",
     "",
-    "> Plans for Karakeep Cloud, self-hosting, and corporate deployments.",
+    "> Plans for VaultDock Cloud, self-hosting, and corporate deployments.",
     "",
     `Yearly Pro billing saves ${YEARLY_SAVINGS_PERCENT}% compared with monthly billing. Prices are in US dollars.`,
   ];

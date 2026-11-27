@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "dev:portless": "portless run --name karakeep-web --lan next dev",
+    "dev:portless": "portless run --name vaultdock-web --lan next dev",
     "clean": "git clean -xdf .next .turbo node_modules",
     "build": "next build --experimental-build-mode compile",
     "start": "next start",

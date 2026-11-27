@@ -23,7 +23,7 @@ import { parseArgs } from "node:util";
  * transitively opens a SQLite connection (packages/db/drizzle.ts) against
  * DATA_DIR. To guarantee we never touch the real DB, this bootstrap repoints
  * DATA_DIR at a throwaway temp dir BEFORE any app module is imported. Set
- * KARAKEEP_ADHOC_USE_REAL_DB=1 to opt out and use the configured DB instead.
+ * VAULTDOCK_ADHOC_USE_REAL_DB=1 to opt out and use the configured DB instead.
  *
  * The two anti-detection levers are controlled purely by env, so the test
  * driver can flip them per attempt:
@@ -39,8 +39,8 @@ import { parseArgs } from "node:util";
 
 // Repoint the DB at a throwaway location before importing anything that pulls
 // in @vaultdock/db. Static imports above are node built-ins + dotenv only.
-if (process.env.KARAKEEP_ADHOC_USE_REAL_DB !== "1") {
-  const scratch = mkdtempSync(path.join(os.tmpdir(), "karakeep-adhoc-"));
+if (process.env.VAULTDOCK_ADHOC_USE_REAL_DB !== "1") {
+  const scratch = mkdtempSync(path.join(os.tmpdir(), "vaultdock-adhoc-"));
   process.env.DATA_DIR = scratch;
   process.env.ASSETS_DIR = path.join(scratch, "assets");
   mkdirSync(process.env.ASSETS_DIR, { recursive: true });
@@ -124,7 +124,7 @@ async function main() {
   console.error(
     `[adhoc] arm=${values.arm} browser=${serverConfig.crawler.browserWebUrl ?? "(browserless)"} ` +
       `rebrowserFix=${process.env.REBROWSER_PATCHES_RUNTIME_FIX_MODE === "0" ? "off" : "on"} ` +
-      `db=${process.env.KARAKEEP_ADHOC_USE_REAL_DB === "1" ? "REAL" : "scratch"}`,
+      `db=${process.env.VAULTDOCK_ADHOC_USE_REAL_DB === "1" ? "REAL" : "scratch"}`,
   );
 
   await CrawlerWorker.prepareForAdhoc();

@@ -1,6 +1,6 @@
 # Migrating Between Servers
 
-This guide explains how to migrate all of your data from one Karakeep server to another using the official CLI.
+This guide explains how to migrate all of your data from one VaultDock server to another using the official CLI.
 
 ## What the command does
 
@@ -25,7 +25,7 @@ Notes:
 
 - Install the CLI:
   - NPM: `npm install -g @vaultdock/cli`
-  - Docker: `docker run --rm ghcr.io/karakeep-app/karakeep-cli:release --help`
+  - Docker: `docker run --rm ghcr.io/lzc452/vaultdock-cli:release --help`
 - Collect API keys and base URLs for both servers:
   - Source: `--server-addr`, `--api-key`
   - Destination: `--dest-server`, `--dest-api-key`
@@ -33,7 +33,7 @@ Notes:
 ## Quick start
 
 ```
-karakeep --server-addr https://src.example.com --api-key <SOURCE_API_KEY> migrate \
+vaultdock --server-addr https://src.example.com --api-key <SOURCE_API_KEY> migrate \
   --dest-server https://dest.example.com \
   --dest-api-key <DEST_API_KEY>
 ```

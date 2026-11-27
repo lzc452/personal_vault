@@ -57,18 +57,18 @@ function doesNotRequireAuthentication(command: {
 }
 
 const program = new Command()
-  .name("karakeep")
-  .description("A CLI interface to interact with the karakeep api")
+  .name("vaultdock")
+  .description("A CLI interface to interact with the vaultdock api")
   .addOption(
     new Option("--api-key <key>", "the API key to interact with the API").env(
-      "KARAKEEP_API_KEY",
+      "VAULTDOCK_API_KEY",
     ),
   )
   .addOption(
     new Option(
       "--server-addr <addr>",
       "the address of the server to connect to",
-    ).env("KARAKEEP_SERVER_ADDR"),
+    ).env("VAULTDOCK_SERVER_ADDR"),
   )
   .addOption(new Option("--json", "to output the result as JSON"))
   .version(

@@ -25,7 +25,7 @@ export function isPatchRelease(release: Release) {
   return release.data.patch ?? !release.data.version.endsWith(".0");
 }
 
-/** Karakeep was called Hoarder until the 0.23.1 rebrand. */
+/** VaultDock was called Hoarder until the 0.23.1 rebrand. */
 export function isHoarderEraRelease(release: Release) {
   return release.data.date < new Date("2025-04-05T00:00:00Z");
 }

@@ -2,24 +2,24 @@
 sidebar_label: "Minimal Installation"
 ---
 
-# Minimal Karakeep Installation
+# Minimal VaultDock Installation
 
 :::warning
-Unless necessary, prefer the [full installation](/installation/docker) to leverage all the features of Karakeep. You'll be sacrificing a lot of functionality if you go with the minimal installation route.
+Unless necessary, prefer the [full installation](/installation/docker) to leverage all the features of VaultDock. You'll be sacrificing a lot of functionality if you go with the minimal installation route.
 :::
 
-Karakeep's default installation has a dependency on Meilisearch for the full text search, Chrome for crawling and OpenAI/Ollama for AI tagging. You can however run Karakeep without those dependencies if you're willing to sacrifice those features.
+VaultDock's default installation has a dependency on Meilisearch for the full text search, Chrome for crawling and OpenAI/Ollama for AI tagging. You can however run VaultDock without those dependencies if you're willing to sacrifice those features.
 
 - If you run without meilisearch, the search functionality will be completely disabled.
 - If you run without chrome, crawling will still work, but you'll lose ability to take screenshots of websites and websites with javascript content won't get crawled correctly.
 - If you don't setup OpenAI/Ollama, AI tagging will be disabled.
 
-Those features are important for leveraging Karakeep's full potential, but if you're running in constrained environments, you can use the following minimal docker compose to skip all those dependencies:
+Those features are important for leveraging VaultDock's full potential, but if you're running in constrained environments, you can use the following minimal docker compose to skip all those dependencies:
 
 ```yaml
 services:
   web:
-    image: ghcr.io/karakeep-app/karakeep:release
+    image: ghcr.io/lzc452/vaultdock:release
     restart: unless-stopped
     volumes:
       - data:/data
@@ -41,7 +41,7 @@ docker run -d \
   -p 3000:3000 \
   -e DATA_DIR=/data \
   -e NEXTAUTH_SECRET=super_random_string \
-  ghcr.io/karakeep-app/karakeep:release
+  ghcr.io/lzc452/vaultdock:release
 ```
 
 :::warning

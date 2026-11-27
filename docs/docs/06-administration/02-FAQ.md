@@ -26,7 +26,7 @@ To reset the password:
 - Acquire some kind of tools that helps you to connect to the database:
   - `sqlite3` on Linux: run `apt-get install sqlite3` (depending on your package manager)
   - e.g. `dbeaver` on Windows
-- Shut down Karakeep
+- Shut down VaultDock
 - Connect to the `db.db` database, which is located in the `data` directory you have mounted to your docker container:
   - by e.g. running `sqlite3 db.db` (in your `data` directory)
   - or going through e.g. the `dbeaver` UI to locate the file in the data directory and connecting to it
@@ -34,7 +34,7 @@ To reset the password:
   - `update account set password='$2a$10$5u40XUq/cD/TmLdCOyZ82ePENE6hpkbodJhsp7.e/BgZssUO5DDTa' where providerId='credential' and userId=(select id from user where email='<YOUR_EMAIL_HERE>');`
   - (don't forget to put your email address into the command, in lowercase)
 - The new password for your user is now `adminadmin`.
-- Start Karakeep again
+- Start VaultDock again
 - Log in with your email address and the password `adminadmin` and change the password to whatever you want in the `User Settings`
 
 ### Adding another administrator

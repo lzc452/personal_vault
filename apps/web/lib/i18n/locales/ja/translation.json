@@ -390,11 +390,11 @@
     "import": {
       "import_export_bookmarks": "ブックマークのインポート / エクスポート",
       "import_bookmarks_from_html_file": "HTML ファイルからブックマークをインポート",
-      "import_bookmarks_from_karakeep_export": "Karakeepのエクスポートからブックマークをインポート",
+      "import_bookmarks_from_vaultdock_export": "VaultDockのエクスポートからブックマークをインポート",
       "imported_bookmarks": "インポートされたブックマーク",
       "export_title": "エクスポート",
       "export_format": "形式",
-      "export_format_json": "JSON（Karakeep 形式）",
+      "export_format_json": "JSON（VaultDock 形式）",
       "export_format_netscape": "HTML（Netscape 形式）",
       "export_action": "ブックマークをエクスポート",
       "import_title": "インポート",
@@ -820,7 +820,7 @@
       "payment_failed_title": "前回の支払いに失敗しました",
       "payment_failed_description": "お支払い方法に請求できませんでした。有料プランを継続するには、お支払い方法を更新してください。その間も請求を再試行しますが、すべての再試行に失敗した場合はプランが無料に切り替わります。",
       "payment_failed_description_in_app": "お支払い方法に請求できませんでした。有料プランを継続するには、App Store または Google Play のサブスクリプション設定で更新してください。",
-      "upgrade_from_mobile_app": "有料プランにアップグレードするには、Karakeep モバイルアプリをご利用ください。",
+      "upgrade_from_mobile_app": "有料プランにアップグレードするには、VaultDock モバイルアプリをご利用ください。",
       "managed_by_app_store": "このサブスクリプションは App Store で購入されました。Apple アカウントのサブスクリプション設定から管理できます。",
       "managed_by_play_store": "このサブスクリプションは Google Play で購入されました。Google Play ストアのサブスクリプション設定から管理できます。",
       "managed_by_mobile_app": "このサブスクリプションはモバイルアプリで購入されました。デバイスのサブスクリプション設定から管理できます。",
@@ -1327,7 +1327,7 @@
     "is_from_source": "ソースは",
     "is_not_from_source": "ソースではない",
     "mode_label": "検索モード",
-    "mode_label_description": "Karakeepが一致するブックマークを見つける方法を選択します。",
+    "mode_label_description": "VaultDockが一致するブックマークを見つける方法を選択します。",
     "mode_keyword": "キーワード",
     "mode_keyword_description": "タイトル、内容、URL、メモ内の正確な語句と一致させます。ほぼ瞬時に実行されます。",
     "mode_hybrid": "ハイブリッド",
@@ -1655,7 +1655,7 @@
   },
   "wrapped": {
     "title": "あなたの {{year}} を振り返る",
-    "subtitle": "Karakeep での一年",
+    "subtitle": "VaultDock での一年",
     "banner": {
       "title": "2025 年の振り返りができました！",
       "description": "ブックマークで一年を振り返る",
@@ -1696,7 +1696,7 @@
         "assets": "アセット"
       }
     },
-    "footer": "Karakeep製",
+    "footer": "VaultDock製",
     "share": "共有",
     "download": "ダウンロード",
     "close": "閉じる",
@@ -1727,7 +1727,7 @@
   },
   "problem_report": {
     "title": "問題を報告",
-    "description": "何が起きたのかお知らせください。報告はこの Karakeep インスタンスの管理者にメールで送信されます。",
+    "description": "何が起きたのかお知らせください。報告はこの VaultDock インスタンスの管理者にメールで送信されます。",
     "category": "どのような問題ですか？",
     "categories": {
       "bug": "正しく動作しない",

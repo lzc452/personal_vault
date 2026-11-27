@@ -466,12 +466,12 @@
       "import_bookmarks_from_pocket_export": "Importer bokmerker fra Pocket-eksport",
       "import_bookmarks_from_matter_export": "Importer bokmerker fra Matter-eksport",
       "import_bookmarks_from_linkwarden_export": "Importer bokmerker fra Linkwarden-eksport",
-      "import_bookmarks_from_karakeep_export": "Importer bokmerker fra Karakeep-eksport",
+      "import_bookmarks_from_vaultdock_export": "Importer bokmerker fra VaultDock-eksport",
       "export_links_and_notes": "JSON inkluderer lenker, tekstnotater, titler, merker og lister. HTML inkluderer bare lenker, titler og merker.",
       "imported_bookmarks": "Importerte bokmerker",
       "export_title": "Eksport",
       "export_format": "Format",
-      "export_format_json": "JSON (Karakeep-format)",
+      "export_format_json": "JSON (VaultDock-format)",
       "export_format_netscape": "HTML (Netscape-format)",
       "export_action": "Eksporter bokmerker",
       "import_title": "Import",
@@ -896,7 +896,7 @@
       "payment_failed_title": "Den siste betalingen din mislyktes",
       "payment_failed_description": "Vi kunne ikke belaste betalingsmåten din. Oppdater den for å beholde Betalt-abonnementet. Vi prøver å belaste på nytt i mellomtiden, og abonnementet ditt byttes til Gratis hvis alle forsøkene mislykkes.",
       "payment_failed_description_in_app": "Vi kunne ikke belaste betalingsmåten din. Oppdater den i abonnementsinnstillingene i App Store eller Google Play for å beholde Betalt-abonnementet.",
-      "upgrade_from_mobile_app": "Bruk Karakeep-mobilappen for å oppgradere til Betalt-abonnementet.",
+      "upgrade_from_mobile_app": "Bruk VaultDock-mobilappen for å oppgradere til Betalt-abonnementet.",
       "managed_by_app_store": "Abonnementet ditt ble kjøpt via App Store. Du kan administrere det i abonnementsinnstillingene for Apple-kontoen din.",
       "managed_by_play_store": "Abonnementet ditt ble kjøpt via Google Play. Du kan administrere det i abonnementsinnstillingene i Google Play Butikk.",
       "managed_by_mobile_app": "Abonnementet ditt ble kjøpt via mobilappen. Du kan administrere det i abonnementsinnstillingene på enheten din.",
@@ -1332,7 +1332,7 @@
     "is_from_source": "Kilden er",
     "is_not_from_source": "Kilden er ikke",
     "mode_label": "Søkemodus",
-    "mode_label_description": "Velg hvordan Karakeep finner samsvarende bokmerker.",
+    "mode_label_description": "Velg hvordan VaultDock finner samsvarende bokmerker.",
     "mode_keyword": "Nøkkelord",
     "mode_keyword_description": "Finn nøyaktige ord i titler, innhold, URL-er og notater. Nesten umiddelbart.",
     "mode_hybrid": "Hybrid",
@@ -1672,7 +1672,7 @@
   },
   "wrapped": {
     "title": "Din samlede oppsummering for {{year}}",
-    "subtitle": "Et år i Karakeep",
+    "subtitle": "Et år i VaultDock",
     "banner": {
       "title": "Oppsummeringen din for 2025 er klar!",
       "description": "Se året ditt i bokmerker",
@@ -1713,7 +1713,7 @@
         "assets": "Ressurser"
       }
     },
-    "footer": "Laget med Karakeep",
+    "footer": "Laget med VaultDock",
     "share": "Del",
     "download": "Last ned",
     "close": "Lukk",
@@ -1744,7 +1744,7 @@
   },
   "problem_report": {
     "title": "Rapporter et problem",
-    "description": "Fortell oss hva som gikk galt. Rapporten din sendes på e-post til administratoren av denne Karakeep-instansen.",
+    "description": "Fortell oss hva som gikk galt. Rapporten din sendes på e-post til administratoren av denne VaultDock-instansen.",
     "category": "Hva slags problem er det?",
     "categories": {
       "bug": "Noe fungerer ikke",

@@ -200,7 +200,7 @@
       "imported_bookmarks": "Geïmporteerde bladwijzers",
       "export_title": "Exporteren",
       "export_format": "Formaat",
-      "export_format_json": "JSON (Karakeep-formaat)",
+      "export_format_json": "JSON (VaultDock-formaat)",
       "export_format_netscape": "HTML (Netscape-formaat)",
       "export_action": "Bladwijzers exporteren",
       "import_title": "Importeren",
@@ -220,7 +220,7 @@
       "import_bookmarks_from_matter_export": "Bladwijzers importeren uit Matter-export",
       "import_bookmarks_from_omnivore_export": "Bladwijzers importeren uit Omnivore-export",
       "import_bookmarks_from_linkwarden_export": "Bladwijzers importeren uit Linkwarden-export",
-      "import_bookmarks_from_karakeep_export": "Bladwijzers importeren uit Karakeep-export",
+      "import_bookmarks_from_vaultdock_export": "Bladwijzers importeren uit VaultDock-export",
       "export_links_and_notes": "JSON bevat links, tekstnotities, titels, tags en lijsten. HTML bevat alleen links, titels en tags.",
       "import_bookmarks_from_tab_session_manager_export": "Bladwijzers importeren uit Tab Session Manager",
       "import_bookmarks_from_mymind_export": "Bladwijzers importeren uit mymind-export",
@@ -728,7 +728,7 @@
       "payment_failed_title": "Je laatste betaling is mislukt",
       "payment_failed_description": "We konden je betaalmethode niet belasten. Werk deze bij om je betaalde abonnement te behouden. In de tussentijd proberen we de betaling opnieuw; als alle pogingen mislukken, schakelt je abonnement over naar Gratis.",
       "payment_failed_description_in_app": "We konden je betaalmethode niet belasten. Werk deze bij in de abonnementsinstellingen van de App Store of Google Play om je betaalde abonnement te behouden.",
-      "upgrade_from_mobile_app": "Gebruik de mobiele Karakeep-app om te upgraden naar het betaalde abonnement.",
+      "upgrade_from_mobile_app": "Gebruik de mobiele VaultDock-app om te upgraden naar het betaalde abonnement.",
       "managed_by_app_store": "Je abonnement is gekocht via de App Store. Je kunt het beheren via de abonnementsinstellingen van je Apple-account.",
       "managed_by_play_store": "Je abonnement is gekocht via Google Play. Je kunt het beheren via de abonnementsinstellingen van de Google Play Store.",
       "managed_by_mobile_app": "Je abonnement is gekocht via de mobiele app. Je kunt het beheren via de abonnementsinstellingen van je apparaat.",
@@ -1500,7 +1500,7 @@
     "is_from_source": "Bron is",
     "is_not_from_source": "Bron is niet",
     "mode_label": "Zoekmodus",
-    "mode_label_description": "Kies hoe Karakeep naar overeenkomende bladwijzers zoekt.",
+    "mode_label_description": "Kies hoe VaultDock naar overeenkomende bladwijzers zoekt.",
     "mode_keyword": "Trefwoord",
     "mode_keyword_description": "Zoek op exacte woorden in titels, inhoud, URL's en notities. Vrijwel onmiddellijk.",
     "mode_hybrid": "Hybride",
@@ -1672,7 +1672,7 @@
   },
   "wrapped": {
     "title": "Jouw {{year}} Overzicht",
-    "subtitle": "Een jaar in Karakeep",
+    "subtitle": "Een jaar in VaultDock",
     "banner": {
       "title": "Jouw 2025 Overzicht is klaar!",
       "description": "Bekijk je jaar in bladwijzers",
@@ -1713,7 +1713,7 @@
         "assets": "Activa"
       }
     },
-    "footer": "Gemaakt met Karakeep",
+    "footer": "Gemaakt met VaultDock",
     "share": "Delen",
     "download": "Downloaden",
     "close": "Sluiten",
@@ -1744,7 +1744,7 @@
   },
   "problem_report": {
     "title": "Een probleem melden",
-    "description": "Vertel ons wat er misging. Je melding wordt gemaild naar de beheerder van deze Karakeep-instantie.",
+    "description": "Vertel ons wat er misging. Je melding wordt gemaild naar de beheerder van deze VaultDock-instantie.",
     "category": "Wat voor probleem is het?",
     "categories": {
       "bug": "Iets werkt niet",

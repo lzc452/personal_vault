@@ -55,13 +55,13 @@ const browserExtensions: Listing[] = [
 const communityProjects: Listing[] = [
   {
     name: "Raycast Extension",
-    description: "Manage your Karakeep bookmarks directly from Raycast.",
+    description: "Manage your VaultDock bookmarks directly from Raycast.",
     url: "https://www.raycast.com/luolei/karakeep",
     badge: raycastIcon,
   },
   {
     name: "Obsidian Plugin",
-    description: "Sync your Karakeep bookmarks to Obsidian as markdown notes.",
+    description: "Sync your VaultDock bookmarks to Obsidian as markdown notes.",
     url: "https://obsidian.md/plugins?id=hoarder-sync",
     badge: obsidianIcon,
   },
@@ -70,13 +70,13 @@ const communityProjects: Listing[] = [
 const agenticSkills: Listing[] = [
   {
     name: "ClawHub",
-    description: "Install the Karakeep skill for agentic assistants.",
+    description: "Install the VaultDock skill for agentic assistants.",
     url: "https://clawhub.ai/karakeep/karakeep-app",
     badge: openclawIcon,
   },
   {
     name: "skills.sh",
-    description: "Install with npx skills add karakeep-app/karakeep.",
+    description: "Install with npx skills add lzc452/personal_vault.",
     url: "https://skills.sh/karakeep-app/karakeep/karakeep",
     initials: "SH",
   },
@@ -136,7 +136,7 @@ export default function Apps() {
           Apps & Extensions
         </h1>
         <p className="mt-3 max-w-2xl text-base text-gray-600 sm:text-lg">
-          Use Karakeep anywhere with our mobile apps and browser extensions.
+          Use VaultDock anywhere with our mobile apps and browser extensions.
         </p>
         <div className="mt-10 space-y-6">
           <ListingSection
@@ -151,12 +151,12 @@ export default function Apps() {
           />
           <ListingSection
             title="Community Projects"
-            description="Integrations built by the Karakeep community."
+            description="Integrations built by the VaultDock community."
             items={communityProjects}
           />
           <ListingSection
             title="Agentic Skills"
-            description="Connect AI assistants to Karakeep with installable skills."
+            description="Connect AI assistants to VaultDock with installable skills."
             items={agenticSkills}
           />
         </div>

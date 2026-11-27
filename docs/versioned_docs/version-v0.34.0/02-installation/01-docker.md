@@ -2,7 +2,7 @@
 sidebar_label: "Docker"
 ---
 
-# Install Karakeep with Docker
+# Install VaultDock with Docker
 
 ### Requirements
 
@@ -15,9 +15,9 @@ Create a new directory to host the compose file and env variables.
 
 This is where you’ll place the `docker-compose.yml` file from the next step and the environment variables.
 
-For example you could make a new directory called "karakeep-app" with the following command:
+For example you could make a new directory called "vaultdock-app" with the following command:
 ```
-mkdir karakeep-app
+mkdir vaultdock-app
 ```
 
 
@@ -34,7 +34,7 @@ wget https://raw.githubusercontent.com/karakeep-app/karakeep/main/docker/docker-
 To configure the app, create a `.env` file in the directory and add this minimal env file:
 
 ```
-KARAKEEP_VERSION=release
+VAULTDOCK_VERSION=release
 NEXTAUTH_SECRET=super_random_string
 MEILI_MASTER_KEY=another_random_string
 NEXTAUTH_URL=http://localhost:3000
@@ -42,7 +42,7 @@ NEXTAUTH_URL=http://localhost:3000
 
 You **should** change the random strings. You can use `openssl rand -base64 36` in a separate terminal window to generate the random strings. You should also change the `NEXTAUTH_URL` variable to point to your server address.
 
-Using `KARAKEEP_VERSION=release` will pull the latest stable version. You might want to pin the version instead to control the upgrades (e.g. `KARAKEEP_VERSION=0.10.0`). Check the latest versions [here](https://github.com/karakeep-app/karakeep/pkgs/container/karakeep).
+Using `VAULTDOCK_VERSION=release` will pull the latest stable version. You might want to pin the version instead to control the upgrades (e.g. `VAULTDOCK_VERSION=0.10.0`). Check the latest versions [here](https://github.com/karakeep-app/karakeep/pkgs/container/karakeep).
 
 Persistent storage and the wiring between the different services is already taken care of in the docker compose file.
 
@@ -81,14 +81,14 @@ Check the [configuration docs](../03-configuration/01-environment-variables.md) 
 
 ### [Optional] 7. Setup quick sharing extensions
 
-Go to the [quick sharing page](../04-using-karakeep/quick-sharing.md) to install the mobile apps and the browser extensions. Those will help you hoard things faster!
+Go to the [quick sharing page](../04-using-vaultdock/quick-sharing.md) to install the mobile apps and the browser extensions. Those will help you hoard things faster!
 
 ## Updating
 
-Updating Karakeep will depend on what you used for the `KARAKEEP_VERSION` env variable.
+Updating VaultDock will depend on what you used for the `VAULTDOCK_VERSION` env variable.
 
 - If you pinned the app to a specific version, bump the version and re-run `docker compose up -d`. This should pull the new version for you.
-- If you used `KARAKEEP_VERSION=release`, you'll need to force docker to pull the latest version by running `docker compose up --pull always -d`.
+- If you used `VAULTDOCK_VERSION=release`, you'll need to force docker to pull the latest version by running `docker compose up --pull always -d`.
 
 If your custom Compose file still uses the old Alpine Chrome image, follow the
 [Chrome image migration guide](../06-administration/09-chrome-image-migration.md).

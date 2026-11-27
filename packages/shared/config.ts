@@ -239,7 +239,7 @@ const allEnv = z.object({
   // Comma-separated IPs/CIDRs of reverse proxies whose X-Forwarded-For entries
   // are trusted when working out a request's client IP. "private" expands to
   // the loopback and private-network ranges; "none" trusts nothing. Only
-  // needed for chains of proxies: the one connecting to Karakeep never shows
+  // needed for chains of proxies: the one connecting to VaultDock never shows
   // up in the header. Defaults to "none" because trusting private ranges lets
   // clients on them pick their own IP.
   TRUSTED_PROXIES: z
@@ -351,7 +351,7 @@ const allEnv = z.object({
   // OpenTelemetry tracing configuration
   OTEL_TRACING_ENABLED: stringBool("false"),
   OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: z.string().url().optional(),
-  OTEL_SERVICE_NAME: z.string().default("karakeep"),
+  OTEL_SERVICE_NAME: z.string().default("vaultdock"),
   OTEL_SAMPLE_RATE: z.coerce.number().min(0).max(1).default(1.0),
 
   // Event logging configuration

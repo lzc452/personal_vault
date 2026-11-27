@@ -1,14 +1,14 @@
 services:
   web:
     # A released image (`--release`) or a local build of the working tree.
-    image: ${SEED_SNAPSHOT_IMAGE:-karakeep-seed-snapshot:local}
+    image: ${SEED_SNAPSHOT_IMAGE:-vaultdock-seed-snapshot:local}
     build:
       dockerfile: docker/Dockerfile
       context: ../../
       target: aio
     restart: unless-stopped
     ports:
-      - "${KARAKEEP_PORT:-3000}:3000"
+      - "${VAULTDOCK_PORT:-3000}:3000"
     environment:
       DATA_DIR: /data
       NEXTAUTH_SECRET: seed-snapshot-secret
@@ -26,7 +26,7 @@ services:
       MEILI_NO_ANALYTICS: "true"
       MEILI_MASTER_KEY: dummy
   chrome:
-    image: ghcr.io/karakeep-app/karakeep-chrome:release
+    image: ghcr.io/lzc452/vaultdock-chrome:release
     restart: unless-stopped
     init: true
     command:

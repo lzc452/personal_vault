@@ -462,7 +462,7 @@
       "import_bookmarks_from_matter_export": "Importă semne de carte din exportul Matter",
       "import_bookmarks_from_omnivore_export": "Importă semne de carte din exportul Omnivore",
       "import_bookmarks_from_linkwarden_export": "Importă semne de carte din exportul Linkwarden",
-      "import_bookmarks_from_karakeep_export": "Importă semne de carte din exportul Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Importă semne de carte din exportul VaultDock",
       "import_bookmarks_from_tab_session_manager_export": "Importă semne de carte din Tab Session Manager",
       "import_bookmarks_from_mymind_export": "Importă semne de carte din exportul mymind",
       "import_bookmarks_from_instapaper_export": "Importă semne de carte din exportul Instapaper",
@@ -472,7 +472,7 @@
       "imported_bookmarks": "Semne de carte importate",
       "export_title": "Export",
       "export_format": "Format",
-      "export_format_json": "JSON (format Karakeep)",
+      "export_format_json": "JSON (format VaultDock)",
       "export_format_netscape": "HTML (format Netscape)",
       "export_action": "Exportă semnele de carte",
       "import_title": "Import",
@@ -769,7 +769,7 @@
       "payment_failed_title": "Ultima ta plată a eșuat",
       "payment_failed_description": "Nu am putut debita metoda ta de plată. Actualizeaz-o pentru a păstra planul plătit. Între timp vom reîncerca debitarea, iar planul tău va trece la cel gratuit dacă toate reîncercările eșuează.",
       "payment_failed_description_in_app": "Nu am putut debita metoda ta de plată. Actualizeaz-o în setările abonamentului din App Store sau Google Play pentru a păstra planul plătit.",
-      "upgrade_from_mobile_app": "Pentru a trece la planul plătit, folosește aplicația mobilă Karakeep.",
+      "upgrade_from_mobile_app": "Pentru a trece la planul plătit, folosește aplicația mobilă VaultDock.",
       "managed_by_app_store": "Abonamentul tău a fost achiziționat prin App Store. Îl poți gestiona din setările de abonament ale contului tău Apple.",
       "managed_by_play_store": "Abonamentul tău a fost achiziționat prin Google Play. Îl poți gestiona din setările de abonament din Google Play Store.",
       "managed_by_mobile_app": "Abonamentul tău a fost achiziționat prin aplicația mobilă. Îl poți gestiona din setările de abonament ale dispozitivului tău.",
@@ -1383,7 +1383,7 @@
     "feeds": "Fluxuri",
     "no_suggestions": "Nicio sugestie",
     "mode_label": "Mod căutare",
-    "mode_label_description": "Alege modul în care Karakeep găsește semne de carte potrivite.",
+    "mode_label_description": "Alege modul în care VaultDock găsește semne de carte potrivite.",
     "mode_keyword": "Cuvânt cheie",
     "mode_keyword_description": "Potrivește cuvinte exacte în titluri, conținut, URL-uri și note. Aproape instantaneu.",
     "mode_hybrid": "Hibrid",
@@ -1692,7 +1692,7 @@
   },
   "wrapped": {
     "title": "{{year}} Wrapped",
-    "subtitle": "Un an în Karakeep",
+    "subtitle": "Un an în VaultDock",
     "banner": {
       "title": "Wrapped 2025 este gata!",
       "description": "Vezi anul tău în semne de carte",
@@ -1733,7 +1733,7 @@
         "assets": "Resurse"
       }
     },
-    "footer": "Creat cu Karakeep",
+    "footer": "Creat cu VaultDock",
     "share": "Distribuie",
     "download": "Descarcă",
     "close": "Închide",
@@ -1764,7 +1764,7 @@
   },
   "problem_report": {
     "title": "Raportează o problemă",
-    "description": "Spune-ne ce nu a mers bine. Raportul tău va fi trimis prin email administratorului acestei instanțe Karakeep.",
+    "description": "Spune-ne ce nu a mers bine. Raportul tău va fi trimis prin email administratorului acestei instanțe VaultDock.",
     "category": "Ce fel de problemă este?",
     "categories": {
       "bug": "Ceva nu funcționează",

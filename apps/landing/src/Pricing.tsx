@@ -156,7 +156,7 @@ function CorporateBand({ tier }: { tier: PricingTier }) {
             CORPORATE
           </span>
           <h3 className="font-display text-2xl font-bold tracking-[-0.02em] text-white sm:text-[28px]">
-            Karakeep for your team
+            VaultDock for your team
           </h3>
           <p className="text-base leading-[1.65] text-[#a3a3a3]">
             A managed deployment for teams and organizations, priced per seat.

@@ -4,7 +4,7 @@ import type * as OpenApiPlugin from "docusaurus-plugin-openapi-docs";
 import { themes as prismThemes } from "prism-react-renderer";
 
 const config: Config = {
-  title: "Karakeep",
+  title: "VaultDock",
   tagline: "The bookmark everything app",
   favicon: "img/favicon.ico",
 
@@ -16,8 +16,8 @@ const config: Config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "karakeep-app", // Usually your GitHub org/user name.
-  projectName: "karakeep", // Usually your repo name.
+  organizationName: "lzc452", // Usually your GitHub org/user name.
+  projectName: "personal_vault", // Usually your repo name.
 
   onBrokenLinks: "warn",
   onBrokenMarkdownLinks: "warn",
@@ -45,7 +45,7 @@ const config: Config = {
               (item) => !(item.type == "category" && item.label === "API"),
             );
           },
-          editUrl: "https://github.com/karakeep-app/karakeep/tree/main/docs/",
+          editUrl: "https://github.com/lzc452/personal_vault/tree/main/docs/",
           routeBasePath: "/",
           docItemComponent: "@theme/ApiItem",
         },
@@ -72,8 +72,8 @@ const config: Config = {
         id: "api",
         docsPluginId: "classic",
         config: {
-          karakeep: {
-            specPath: "../packages/open-api/karakeep-openapi-spec.json",
+          vaultdock: {
+            specPath: "../packages/open-api/vaultdock-openapi-spec.json",
             outputDir: "docs/api",
             sidebarOptions: {
               groupPathsBy: "tag",
@@ -90,7 +90,7 @@ const config: Config = {
     navbar: {
       title: "",
       logo: {
-        alt: "Karakeep Logo",
+        alt: "VaultDock Logo",
         src: "img/logo-full.svg",
         srcDark: "img/logo-full-white.svg",
         width: "120px",
@@ -122,7 +122,7 @@ const config: Config = {
       appId: "V93C1M14G6",
       // Public API key: it is safe to commit it
       apiKey: "0eb8853d9740822fb9d21620d5515f35",
-      indexName: "karakeep",
+      indexName: "vaultdock",
       contextualSearch: true,
       insights: true,
     },

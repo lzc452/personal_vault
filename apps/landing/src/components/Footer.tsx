@@ -1,5 +1,5 @@
 import { DOCS_LINK, GITHUB_LINK } from "../constants";
-import Logo from "/icons/karakeep-full.svg?url";
+import Logo from "/icons/vaultdock-full.svg?url";
 
 const currentYear = new Date().getFullYear();
 
@@ -8,7 +8,7 @@ const footerLinks = {
     { label: "Pricing", href: "/pricing/", internal: true },
     { label: "Apps & Extensions", href: "/apps/", internal: true },
     { label: "Try Demo", href: "https://try.karakeep.com" },
-    { label: "Karakeep Cloud", href: "https://cloud.karakeep.com" },
+    { label: "VaultDock Cloud", href: "https://cloud.karakeep.com" },
     { label: "Cloud Status Page", href: "https://status.karakeep.dev" },
   ],
   Resources: [
@@ -21,7 +21,7 @@ const footerLinks = {
       label: "Agentic Skills",
       href: `${DOCS_LINK}/integrations/agentic-skills/`,
     },
-    { label: "API Reference", href: `${DOCS_LINK}/api/karakeep-api` },
+    { label: "API Reference", href: `${DOCS_LINK}/api/vaultdock-api` },
     { label: "llms.txt", href: `/llms.txt` },
   ],
   Legal: [
@@ -37,7 +37,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
-            <img src={Logo} alt="Karakeep" className="w-32" loading="lazy" />
+            <img src={Logo} alt="VaultDock" className="w-32" loading="lazy" />
             <p className="mt-3 text-sm text-neutral-500">
               The Bookmark Everything App. Save, organize, and rediscover your
               content.

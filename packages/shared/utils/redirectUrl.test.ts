@@ -68,16 +68,16 @@ describe("validateRedirectUrl", () => {
     expect(validateRedirectUrl("/a\\b")).toBe("/a/b");
   });
 
-  it("should allow karakeep:// scheme for mobile app", () => {
-    expect(validateRedirectUrl("karakeep://")).toBe("karakeep://");
-    expect(validateRedirectUrl("karakeep://callback")).toBe(
-      "karakeep://callback",
+  it("should allow vaultdock:// scheme for mobile app", () => {
+    expect(validateRedirectUrl("vaultdock://")).toBe("vaultdock://");
+    expect(validateRedirectUrl("vaultdock://callback")).toBe(
+      "vaultdock://callback",
     );
-    expect(validateRedirectUrl("karakeep://callback/path")).toBe(
-      "karakeep://callback/path",
+    expect(validateRedirectUrl("vaultdock://callback/path")).toBe(
+      "vaultdock://callback/path",
     );
-    expect(validateRedirectUrl("karakeep://callback?param=value")).toBe(
-      "karakeep://callback?param=value",
+    expect(validateRedirectUrl("vaultdock://callback?param=value")).toBe(
+      "vaultdock://callback?param=value",
     );
   });
 
@@ -114,10 +114,10 @@ describe("validateRedirectUrl", () => {
 });
 
 describe("isMobileAppRedirect", () => {
-  it("should return true for karakeep:// URLs", () => {
-    expect(isMobileAppRedirect("karakeep://")).toBe(true);
-    expect(isMobileAppRedirect("karakeep://callback")).toBe(true);
-    expect(isMobileAppRedirect("karakeep://callback/path")).toBe(true);
+  it("should return true for vaultdock:// URLs", () => {
+    expect(isMobileAppRedirect("vaultdock://")).toBe(true);
+    expect(isMobileAppRedirect("vaultdock://callback")).toBe(true);
+    expect(isMobileAppRedirect("vaultdock://callback/path")).toBe(true);
   });
 
   it("should return false for other URLs", () => {

@@ -78,20 +78,20 @@ async function readSnapshotInfo(
     snapshotsDir,
     archive.replace(/\.tar\.gz$/, ".json"),
   );
-  let karakeepVersion = "dev";
+  let vaultdockVersion = "dev";
   let createdAt = "";
   if (await pathExists(manifestPath)) {
     const manifest = JSON.parse(await fs.readFile(manifestPath, "utf8")) as {
-      karakeepVersion?: string;
+      vaultdockVersion?: string;
       createdAt?: string;
     };
-    karakeepVersion = manifest.karakeepVersion ?? "dev";
+    vaultdockVersion = manifest.vaultdockVersion ?? "dev";
     createdAt = manifest.createdAt ?? "";
   }
   const version =
-    karakeepVersion === "dev"
+    vaultdockVersion === "dev"
       ? [Infinity, Infinity, Infinity]
-      : karakeepVersion.split(".").map(Number);
+      : vaultdockVersion.split(".").map(Number);
   return { archivePath: path.join(snapshotsDir, archive), version, createdAt };
 }
 
@@ -104,7 +104,7 @@ function compareSnapshots(a: SnapshotInfo, b: SnapshotInfo): number {
   return a.createdAt.localeCompare(b.createdAt);
 }
 
-// Picks the snapshot from the newest Karakeep version, so the dev env starts
+// Picks the snapshot from the newest VaultDock version, so the dev env starts
 // from data that needs the fewest migrations.
 async function findLatestSnapshot(snapshotsDir: string): Promise<string> {
   const entries = await fs.readdir(snapshotsDir);

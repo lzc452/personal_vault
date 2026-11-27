@@ -11,12 +11,12 @@ const FLASH_DURATION_MS = 1800;
 export function flashHighlight(highlightId: string) {
   const style = document.createElement("style");
   style.textContent = `
-    @keyframes karakeep-highlight-flash {
+    @keyframes vaultdock-highlight-flash {
       0%, 50%, 100% { box-shadow: 0 0 0 0 hsl(var(--foreground)); }
       25%, 75% { box-shadow: 0 0 0 2px hsl(var(--foreground)); }
     }
     [data-highlight-id="${CSS.escape(highlightId)}"] {
-      animation: karakeep-highlight-flash ${FLASH_DURATION_MS}ms ease-in-out;
+      animation: vaultdock-highlight-flash ${FLASH_DURATION_MS}ms ease-in-out;
     }
   `;
   document.head.appendChild(style);

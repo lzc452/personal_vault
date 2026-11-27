@@ -8,8 +8,8 @@ import { useQuery } from "@tanstack/react-query";
 import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const REPO_LATEST_RELEASE_API =
-  "https://api.github.com/repos/karakeep-app/karakeep/releases/latest";
-const REPO_RELEASE_PAGE = "https://github.com/karakeep-app/karakeep/releases";
+  "https://api.github.com/repos/lzc452/personal_vault/releases/latest";
+const REPO_RELEASE_PAGE = "https://github.com/lzc452/personal_vault/releases";
 
 function useLatestRelease() {
   const { data } = useQuery({

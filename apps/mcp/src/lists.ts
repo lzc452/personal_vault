@@ -6,7 +6,7 @@ import {
   zEditBookmarkListSchemaWithValidation,
 } from "@vaultdock/shared/types/lists";
 
-import { karakeepClient, registerTool } from "./shared";
+import { vaultdockClient, registerTool } from "./shared";
 import {
   compactBookmark,
   compactList,
@@ -18,7 +18,7 @@ registerTool(
   "get-lists",
   { description: `Retrieves a list of lists.` },
   async (): Promise<CallToolResult> => {
-    const res = await karakeepClient.GET("/lists", {
+    const res = await vaultdockClient.GET("/lists", {
       params: {},
     });
     if (!res.data) {
@@ -44,7 +44,7 @@ export async function getListHandler({
 }: {
   listId: string;
 }): Promise<CallToolResult> {
-  const res = await karakeepClient.GET("/lists/{listId}", {
+  const res = await vaultdockClient.GET("/lists/{listId}", {
     params: { path: { listId } },
   });
   if (!res.data) {
@@ -118,7 +118,7 @@ export async function updateListHandler(
     );
   }
 
-  const res = await karakeepClient.PATCH("/lists/{listId}", {
+  const res = await vaultdockClient.PATCH("/lists/{listId}", {
     params: { path: { listId } },
     body,
   });
@@ -155,7 +155,7 @@ export async function deleteListHandler({
 }: {
   listId: string;
 }): Promise<CallToolResult> {
-  const getRes = await karakeepClient.GET("/lists/{listId}", {
+  const getRes = await vaultdockClient.GET("/lists/{listId}", {
     params: { path: { listId } },
   });
   if (!getRes.data) {
@@ -163,7 +163,7 @@ export async function deleteListHandler({
   }
   const { id, name } = getRes.data;
 
-  const delRes = await karakeepClient.DELETE("/lists/{listId}", {
+  const delRes = await vaultdockClient.DELETE("/lists/{listId}", {
     params: { path: { listId: id } },
   });
   if (delRes.error) {
@@ -198,7 +198,7 @@ registerTool(
     }),
   },
   async ({ listId, bookmarkId }): Promise<CallToolResult> => {
-    const res = await karakeepClient.PUT(
+    const res = await vaultdockClient.PUT(
       `/lists/{listId}/bookmarks/{bookmarkId}`,
       {
         params: {
@@ -233,7 +233,7 @@ registerTool(
     }),
   },
   async ({ listId, bookmarkId }): Promise<CallToolResult> => {
-    const res = await karakeepClient.DELETE(
+    const res = await vaultdockClient.DELETE(
       `/lists/{listId}/bookmarks/{bookmarkId}`,
       {
         params: {
@@ -292,7 +292,7 @@ export async function getListBookmarksHandler(
   input: GetListBookmarksInput,
 ): Promise<CallToolResult> {
   const { listId, includeContent, ...query } = input;
-  const res = await karakeepClient.GET("/lists/{listId}/bookmarks", {
+  const res = await vaultdockClient.GET("/lists/{listId}/bookmarks", {
     params: {
       path: { listId },
       query: pickDefined({ ...query, includeContent }),
@@ -339,7 +339,7 @@ registerTool(
     }),
   },
   async ({ name, icon, parentId }): Promise<CallToolResult> => {
-    const res = await karakeepClient.POST("/lists", {
+    const res = await vaultdockClient.POST("/lists", {
       body: {
         name,
         icon,

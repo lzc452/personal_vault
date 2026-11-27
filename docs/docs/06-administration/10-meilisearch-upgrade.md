@@ -8,9 +8,9 @@ container exits with an error like this one:
 Your database version (1.41.0) is incompatible with your current engine version (1.55.0).
 ```
 
-Search in Karakeep stops working until the database is upgraded or rebuilt. You
+Search in VaultDock stops working until the database is upgraded or rebuilt. You
 can either migrate the existing database in place, or start from an empty one
-and let Karakeep rebuild the index.
+and let VaultDock rebuild the index.
 
 If you run a separate Meilisearch instance for embeddings (`MEILI_VECTOR_ADDR`),
 upgrade it the same way.
@@ -71,13 +71,13 @@ your manifests instead — the next reconcile reverts `kubectl set env`.
 
 ## Rebuilding the index instead
 
-Karakeep can rebuild the search index from its own database, so you can also
+VaultDock can rebuild the search index from its own database, so you can also
 throw away the Meilisearch data:
 
 1. Stop Meilisearch and delete (or rename) the `data.ms` folder in the volume
    mounted at `/meili_data`.
 2. Start the new Meilisearch version.
-3. Log in to Karakeep as an administrator, go to
+3. Log in to VaultDock as an administrator, go to
    `Admin Settings > Background Jobs` and click `Reindex All Bookmarks`.
 4. If embeddings are enabled
    ([`EMBEDDING_ENABLE_AUTO_INDEXING`](../03-configuration/01-environment-variables.md)),

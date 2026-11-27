@@ -17,7 +17,7 @@ vi.mock("@vaultdock/shared/config", async (original) => {
           host: "test-smtp.example.com",
           port: 587,
           secure: false,
-          from: "karakeep@example.com",
+          from: "vaultdock@example.com",
         },
       },
       problemReports: {
@@ -60,7 +60,7 @@ describe("Problem reports router", () => {
       category: "bug",
       description: "Clicking save does nothing on the bookmark page.",
       diagnostics: {
-        pageUrl: "https://karakeep.test/dashboard/bookmarks",
+        pageUrl: "https://vaultdock.test/dashboard/bookmarks",
         userAgent: "Mozilla/5.0",
         recentErrors: [
           {
@@ -152,7 +152,7 @@ describe("buildProblemReportEmail", () => {
       },
     });
     expect(subject).toBe(
-      "[Karakeep problem report] Something isn't working: <script>alert(1)</script>",
+      "[VaultDock problem report] Something isn't working: <script>alert(1)</script>",
     );
     expect(html).not.toContain("<script>");
     expect(html).not.toContain("<img src=x>");

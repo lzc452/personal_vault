@@ -22,9 +22,9 @@ Check the logs of the container and this will usually tell you what's wrong. Com
 Check the logs of the container and this will usually tell you what's wrong. Common problems are:
 1. Typo in the env variable `OLLAMA_BASE_URL` name resulting into logs saying something like "skipping inference as it's not configured".
 2. You forgot to call `docker compose up` after configuring ollama.
-3. You didn't change the `INFERENCE_TEXT_MODEL` env variable, resulting into karakeep attempting to use gpt models with ollama which won't work.
-4. Ollama server is not reachable by the karakeep container. This can be caused by:
-    1. Ollama server being in a different docker network than the karakeep container.
+3. You didn't change the `INFERENCE_TEXT_MODEL` env variable, resulting into vaultdock attempting to use gpt models with ollama which won't work.
+4. Ollama server is not reachable by the vaultdock container. This can be caused by:
+    1. Ollama server being in a different docker network than the vaultdock container.
     2. You're using `localhost` as the `OLLAMA_BASE_URL` instead of the actual address of the ollama server. `localhost` points to the container itself, not the docker host. Check this [stackoverflow answer](https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach) to find how to correctly point to the docker host address instead.
 
 ## Crawling not working
@@ -34,14 +34,14 @@ Check the logs of the container and this will usually tell you what's wrong. Com
 
 ### Browserless compatibility
 
-Connections to Browserless through `BROWSER_WEBSOCKET_URL` use the Playwright protocol. The server must support the same Playwright major/minor version as Karakeep's bundled client.
+Connections to Browserless through `BROWSER_WEBSOCKET_URL` use the Playwright protocol. The server must support the same Playwright major/minor version as VaultDock's bundled client.
 
-Karakeep 0.34.0 bundles Patchright 1.59.4 (a Playwright fork), but Browserless v2.57.1 no longer includes a Playwright 1.59 server. As reported in [#3207](https://github.com/karakeep-app/karakeep/issues/3207), this mismatch can leave every crawl stuck after `Successfully navigated to "…". Waiting for the page to load ...` until `CRAWLER_JOB_TIMEOUT_SEC` expires (60 seconds by default), even though the browser connection succeeds. The reporter's working comparison was Browserless v2.57.0, which still includes Playwright 1.59 support.
+VaultDock 0.34.0 bundles Patchright 1.59.4 (a Playwright fork), but Browserless v2.57.1 no longer includes a Playwright 1.59 server. As reported in [#3207](https://github.com/karakeep-app/karakeep/issues/3207), this mismatch can leave every crawl stuck after `Successfully navigated to "…". Waiting for the page to load ...` until `CRAWLER_JOB_TIMEOUT_SEC` expires (60 seconds by default), even though the browser connection succeeds. The reporter's working comparison was Browserless v2.57.0, which still includes Playwright 1.59 support.
 
-Prefer [migrating to the Karakeep Chrome image](09-chrome-image-migration.md). Set `BROWSER_WEB_URL=http://chrome:9222` (adjust the hostname for your setup) and remove `BROWSER_WEBSOCKET_URL`. If you continue using Browserless, choose a release that supports your Karakeep client's Playwright major/minor version.
+Prefer [migrating to the VaultDock Chrome image](09-chrome-image-migration.md). Set `BROWSER_WEB_URL=http://chrome:9222` (adjust the hostname for your setup) and remove `BROWSER_WEBSOCKET_URL`. If you continue using Browserless, choose a release that supports your VaultDock client's Playwright major/minor version.
 
 ## Upgrading Meilisearch - Migrating the Meilisearch db version
 
-[Meilisearch](https://www.meilisearch.com/) is the database used by karakeep for searching in your bookmarks. Karakeep is tested with the Meilisearch version pinned in the bundled docker compose file, so prefer that version unless you have a reason to change it. After changing the Meilisearch version, you might see errors like `Your database version (x.x.x) is incompatible with your current engine version (x.x.x)`.
+[Meilisearch](https://www.meilisearch.com/) is the database used by vaultdock for searching in your bookmarks. VaultDock is tested with the Meilisearch version pinned in the bundled docker compose file, so prefer that version unless you have a reason to change it. After changing the Meilisearch version, you might see errors like `Your database version (x.x.x) is incompatible with your current engine version (x.x.x)`.
 
-See [Upgrading Meilisearch](10-meilisearch-upgrade.md) for how to migrate the database in place, or how to rebuild it from Karakeep instead.
+See [Upgrading Meilisearch](10-meilisearch-upgrade.md) for how to migrate the database in place, or how to rebuild it from VaultDock instead.

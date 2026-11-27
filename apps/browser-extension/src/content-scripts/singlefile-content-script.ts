@@ -6,14 +6,14 @@ import { getPageData, init } from "single-file-core/single-file.js";
 
 declare global {
   interface Window {
-    __karakeepSingleFileLoaded__?: boolean;
+    __vaultdockSingleFileLoaded__?: boolean;
   }
 }
 
 // Re-injecting into a page that already has the script must be a no-op, so
 // listeners aren't registered twice.
-if (!window.__karakeepSingleFileLoaded__) {
-  window.__karakeepSingleFileLoaded__ = true;
+if (!window.__vaultdockSingleFileLoaded__) {
+  window.__vaultdockSingleFileLoaded__ = true;
 
   init({});
 

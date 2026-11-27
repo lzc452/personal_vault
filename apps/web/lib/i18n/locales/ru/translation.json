@@ -339,7 +339,7 @@
       }
     },
     "import": {
-      "import_bookmarks_from_karakeep_export": "Импортировать закладки из экспорта Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Импортировать закладки из экспорта VaultDock",
       "import_export": "Импорт / экспорт",
       "page_description": "Перенесите закладки из других сервисов или сохраните копию своих.",
       "import_export_bookmarks": "Импорт / экспорт закладок",
@@ -349,7 +349,7 @@
       "imported_bookmarks": "Импортировано закладок",
       "export_title": "Экспорт",
       "export_format": "Формат",
-      "export_format_json": "JSON (формат Karakeep)",
+      "export_format_json": "JSON (формат VaultDock)",
       "export_format_netscape": "HTML (формат Netscape)",
       "export_action": "Экспортировать закладки",
       "import_title": "Импорт",
@@ -831,7 +831,7 @@
       "payment_failed_title": "Ваш последний платёж не прошёл",
       "payment_failed_description": "Нам не удалось списать средства с вашего способа оплаты. Обновите его, чтобы сохранить платный тариф. Тем временем мы повторим попытку списания, и если все попытки окажутся неудачными, ваш тариф сменится на бесплатный.",
       "payment_failed_description_in_app": "Нам не удалось списать средства с вашего способа оплаты. Обновите его в настройках подписки App Store или Google Play, чтобы сохранить платный тариф.",
-      "upgrade_from_mobile_app": "Чтобы перейти на платный тариф, используйте мобильное приложение Karakeep.",
+      "upgrade_from_mobile_app": "Чтобы перейти на платный тариф, используйте мобильное приложение VaultDock.",
       "managed_by_app_store": "Ваша подписка оформлена через App Store. Управлять ею можно в настройках подписок вашего аккаунта Apple.",
       "managed_by_play_store": "Ваша подписка оформлена через Google Play. Управлять ею можно в настройках подписок Google Play.",
       "managed_by_mobile_app": "Ваша подписка оформлена через мобильное приложение. Управлять ею можно в настройках подписок вашего устройства.",
@@ -1612,7 +1612,7 @@
     "is_from_source": "Источник:",
     "is_not_from_source": "Источника нет",
     "mode_label": "Режим поиска",
-    "mode_label_description": "Выберите, как Karakeep находит подходящие закладки.",
+    "mode_label_description": "Выберите, как VaultDock находит подходящие закладки.",
     "mode_keyword": "Ключевые слова",
     "mode_keyword_description": "Поиск точных совпадений слов в заголовках, контенте, URL-адресах и заметках. Почти мгновенно.",
     "mode_hybrid": "Гибридный",
@@ -1712,7 +1712,7 @@
   },
   "wrapped": {
     "title": "Ваш {{year}} Wrapped",
-    "subtitle": "Год в Karakeep",
+    "subtitle": "Год в VaultDock",
     "banner": {
       "title": "Ваш 2025 Wrapped готов!",
       "description": "Посмотрите свой год в закладках",
@@ -1753,7 +1753,7 @@
         "assets": "Ресурсы"
       }
     },
-    "footer": "Сделано с помощью Karakeep",
+    "footer": "Сделано с помощью VaultDock",
     "share": "Поделиться",
     "download": "Скачать",
     "close": "Закрыть",
@@ -1784,7 +1784,7 @@
   },
   "problem_report": {
     "title": "Сообщить о проблеме",
-    "description": "Расскажите, что пошло не так. Ваше сообщение будет отправлено по электронной почте администратору этого экземпляра Karakeep.",
+    "description": "Расскажите, что пошло не так. Ваше сообщение будет отправлено по электронной почте администратору этого экземпляра VaultDock.",
     "category": "Какого рода проблема?",
     "categories": {
       "bug": "Что-то не работает",

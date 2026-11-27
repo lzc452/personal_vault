@@ -428,11 +428,11 @@
       "import_bookmarks_from_linkwarden_export": "درون‌ریزی نشانک‌ها از خروجی Linkwarden",
       "import_bookmarks_from_tab_session_manager_export": "درون‌ریزی نشانک‌ها از Tab Session Manager",
       "export_links_and_notes": "JSON شامل لینک‌ها، یادداشت‌های متنی، عنوان‌ها، برچسب‌ها و فهرست‌ها است. HTML فقط لینک‌ها، عنوان‌ها و برچسب‌ها را شامل می‌شود.",
-      "import_bookmarks_from_karakeep_export": "درون‌ریزی نشانک‌ها از خروجی Karakeep",
+      "import_bookmarks_from_vaultdock_export": "درون‌ریزی نشانک‌ها از خروجی VaultDock",
       "imported_bookmarks": "نشانک‌های درون‌ریزی‌شده",
       "export_title": "برون‌بری",
       "export_format": "قالب",
-      "export_format_json": "JSON (قالب Karakeep)",
+      "export_format_json": "JSON (قالب VaultDock)",
       "export_format_netscape": "HTML (قالب Netscape)",
       "export_action": "برون‌بری نشانک‌ها",
       "import_title": "درون‌ریزی",
@@ -730,7 +730,7 @@
       "payment_failed_title": "آخرین پرداخت شما ناموفق بود",
       "payment_failed_description": "نتوانستیم از روش پرداخت شما مبلغ را کسر کنیم. برای حفظ طرح پولی، آن را به‌روز کنید. در این مدت دوباره برای کسر مبلغ تلاش می‌کنیم و اگر همهٔ تلاش‌ها ناموفق باشد، طرح شما به رایگان تغییر می‌کند.",
       "payment_failed_description_in_app": "نتوانستیم از روش پرداخت شما مبلغ را کسر کنیم. برای حفظ طرح پولی، آن را در تنظیمات اشتراک App Store یا Google Play به‌روز کنید.",
-      "upgrade_from_mobile_app": "برای ارتقا به طرح پولی، از اپلیکیشن موبایل Karakeep استفاده کنید.",
+      "upgrade_from_mobile_app": "برای ارتقا به طرح پولی، از اپلیکیشن موبایل VaultDock استفاده کنید.",
       "managed_by_app_store": "اشتراک شما از طریق App Store خریداری شده است. می‌توانید آن را از تنظیمات اشتراک حساب Apple خود مدیریت کنید.",
       "managed_by_play_store": "اشتراک شما از طریق Google Play خریداری شده است. می‌توانید آن را از تنظیمات اشتراک Google Play Store مدیریت کنید.",
       "managed_by_mobile_app": "اشتراک شما از طریق اپلیکیشن موبایل خریداری شده است. می‌توانید آن را از تنظیمات اشتراک دستگاه خود مدیریت کنید.",
@@ -1356,7 +1356,7 @@
     "is_from_source": "از منبع است",
     "is_not_from_source": "از منبع نیست",
     "mode_label": "حالت جستجو",
-    "mode_label_description": "نحوه یافتن نشانک‌های منطبق توسط Karakeep را انتخاب کنید.",
+    "mode_label_description": "نحوه یافتن نشانک‌های منطبق توسط VaultDock را انتخاب کنید.",
     "mode_keyword": "کلمه کلیدی",
     "mode_keyword_description": "انطباق دقیق کلمات در عناوین، محتوا، نشانی‌ها و یادداشت‌ها. تقریباً فوری.",
     "mode_hybrid": "ترکیبی (Hybrid)",
@@ -1672,7 +1672,7 @@
   },
   "wrapped": {
     "title": "رپ‌شده‌ی {{year}} شما",
-    "subtitle": "یک سال در Karakeep",
+    "subtitle": "یک سال در VaultDock",
     "banner": {
       "title": "رپ‌شده‌ی سال ۲۰۲۵ شما آماده است!",
       "description": "سال خود را در نشانک‌ها ببینید",
@@ -1713,7 +1713,7 @@
         "assets": "دارایی‌ها"
       }
     },
-    "footer": "ساخته شده با Karakeep",
+    "footer": "ساخته شده با VaultDock",
     "share": "اشتراک‌گذاری",
     "download": "بارگیری",
     "close": "بستن",
@@ -1744,7 +1744,7 @@
   },
   "problem_report": {
     "title": "گزارش مشکل",
-    "description": "به ما بگویید چه مشکلی پیش آمد. گزارش شما به مدیر این نمونهٔ Karakeep ایمیل خواهد شد.",
+    "description": "به ما بگویید چه مشکلی پیش آمد. گزارش شما به مدیر این نمونهٔ VaultDock ایمیل خواهد شد.",
     "category": "مشکل از چه نوعی است؟",
     "categories": {
       "bug": "چیزی کار نمی‌کند",

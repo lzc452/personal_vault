@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "dev:portless": "portless run --name karakeep-landing --lan astro dev",
+    "dev:portless": "portless run --name vaultdock-landing --lan astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "lint": "oxlint --ignore-path=../../.gitignore .",

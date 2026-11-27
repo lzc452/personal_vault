@@ -231,7 +231,7 @@ const userSyncQueues = new Map<string, UserSyncQueue>();
 /**
  * Fetches the user's entitlement from RevenueCat (the source of truth) and
  * mirrors it into the database, updating the user's quotas accordingly. The
- * Karakeep user ID is used as the RevenueCat app user ID.
+ * VaultDock user ID is used as the RevenueCat app user ID.
  *
  * Syncs of the same user run one at a time, so a slow RevenueCat response
  * can't overwrite the state written by a newer one. Callers that arrive while

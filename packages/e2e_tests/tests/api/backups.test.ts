@@ -1,23 +1,23 @@
 import AdmZip from "adm-zip";
 import { beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import { createTestUser } from "../../utils/api";
 
 describe("Backups API", () => {
-  const port = inject("karakeepPort");
+  const port = inject("vaultdockPort");
 
   if (!port) {
     throw new Error("Missing required environment variables");
   }
 
-  let client: ReturnType<typeof createKarakeepClient>;
+  let client: ReturnType<typeof createVaultDockClient>;
   let apiKey: string;
 
   beforeEach(async () => {
     apiKey = await createTestUser();
-    client = createKarakeepClient({
+    client = createVaultDockClient({
       baseUrl: `http://localhost:${port}/api/v1/`,
       headers: {
         "Content-Type": "application/json",
@@ -269,7 +269,7 @@ describe("Backups API", () => {
     // Should contain exactly one JSON file
     expect(zipEntries.length).toBe(1);
     const jsonEntry = zipEntries[0];
-    expect(jsonEntry.entryName).toMatch(/^karakeep-backup-.*\.json$/);
+    expect(jsonEntry.entryName).toMatch(/^vaultdock-backup-.*\.json$/);
 
     // Extract and parse the JSON content
     const jsonContent = jsonEntry.getData().toString("utf8");

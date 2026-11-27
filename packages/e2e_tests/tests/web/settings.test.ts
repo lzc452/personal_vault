@@ -16,7 +16,7 @@ import {
 } from "../../utils/browser";
 
 function listBookmarksWithKey(apiKey: string) {
-  return fetch(`http://localhost:${inject("karakeepPort")}/api/v1/bookmarks`, {
+  return fetch(`http://localhost:${inject("vaultdockPort")}/api/v1/bookmarks`, {
     headers: getAuthHeader(apiKey),
   });
 }

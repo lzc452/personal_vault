@@ -178,7 +178,7 @@ export default function InviteAcceptForm({ token }: InviteAcceptFormProps) {
           Accept your invitation
         </CardTitle>
         <CardDescription>
-          Complete your account setup to join Karakeep
+          Complete your account setup to join VaultDock
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-6">

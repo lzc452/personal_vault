@@ -10,7 +10,7 @@ export function getReadOnlyModeError(
     return "Mutations are not allowed in demo mode";
   }
   if (config.degradedMode) {
-    return "Karakeep is degraded and in read-only mode";
+    return "VaultDock is degraded and in read-only mode";
   }
   return null;
 }

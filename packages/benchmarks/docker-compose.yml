@@ -6,7 +6,7 @@ services:
       target: aio
     restart: unless-stopped
     ports:
-      - "${KARAKEEP_PORT:-3000}:3000"
+      - "${VAULTDOCK_PORT:-3000}:3000"
     environment:
       DATA_DIR: /tmp
       NEXTAUTH_SECRET: secret
@@ -23,7 +23,7 @@ services:
       MEILI_NO_ANALYTICS: "true"
       MEILI_MASTER_KEY: dummy
   chrome:
-    image: ghcr.io/karakeep-app/karakeep-chrome:release
+    image: ghcr.io/lzc452/vaultdock-chrome:release
     restart: unless-stopped
     init: true
     command:
@@ -46,13 +46,13 @@ services:
       # Fixed credentials for local tests only.
       GARAGE_DEFAULT_ACCESS_KEY: GK0123456789abcdef0123456789abcdef
       GARAGE_DEFAULT_SECRET_KEY: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
-      GARAGE_DEFAULT_BUCKET: karakeep-test
+      GARAGE_DEFAULT_BUCKET: vaultdock-test
     command: /garage server --single-node --default-bucket
     volumes:
       - ../../docker/garage/garage.toml:/etc/garage.toml:ro
       - garage_data:/data
     healthcheck:
-      test: ["CMD", "/garage", "bucket", "info", "karakeep-test"]
+      test: ["CMD", "/garage", "bucket", "info", "vaultdock-test"]
       interval: 1s
       timeout: 5s
       retries: 30

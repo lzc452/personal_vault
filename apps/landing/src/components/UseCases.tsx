@@ -62,7 +62,7 @@ export default function UseCases() {
           Save, organize, and rediscover
         </h2>
         <p className="mt-4 text-lg leading-[1.6] text-neutral-600">
-          From quick captures to automated workflows. Here&apos;s how Karakeep
+          From quick captures to automated workflows. Here&apos;s how VaultDock
           fits the way you collect.
         </p>
       </div>
@@ -72,7 +72,7 @@ export default function UseCases() {
           label="BOOKMARKING"
           tint="lavender"
           headline="One place for all your bookmarks"
-          description="Save links, notes, images, and PDFs from any device. Karakeep automatically fetches titles, descriptions, and images so you never lose context."
+          description="Save links, notes, images, and PDFs from any device. VaultDock automatically fetches titles, descriptions, and images so you never lose context."
           bullets={[
             { icon: Link2, text: "Save any link with one click" },
             { icon: FileText, text: "Store notes, images, and PDFs" },
@@ -84,7 +84,7 @@ export default function UseCases() {
         >
           <BrowserScreenshotCard
             src={libraryVignette}
-            alt="Saved bookmarks in Karakeep"
+            alt="Saved bookmarks in VaultDock"
             width={1400}
             height={988}
           />
@@ -118,7 +118,7 @@ export default function UseCases() {
           label="ORGANIZATION"
           tint="lavender"
           headline="Let AI organize your bookmarks"
-          description="Karakeep uses AI to automatically tag and categorize your bookmarks. Stop spending time filing things away. Just save and let AI do the work."
+          description="VaultDock uses AI to automatically tag and categorize your bookmarks. Stop spending time filing things away. Just save and let AI do the work."
           bullets={[
             { icon: BrainCircuit, text: "Automatic AI-powered tagging" },
             { icon: Text, text: "AI-generated summaries" },
@@ -170,7 +170,7 @@ export default function UseCases() {
             label="RSS FEEDS"
             tint="peach"
             headline="Your feeds, on autopilot"
-            description="Subscribe to blogs and news sites and Karakeep saves new posts automatically. They're tagged, indexed, and searchable like everything else. Any list can be published back out as an RSS feed, too."
+            description="Subscribe to blogs and news sites and VaultDock saves new posts automatically. They're tagged, indexed, and searchable like everything else. Any list can be published back out as an RSS feed, too."
           >
             <RssFeedsCardMockup />
           </FeatureShowcaseHalf>

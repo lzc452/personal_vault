@@ -1,6 +1,6 @@
 import { count, eq, sum } from "drizzle-orm";
 
-import type { DB, KarakeepDBTransaction } from "@vaultdock/db";
+import type { DB, VaultDockDBTransaction } from "@vaultdock/db";
 import { assets, bookmarks, users } from "@vaultdock/db/schema";
 import { QuotaApproved } from "@vaultdock/shared/storageQuota";
 
@@ -47,7 +47,7 @@ export class QuotaService {
   }
 
   static canCreateBookmarkInTransaction(
-    tx: KarakeepDBTransaction,
+    tx: VaultDockDBTransaction,
     userId: string,
   ) {
     const user = tx.query.users

@@ -17,7 +17,7 @@ const blog = defineCollection({
       description: z.string().max(200),
       date: z.coerce.date(),
       updated: z.coerce.date().optional(),
-      author: z.string().default("The Karakeep Team"),
+      author: z.string().default("The VaultDock Team"),
       cover: image().optional(),
       coverAlt: z.string().optional(),
       tags: z.array(z.string()).default([]),
@@ -33,7 +33,7 @@ const blog = defineCollection({
  * `/blog/releases/v<version>/`. Each one starts with frontmatter like:
  *
  *   ---
- *   title: "Karakeep 0.35.0"
+ *   title: "VaultDock 0.35.0"
  *   version: "0.35.0"
  *   date: 2026-11-15
  *   description: "One or two sentences for search results and link previews."

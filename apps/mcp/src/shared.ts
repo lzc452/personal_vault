@@ -7,25 +7,25 @@ import type {
 } from "@modelcontextprotocol/server";
 import TurndownService from "turndown";
 
-import { createKarakeepClient } from "@vaultdock/sdk";
+import { createVaultDockClient } from "@vaultdock/sdk";
 
 import packageJson from "../package.json";
 
-const addr = process.env.KARAKEEP_API_ADDR;
-const apiKey = process.env.KARAKEEP_API_KEY;
+const addr = process.env.VAULTDOCK_API_ADDR;
+const apiKey = process.env.VAULTDOCK_API_KEY;
 
 const getCustomHeaders = () => {
   try {
-    return process.env.KARAKEEP_CUSTOM_HEADERS
-      ? JSON.parse(process.env.KARAKEEP_CUSTOM_HEADERS)
+    return process.env.VAULTDOCK_CUSTOM_HEADERS
+      ? JSON.parse(process.env.VAULTDOCK_CUSTOM_HEADERS)
       : {};
   } catch (e) {
-    console.error("Failed to parse KARAKEEP_CUSTOM_HEADERS", e);
+    console.error("Failed to parse VAULTDOCK_CUSTOM_HEADERS", e);
     return {};
   }
 };
 
-export const karakeepClient = createKarakeepClient({
+export const vaultdockClient = createVaultDockClient({
   baseUrl: `${addr}/api/v1`,
   headers: {
     ...getCustomHeaders(),
@@ -61,7 +61,7 @@ export function registerTool<
 
 export function createMcpServer() {
   const server = new McpServer({
-    name: "Karakeep",
+    name: "VaultDock",
     version: packageJson.version,
   });
 

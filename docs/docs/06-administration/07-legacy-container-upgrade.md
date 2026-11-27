@@ -1,6 +1,6 @@
 # Legacy Container Upgrade
 
-Karakeep's 0.16 release consolidated the web and worker containers into a single container and also dropped the need for the redis container. The legacy containers will stop being supported soon, to upgrade to the new container do the following:
+VaultDock's 0.16 release consolidated the web and worker containers into a single container and also dropped the need for the redis container. The legacy containers will stop being supported soon, to upgrade to the new container do the following:
 
 1. Remove the redis container and its volume if it had one.
 2. Move the environment variables that you've set exclusively to the `workers` container to the `web` container.
@@ -16,8 +16,8 @@ index cdfc908..6297563 100644
  version: "3.8"
  services:
    web:
--    image: ghcr.io/hoarder-app/hoarder-web:${KARAKEEP_VERSION:-release}
-+    image: ghcr.io/karakeep-app/karakeep:${KARAKEEP_VERSION:-release}
+-    image: ghcr.io/hoarder-app/hoarder-web:${VAULTDOCK_VERSION:-release}
++    image: ghcr.io/lzc452/vaultdock:${VAULTDOCK_VERSION:-release}
      restart: unless-stopped
      volumes:
        - data:/data
@@ -36,14 +36,14 @@ index cdfc908..6297563 100644
 -    volumes:
 -      - redis:/data
    chrome:
-     image: ghcr.io/karakeep-app/karakeep-chrome:release
+     image: ghcr.io/lzc452/vaultdock-chrome:release
      restart: unless-stopped
 @@ -37,24 +33,7 @@ services:
        MEILI_NO_ANALYTICS: "true"
      volumes:
        - meilisearch:/meili_data
 -  workers:
--    image: ghcr.io/hoarder-app/hoarder-workers:${KARAKEEP_VERSION:-release}
+-    image: ghcr.io/hoarder-app/hoarder-workers:${VAULTDOCK_VERSION:-release}
 -    restart: unless-stopped
 -    volumes:
 -      - data:/data

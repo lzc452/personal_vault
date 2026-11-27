@@ -102,7 +102,7 @@ export async function uploadAsset(
 
   try {
     const assetId = newAssetId();
-    tempFilePath = path.join(os.tmpdir(), `karakeep-upload-${assetId}`);
+    tempFilePath = path.join(os.tmpdir(), `vaultdock-upload-${assetId}`);
     await pipeline(
       webStreamToNode(data.stream()),
       fs.createWriteStream(tempFilePath),

@@ -21,7 +21,7 @@ export async function runPdfParseSubprocess(
   const memLimitMb = serverConfig.assetPreprocessing.pdfParserMemLimitMb;
   const { cmd, args } = getScriptCommand("parsePdfSubprocess", memLimitMb);
 
-  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), "karakeep-pdf-"));
+  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), "vaultdock-pdf-"));
   const pdfPath = path.join(tmpDir, "input.pdf");
   const outputPath = path.join(tmpDir, "output.json");
   try {

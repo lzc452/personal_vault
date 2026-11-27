@@ -14,7 +14,7 @@
     "^(expo(.*)$)|^(expo$)",
     "<THIRD_PARTY_MODULES>",
     "",
-    "<TYPES>^@karakeep",
+    "<TYPES>^@vaultdock",
     "^@vaultdock/(.*)$",
     "",
     "<TYPES>^[.|..|~]",
@@ -34,7 +34,7 @@
     "*.md",
     "*.json",
     "**/migrations/**",
-    "packages/open-api/karakeep-openapi-spec.json",
+    "packages/open-api/vaultdock-openapi-spec.json",
     "package-lock.json",
     "yarn.lock"
   ]

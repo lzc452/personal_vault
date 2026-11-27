@@ -13,7 +13,7 @@ import { getTrpcClient } from "../../utils/trpc";
 const SINGING_SECRET = "secret";
 
 describe("Public API", () => {
-  const port = inject("karakeepPort");
+  const port = inject("vaultdockPort");
 
   if (!port) {
     throw new Error("Missing required environment variables");

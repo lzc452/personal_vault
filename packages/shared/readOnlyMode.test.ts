@@ -18,6 +18,6 @@ describe("getReadOnlyModeError", () => {
   it("returns the degraded mode error", () => {
     expect(
       getReadOnlyModeError({ demoMode: undefined, degradedMode: true }),
-    ).toBe("Karakeep is degraded and in read-only mode");
+    ).toBe("VaultDock is degraded and in read-only mode");
   });
 });

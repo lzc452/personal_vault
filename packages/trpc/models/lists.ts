@@ -4,7 +4,7 @@ import { and, count, desc, eq, inArray, or, SQL, sql } from "drizzle-orm";
 import invariant from "tiny-invariant";
 import { z } from "zod";
 
-import { KarakeepDBTransaction, SqliteError } from "@vaultdock/db";
+import { VaultDockDBTransaction, SqliteError } from "@vaultdock/db";
 import {
   bookmarkAssets,
   bookmarkLinks,
@@ -267,7 +267,7 @@ export abstract class List {
    * hierarchy. Must run in the same transaction as the write it guards.
    */
   private static ensureValidParent(
-    tx: KarakeepDBTransaction,
+    tx: VaultDockDBTransaction,
     userId: string,
     parentId: string,
     listId?: string,
@@ -559,7 +559,7 @@ export abstract class List {
     }
   }
 
-  protected cleanupRulesAfterListDeletion(tx: KarakeepDBTransaction) {
+  protected cleanupRulesAfterListDeletion(tx: VaultDockDBTransaction) {
     const rules = tx
       .select({
         id: ruleEngineRulesTable.id,

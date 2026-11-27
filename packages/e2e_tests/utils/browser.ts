@@ -13,7 +13,7 @@ export const it = base.extend<{ page: Page }>({
     const browser = await chromium.launch();
     try {
       const page = await browser.newPage({
-        baseURL: `http://localhost:${inject("karakeepPort")}`,
+        baseURL: `http://localhost:${inject("vaultdockPort")}`,
         viewport: { width: 1440, height: 900 },
         locale: "en-US",
       });

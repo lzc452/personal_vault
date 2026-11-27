@@ -581,13 +581,13 @@
       "import_bookmarks_from_matter_export": "Importovat záložky z exportu Matter",
       "import_bookmarks_from_omnivore_export": "Importovat záložky z exportu Omnivore",
       "import_bookmarks_from_linkwarden_export": "Importovat záložky z exportu Linkwarden",
-      "import_bookmarks_from_karakeep_export": "Importovat záložky z exportu Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Importovat záložky z exportu VaultDock",
       "import_bookmarks_from_tab_session_manager_export": "Importovat záložky z Tab Session Manager",
       "export_links_and_notes": "JSON obsahuje odkazy, textové poznámky, názvy, štítky a seznamy. HTML obsahuje jen odkazy, názvy a štítky.",
       "imported_bookmarks": "Importované záložky",
       "export_title": "Export",
       "export_format": "Formát",
-      "export_format_json": "JSON (formát Karakeep)",
+      "export_format_json": "JSON (formát VaultDock)",
       "export_format_netscape": "HTML (formát Netscape)",
       "export_action": "Exportovat záložky",
       "import_title": "Import",
@@ -742,7 +742,7 @@
       "payment_failed_title": "Tvoje poslední platba se nezdařila",
       "payment_failed_description": "Tvou platební metodu se nám nepodařilo zatížit. Aktualizuj ji, abys zachoval/a placený tarif. Mezitím platbu zkusíme znovu, a pokud všechny pokusy selžou, tvůj tarif se přepne na bezplatný.",
       "payment_failed_description_in_app": "Tvou platební metodu se nám nepodařilo zatížit. Aktualizuj ji v nastavení předplatného v App Store nebo Google Play, abys zachoval/a placený tarif.",
-      "upgrade_from_mobile_app": "Pro přechod na placený tarif použij mobilní aplikaci Karakeep.",
+      "upgrade_from_mobile_app": "Pro přechod na placený tarif použij mobilní aplikaci VaultDock.",
       "managed_by_app_store": "Tvoje předplatné bylo zakoupeno přes App Store. Spravovat ho můžeš v nastavení předplatného svého účtu Apple.",
       "managed_by_play_store": "Tvoje předplatné bylo zakoupeno přes Google Play. Spravovat ho můžeš v nastavení předplatného v Obchodě Google Play.",
       "managed_by_mobile_app": "Tvoje předplatné bylo zakoupeno přes mobilní aplikaci. Spravovat ho můžeš v nastavení předplatného ve svém zařízení.",
@@ -1176,7 +1176,7 @@
     "is_from_source": "Zdroj je",
     "is_not_from_source": "Zdroj není",
     "mode_label": "Režim vyhledávání",
-    "mode_label_description": "Zvolte, jak Karakeep vyhledává odpovídající záložky.",
+    "mode_label_description": "Zvolte, jak VaultDock vyhledává odpovídající záložky.",
     "mode_keyword": "Klíčové slovo",
     "mode_keyword_description": "Hledat přesná slova v názvech, obsahu, URL adresách a poznámkách. Téměř okamžité.",
     "mode_hybrid": "Hybridní",
@@ -1712,7 +1712,7 @@
   },
   "wrapped": {
     "title": "Tvůj {{year}} Wrapped",
-    "subtitle": "Rok v Karakeepu",
+    "subtitle": "Rok v VaultDocku",
     "banner": {
       "title": "Tvůj 2025 Wrapped je připraven!",
       "description": "Podívej se na svůj rok v záložkách",
@@ -1753,7 +1753,7 @@
         "assets": "Aktiva"
       }
     },
-    "footer": "Vyrobeno s Karakeep",
+    "footer": "Vyrobeno s VaultDock",
     "share": "Sdílet",
     "download": "Stáhnout",
     "close": "Zavřít",
@@ -1784,7 +1784,7 @@
   },
   "problem_report": {
     "title": "Nahlásit problém",
-    "description": "Napiš nám, co se pokazilo. Tvé hlášení bude e-mailem odesláno administrátorovi této instance Karakeep.",
+    "description": "Napiš nám, co se pokazilo. Tvé hlášení bude e-mailem odesláno administrátorovi této instance VaultDock.",
     "category": "O jaký druh problému jde?",
     "categories": {
       "bug": "Něco nefunguje",

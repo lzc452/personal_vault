@@ -132,13 +132,13 @@ export const dumpCmd = new Command()
       .replace("T", "_")
       .replace("Z", "Z");
     const workRoot = await fsp.mkdtemp(
-      path.join(os.tmpdir(), `karakeep-dump-${ts}-`),
+      path.join(os.tmpdir(), `vaultdock-dump-${ts}-`),
     );
-    const outFile = opts.output ?? path.resolve(`karakeep-dump-${ts}.tar.gz`);
+    const outFile = opts.output ?? path.resolve(`vaultdock-dump-${ts}.tar.gz`);
 
     try {
       line("");
-      line(`${chalk.bold("Karakeep Dump")}`);
+      line(`${chalk.bold("VaultDock Dump")}`);
       line(`${chalk.gray("Server:")} ${globals.serverAddr}`);
       line(`${chalk.gray("Output:")} ${outFile}`);
       line("");
@@ -146,7 +146,7 @@ export const dumpCmd = new Command()
       // Manifest skeleton
       const whoami = await api.users.whoami.query();
       const manifest = {
-        format: "karakeep.dump",
+        format: "vaultdock.dump",
         version: 1,
         exportedAt: new Date().toISOString(),
         server: globals.serverAddr,

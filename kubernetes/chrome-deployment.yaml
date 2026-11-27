@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: chrome
-          image: ghcr.io/karakeep-app/karakeep-chrome:release
+          image: ghcr.io/lzc452/vaultdock-chrome:release
           args:
             - --disable-gpu
             - --disable-dev-shm-usage

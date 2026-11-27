@@ -1,6 +1,6 @@
 # Agentic Skills
 
-Karakeep provides agentic skills that allow AI assistants to interact with your Karakeep instance. Skills teach AI assistants how to search, save, and organize your bookmarks through natural conversation.
+VaultDock provides agentic skills that allow AI assistants to interact with your VaultDock instance. Skills teach AI assistants how to search, save, and organize your bookmarks through natural conversation.
 
 ## Installation
 
@@ -13,5 +13,5 @@ The skill is available on [ClawHub](https://clawhub.ai/karakeep/karakeep-app).
 You can also install the skill using [skills.sh](https://skills.sh/karakeep-app/karakeep/karakeep):
 
 ```bash
-npx skills add karakeep-app/karakeep
+npx skills add lzc452/personal_vault
 ```

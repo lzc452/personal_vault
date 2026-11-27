@@ -40,7 +40,7 @@ Each OUTDATED entry prints the current `en` value, the `en` value at the time th
 For each locale with work to do, write a flat JSON file of `"dotted.key": "translation"` to `$TMPDIR`, for example `$TMPDIR/i18n-de.json`. Include every MISSING and OUTDATED key. There are about 30 locales. When many need work, split them across parallel subagents, giving each a few locales and these rules:
 
 - Translate from the **current** `en` value. Read the surrounding keys in the locale file and reuse the terms it already uses (e.g. its word for "bookmark", "list", "tag", "highlight"), its formality level (du/Sie, tu/vous) and its capitalization style.
-- Keep `{{placeholders}}` exactly as they are, untranslated. Keep numbered tags like `<1>…</1>` and keep their contents translated. Keep product names (Karakeep), keyboard shortcuts and technical tokens (URL, API, RSS, OAuth) unchanged.
+- Keep `{{placeholders}}` exactly as they are, untranslated. Keep numbered tags like `<1>…</1>` and keep their contents translated. Keep product names (VaultDock), keyboard shortcuts and technical tokens (URL, API, RSS, OAuth) unchanged.
 - Match the `en` punctuation style, e.g. `…` rather than `...` when `en` uses it.
 - For OUTDATED keys, always write a value, even when the change is only punctuation or wording. A key whose value doesn't change stays flagged.
 - For plural groups, write every form the report lists as missing for that locale, using the language's grammar for each category (not a copy of `_other`).

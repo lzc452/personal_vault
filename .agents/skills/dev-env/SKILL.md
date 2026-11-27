@@ -1,9 +1,9 @@
 ---
 name: dev-env
-description: Run the Karakeep dev environment (web + workers) inside a git worktree and log in as a seeded user. Use when asked to start/run the app, verify a change in the browser, take a screenshot of the web UI, or when the dev server fails to boot (port conflicts, login redirects to another worktree, stale migrations, EMFILE watcher loops, tsx EPERM).
+description: Run the VaultDock dev environment (web + workers) inside a git worktree and log in as a seeded user. Use when asked to start/run the app, verify a change in the browser, take a screenshot of the web UI, or when the dev server fails to boot (port conflicts, login redirects to another worktree, stale migrations, EMFILE watcher loops, tsx EPERM).
 ---
 
-# Running the Karakeep dev env in a worktree
+# Running the VaultDock dev env in a worktree
 
 Many worktrees run on this machine at the same time, often each with its own dev server. `pnpm dev:worktree` (`scripts/dev-worktree.sh`) handles the resulting conflicts. Use it rather than `pnpm web` / `pnpm workers`.
 
@@ -13,13 +13,13 @@ Run from the worktree root, in the background (it doesn't return until stopped):
 
 ```sh
 # run_in_background: true
-pnpm dev:worktree >| $TMPDIR/karakeep-$(basename $PWD)-dev.out 2>&1
+pnpm dev:worktree >| $TMPDIR/vaultdock-$(basename $PWD)-dev.out 2>&1
 ```
 
 Then wait for it to report readiness:
 
 ```sh
-for i in $(seq 1 150); do grep -qE "is ready|exited|didn't become" $TMPDIR/karakeep-$(basename $PWD)-dev.out && break; sleep 2; done; tail -20 $TMPDIR/karakeep-$(basename $PWD)-dev.out
+for i in $(seq 1 150); do grep -qE "is ready|exited|didn't become" $TMPDIR/vaultdock-$(basename $PWD)-dev.out && break; sleep 2; done; tail -20 $TMPDIR/vaultdock-$(basename $PWD)-dev.out
 ```
 
 The script:
@@ -28,7 +28,7 @@ The script:
 2. Migrates the main DB and the queue DB. The seed snapshot is older than HEAD, so this always runs.
 3. Picks the first free port in 3100–3199 and sets `NEXTAUTH_URL` to match.
 4. Starts the workers, then `next dev` with `WATCHPACK_POLLING=true`, and waits until `/signin` returns 200.
-5. Prints the URL, the seed users, and the log paths (`$TMPDIR/karakeep-dev-<worktree>/{web,workers}.log`).
+5. Prints the URL, the seed users, and the log paths (`$TMPDIR/vaultdock-dev-<worktree>/{web,workers}.log`).
 
 Overrides: `PORT=3105`, `DEV_HOST=<host>` (see step 3), and `WATCHPACK_POLLING=false`. `pnpm dev:worktree setup` does steps 1–2 without starting anything.
 

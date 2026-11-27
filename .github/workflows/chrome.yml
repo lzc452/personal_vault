@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
 
 env:
-  IMAGE: ghcr.io/karakeep-app/karakeep-chrome
+  IMAGE: ghcr.io/lzc452/vaultdock-chrome
   # Google Chrome version (amd64); arm64 images use Debian's Chromium.
   GOOGLE_CHROME_VERSION: 158.0.8127.88
   IMAGE_REVISION: r1
@@ -69,13 +69,13 @@ jobs:
           file: docker/chrome/Dockerfile
           load: true
           platforms: ${{ matrix.platform }}
-          tags: karakeep-chrome:build-check
+          tags: vaultdock-chrome:build-check
 
   publish-architectures:
     name: Publish ${{ matrix.platform }}
     if: >-
       github.event_name == 'workflow_dispatch' &&
-      github.repository == 'karakeep-app/karakeep' &&
+      github.repository == 'lzc452/personal_vault' &&
       github.ref == 'refs/heads/main'
     needs:
       - metadata
@@ -138,7 +138,7 @@ jobs:
     name: Publish multi-architecture manifest
     if: >-
       github.event_name == 'workflow_dispatch' &&
-      github.repository == 'karakeep-app/karakeep' &&
+      github.repository == 'lzc452/personal_vault' &&
       github.ref == 'refs/heads/main'
     needs: publish-architectures
     environment: chrome-production

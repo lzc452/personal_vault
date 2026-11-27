@@ -6,7 +6,7 @@ index 104789ba12c6d547e056dfe468fa9f04bbcc638c..5f348b33ca323e3f44da8b3bf3e4db23
        return browser;
      }
      browser._defaultContext = new CRBrowserContext(browser, void 0, options.persistent);
-+    // Karakeep patch: remember Chrome's real default browser context so that
++    // VaultDock patch: remember Chrome's real default browser context so that
 +    // targets in contexts created by other CDP clients aren't adopted below.
 +    browser._defaultBrowserContextId = (await session.send("Target.getBrowserContexts").catch(() => ({}))).defaultBrowserContextId;
      await Promise.all([
@@ -17,7 +17,7 @@ index 104789ba12c6d547e056dfe468fa9f04bbcc638c..5f348b33ca323e3f44da8b3bf3e4db23
        return;
      const session = this._session.createChildSession(sessionId);
 +    if (targetInfo.type === "service_worker" && !targetInfo.browserContextId) {
-+      // Karakeep patch: Chrome can report an already running service worker
++      // VaultDock patch: Chrome can report an already running service worker
 +      // without a browserContextId (e.g. one whose context is gone). Detaching
 +      // resumes it if it is paused and releases the session instead of failing
 +      // the assertion below, which crashes the process.
@@ -29,7 +29,7 @@ index 104789ba12c6d547e056dfe468fa9f04bbcc638c..5f348b33ca323e3f44da8b3bf3e4db23
      let context = this._contexts.get(targetInfo.browserContextId) || null;
      if (!context) {
 +      if (this._defaultBrowserContextId && targetInfo.browserContextId !== this._defaultBrowserContextId) {
-+        // Karakeep patch: the target belongs to a browser context another CDP
++        // VaultDock patch: the target belongs to a browser context another CDP
 +        // client created. Adopting it as a default-context page would enable
 +        // Fetch with handleAuthRequests on it (patchright always intercepts),
 +        // and Chrome hands the target's proxy auth challenges to the first

@@ -20,7 +20,7 @@ import { fetchWithProxy } from "../network";
  * the HTML DOM, and selects the first one.
  *
  * In Reddit posts, the first image is typically
- * the profile picture of the OP, which Karakeep
+ * the profile picture of the OP, which VaultDock
  * is using for the thumbnail.
  *
  * This metascraper plugin instead looks for images

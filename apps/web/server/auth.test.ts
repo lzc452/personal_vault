@@ -21,7 +21,7 @@ interface SentEmail {
 
 async function setup(env: Record<string, string> = {}) {
   vi.resetModules();
-  vi.stubEnv("DATA_DIR", path.join(os.tmpdir(), "karakeep-auth-test"));
+  vi.stubEnv("DATA_DIR", path.join(os.tmpdir(), "vaultdock-auth-test"));
   vi.stubEnv("NEXTAUTH_URL", BASE_URL);
   vi.stubEnv("NEXTAUTH_SECRET", "test-secret-test-secret-test-secret");
   for (const [key, value] of Object.entries(env)) {
@@ -139,7 +139,7 @@ describe("better-auth configuration", () => {
     expect(credential?.accountId).toBe(firstUser?.id);
     expect(credential?.password).toMatch(/^\$2[aby]\$/);
 
-    // Ids are generated the same way as for the rest of Karakeep's tables.
+    // Ids are generated the same way as for the rest of VaultDock's tables.
     const session = await db.query.sessions.findFirst();
     for (const id of [firstUser?.id, credential?.id, session?.id]) {
       expect(isCuid(id ?? "")).toBe(true);
@@ -190,9 +190,9 @@ describe("better-auth configuration", () => {
     const requests: Record<string, string>[] = [
       { origin: "http://192.168.1.10:3000", host: "192.168.1.10:3000" },
       {
-        origin: "https://karakeep.example.com",
+        origin: "https://vaultdock.example.com",
         host: "localhost:3000",
-        "x-forwarded-host": "karakeep.example.com",
+        "x-forwarded-host": "vaultdock.example.com",
       },
     ];
     for (const headers of requests) {
@@ -220,7 +220,7 @@ describe("better-auth configuration", () => {
     expect(redirect.status).toBe(403);
   });
 
-  test("endpoints Karakeep doesn't use are rejected", async () => {
+  test("endpoints VaultDock doesn't use are rejected", async () => {
     const { db, call, signUp } = await setup();
     const { cookie } = await signUp("user@example.com");
 
@@ -294,7 +294,7 @@ describe("with email verification required", () => {
   const env = {
     EMAIL_VERIFICATION_REQUIRED: "true",
     SMTP_HOST: "smtp.example.com",
-    SMTP_FROM: "karakeep@example.com",
+    SMTP_FROM: "vaultdock@example.com",
   };
 
   test("users must verify their email before signing in", async () => {
@@ -305,7 +305,7 @@ describe("with email verification required", () => {
         name: "User",
         email: "user@example.com",
         password: "password123",
-        callbackURL: "karakeep://signin",
+        callbackURL: "vaultdock://signin",
       },
     });
     expect(res.status).toBe(200);
@@ -318,7 +318,7 @@ describe("with email verification required", () => {
     );
     expect(verificationUrl.searchParams.get("email")).toBe("user@example.com");
     expect(verificationUrl.searchParams.get("redirectUrl")).toBe(
-      "karakeep://signin",
+      "vaultdock://signin",
     );
 
     // The password is checked before the verification status, so unverified
@@ -497,14 +497,14 @@ describe("trusted origins", () => {
   test("can list extra origins", async () => {
     const { signUp, call } = await setup({
       AUTH_TRUSTED_ORIGINS:
-        "https://karakeep.example.com, https://other.example.com",
+        "https://vaultdock.example.com, https://other.example.com",
     });
     await signUp("user@example.com");
     expect(
       (await call("/sign-in/email", { body, headers: lanIp })).status,
     ).toBe(403);
     const other = await call("/sign-in/email", {
-      body: { ...body, callbackURL: "https://karakeep.example.com/dashboard" },
+      body: { ...body, callbackURL: "https://vaultdock.example.com/dashboard" },
       headers: { origin: "https://other.example.com" },
     });
     expect(other.status).toBe(200);
@@ -546,7 +546,7 @@ describe("oauth token endpoint authentication", () => {
     );
     const { auth, db } = await setup({
       OAUTH_WELLKNOWN_URL: `${ISSUER}/.well-known/openid-configuration`,
-      OAUTH_CLIENT_ID: "karakeep",
+      OAUTH_CLIENT_ID: "vaultdock",
       OAUTH_CLIENT_SECRET: "a+b/c=%41 d",
       ...env,
     });
@@ -583,7 +583,7 @@ describe("oauth token endpoint authentication", () => {
     expect(tokenRequests).toHaveLength(1);
     const [request] = tokenRequests;
     expect(request.headers.get("authorization")).toBe(
-      `Basic ${Buffer.from("karakeep:a%2Bb%2Fc%3D%2541+d").toString("base64")}`,
+      `Basic ${Buffer.from("vaultdock:a%2Bb%2Fc%3D%2541+d").toString("base64")}`,
     );
     const form = new URLSearchParams(await request.text());
     expect(form.has("client_secret")).toBe(false);
@@ -605,7 +605,7 @@ describe("oauth token endpoint authentication", () => {
     const [request] = tokenRequests;
     expect(request.headers.get("authorization")).toBeNull();
     const form = new URLSearchParams(await request.text());
-    expect(form.get("client_id")).toBe("karakeep");
+    expect(form.get("client_id")).toBe("vaultdock");
     expect(form.get("client_secret")).toBe("a+b/c=%41 d");
   });
 
@@ -617,7 +617,7 @@ describe("oauth token endpoint authentication", () => {
     const [request] = tokenRequests;
     expect(request.headers.get("authorization")).toBeNull();
     const form = new URLSearchParams(await request.text());
-    expect(form.get("client_id")).toBe("karakeep");
+    expect(form.get("client_id")).toBe("vaultdock");
     expect(form.has("client_secret")).toBe(false);
     expect(form.get("code_verifier")).toBeTruthy();
   });

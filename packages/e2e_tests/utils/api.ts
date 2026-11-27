@@ -43,7 +43,7 @@ export async function signUpUser(
     email: string;
     password: string;
   },
-  port = process.env.KARAKEEP_PORT,
+  port = process.env.VAULTDOCK_PORT,
 ) {
   const baseUrl = `http://localhost:${port}`;
   const response = await fetch(`${baseUrl}/api/auth/sign-up/email`, {
@@ -65,7 +65,7 @@ export async function signUpUser(
 
 export async function createTestUser(
   scopes?: ZApiKeyScope[],
-  port = process.env.KARAKEEP_PORT,
+  port = process.env.VAULTDOCK_PORT,
 ) {
   const trpc = getTrpcClient(undefined, port);
 

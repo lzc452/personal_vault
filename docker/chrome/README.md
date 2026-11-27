@@ -1,6 +1,6 @@
-# Karakeep Chrome
+# VaultDock Chrome
 
-This directory defines Karakeep's headless Chrome image: Google Chrome stable
+This directory defines VaultDock's headless Chrome image: Google Chrome stable
 (Debian's Chromium on arm64, which Google doesn't ship Linux builds for)
 running in Chrome's new headless mode, with the DevTools endpoint exposed on
 port 9222.
@@ -15,13 +15,13 @@ to a lesser extent, was the Chromium build.
 Chrome runs as `nobody` with `no_new_privs` set, and the image has no setuid or
 setgid binaries. Chrome's own sandbox (which isolates every renderer) is off by
 default because it needs unprivileged user namespaces, which Docker's default
-seccomp profile blocks. To turn it on, set `KARAKEEP_CHROME_SANDBOX=true` and
+seccomp profile blocks. To turn it on, set `VAULTDOCK_CHROME_SANDBOX=true` and
 run the container where user namespaces are allowed, e.g. on Docker:
 
 ```yaml
 chrome:
   environment:
-    KARAKEEP_CHROME_SANDBOX: "true"
+    VAULTDOCK_CHROME_SANDBOX: "true"
   security_opt:
     - seccomp=unconfined
 ```
@@ -34,7 +34,7 @@ If the sandbox can't start, Chrome exits instead of running without it.
 
 ## Testing locally
 
-Run Karakeep's e2e suite, which builds this image through its Compose file and
+Run VaultDock's e2e suite, which builds this image through its Compose file and
 exercises it through the real crawler:
 
 ```sh

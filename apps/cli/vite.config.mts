@@ -30,7 +30,7 @@ export default defineConfig({
   },
   plugins: [tsconfigPaths({ skip: (dir) => dir === ".claude" })],
   define: {
-    __KARAKEEP_SKILL_CONTENT__: JSON.stringify(skillContent),
+    __VAULTDOCK_SKILL_CONTENT__: JSON.stringify(skillContent),
     "import.meta.env.CLI_VERSION": JSON.stringify(
       process.env.npm_package_version,
     ),

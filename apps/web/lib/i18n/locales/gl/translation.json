@@ -270,12 +270,12 @@
       "import_bookmarks_from_matter_export": "Importar marcadores desde a exportación de Matter",
       "import_bookmarks_from_omnivore_export": "Importar marcadores desde a exportación de Omnivore",
       "import_bookmarks_from_linkwarden_export": "Importar marcadores desde a exportación de Linkwarden",
-      "import_bookmarks_from_karakeep_export": "Importar marcadores desde a exportación de Karakeep",
+      "import_bookmarks_from_vaultdock_export": "Importar marcadores desde a exportación de VaultDock",
       "export_links_and_notes": "JSON inclúe ligazóns, notas de texto, títulos, etiquetas e listas. HTML inclúe só ligazóns, títulos e etiquetas.",
       "imported_bookmarks": "Marcadores importados",
       "export_title": "Exportar",
       "export_format": "Formato",
-      "export_format_json": "JSON (formato de Karakeep)",
+      "export_format_json": "JSON (formato de VaultDock)",
       "export_format_netscape": "HTML (formato Netscape)",
       "export_action": "Exportar marcadores",
       "import_title": "Importar",
@@ -838,7 +838,7 @@
       "payment_failed_title": "O teu último pagamento fallou",
       "payment_failed_description": "Non puidemos cobrar no teu método de pagamento. Actualízao para manter o teu plan de pago. Mentres tanto, volveremos tentar o cobro e o teu plan pasará a gratuíto se fallan todos os intentos.",
       "payment_failed_description_in_app": "Non puidemos cobrar no teu método de pagamento. Actualízao nos axustes de subscrición da App Store ou de Google Play para manter o teu plan de pago.",
-      "upgrade_from_mobile_app": "Para pasar ao plan de pago, usa a aplicación móbil de Karakeep.",
+      "upgrade_from_mobile_app": "Para pasar ao plan de pago, usa a aplicación móbil de VaultDock.",
       "managed_by_app_store": "A túa subscrición comprouse a través da App Store. Podes xestionala desde os axustes de subscrición da túa conta de Apple.",
       "managed_by_play_store": "A túa subscrición comprouse a través de Google Play. Podes xestionala desde os axustes de subscrición de Google Play Store.",
       "managed_by_mobile_app": "A túa subscrición comprouse a través da aplicación móbil. Podes xestionala desde os axustes de subscrición do teu dispositivo.",
@@ -1592,7 +1592,7 @@
     "is_from_source": "Orixe é",
     "is_not_from_source": "A orixe non é",
     "mode_label": "Modo de busca",
-    "mode_label_description": "Escolla como Karakeep atopa marcadores coincidentes.",
+    "mode_label_description": "Escolla como VaultDock atopa marcadores coincidentes.",
     "mode_keyword": "Palabra clave",
     "mode_keyword_description": "Busca palabras exactas en títulos, contido, enderezos URL e notas. Case instantánea.",
     "mode_hybrid": "Híbrida",
@@ -1672,7 +1672,7 @@
   },
   "wrapped": {
     "title": "O teu {{year}} resumido",
-    "subtitle": "Un ano en Karakeep",
+    "subtitle": "Un ano en VaultDock",
     "banner": {
       "title": "Xa está listo o teu resumo de 2025!",
       "description": "Consulta o teu ano en marcadores",
@@ -1713,7 +1713,7 @@
         "assets": "Activos"
       }
     },
-    "footer": "Feito con Karakeep",
+    "footer": "Feito con VaultDock",
     "share": "Compartir",
     "download": "Descargar",
     "close": "Pechar",
@@ -1744,7 +1744,7 @@
   },
   "problem_report": {
     "title": "Informar dun problema",
-    "description": "Cóntanos que saíu mal. O teu informe enviarase por correo ao administrador desta instancia de Karakeep.",
+    "description": "Cóntanos que saíu mal. O teu informe enviarase por correo ao administrador desta instancia de VaultDock.",
     "category": "Que tipo de problema é?",
     "categories": {
       "bug": "Algo non funciona",

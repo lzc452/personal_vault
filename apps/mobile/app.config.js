@@ -4,12 +4,12 @@ export default {
   expo: {
     ...(IS_DEV
       ? {
-          name: "Karakeep (Dev)",
-          scheme: "karakeep-dev",
+          name: "VaultDock (Dev)",
+          scheme: "vaultdock-dev",
         }
       : {
-          name: "Karakeep",
-          scheme: "karakeep",
+          name: "VaultDock",
+          scheme: "vaultdock",
         }),
     slug: "hoarder",
     version: "1.15.3",

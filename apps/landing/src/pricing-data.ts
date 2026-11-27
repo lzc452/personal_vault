@@ -18,7 +18,7 @@ export interface PricingTier {
 }
 
 export const PRICING_META_DESCRIPTION =
-  "Simple, transparent pricing for Karakeep. Free plan available. Pro plan at $4/month or $40/year with AI tagging, full-text search, and 50GB storage. Self-hosted option is free forever.";
+  "Simple, transparent pricing for VaultDock. Free plan available. Pro plan at $4/month or $40/year with AI tagging, full-text search, and 50GB storage. Self-hosted option is free forever.";
 
 export const YEARLY_SAVINGS_PERCENT = 17;
 
@@ -28,7 +28,7 @@ export const PRICING_TIERS: readonly PricingTier[] = [
     monthlyPrice: "$0",
     yearlyPrice: "$0",
     period: "",
-    description: "Trying Karakeep out",
+    description: "Trying VaultDock out",
     features: [
       "50 bookmarks",
       "100MB storage",

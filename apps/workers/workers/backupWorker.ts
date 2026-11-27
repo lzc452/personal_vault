@@ -195,11 +195,11 @@ async function run(req: DequeuedJob<ZBackupRequest>) {
   const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
   const tempJsonPath = join(
     tmpdir(),
-    `karakeep-backup-${userId}-${timestamp}.json`,
+    `vaultdock-backup-${userId}-${timestamp}.json`,
   );
   const tempZipPath = join(
     tmpdir(),
-    `karakeep-backup-${userId}-${timestamp}.zip`,
+    `vaultdock-backup-${userId}-${timestamp}.zip`,
   );
 
   let backup: Backup | null = null;
@@ -251,7 +251,7 @@ async function run(req: DequeuedJob<ZBackupRequest>) {
       compressedSize,
     );
     const assetId = createId();
-    const fileName = `karakeep-backup-${timestamp}.zip`;
+    const fileName = `vaultdock-backup-${timestamp}.zip`;
 
     // Step 4: Create asset record
     await db.insert(assets).values({
@@ -440,7 +440,7 @@ async function createZipArchiveFromFile(
     archive.pipe(output);
 
     // Add the JSON file to the zip (streaming from disk)
-    const jsonFileName = `karakeep-backup-${timestamp}.json`;
+    const jsonFileName = `vaultdock-backup-${timestamp}.json`;
     archive.file(jsonFilePath, { name: jsonFileName });
 
     archive.finalize();

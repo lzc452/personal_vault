@@ -17,9 +17,9 @@
 # capabilities (e.g. the container already runs without CAP_SETPCAP), it falls
 # back to only setting no_new_privs, and then to running the command as is.
 #
-# Set KARAKEEP_DISABLE_PRIVILEGE_DROP=true to skip all of this.
+# Set VAULTDOCK_DISABLE_PRIVILEGE_DROP=true to skip all of this.
 
-if [ "${KARAKEEP_DISABLE_PRIVILEGE_DROP:-false}" = "true" ]; then
+if [ "${VAULTDOCK_DISABLE_PRIVILEGE_DROP:-false}" = "true" ]; then
   exec "$@"
 fi
 

@@ -48,9 +48,9 @@ import { verifyTurnstileToken } from "@vaultdock/trpc/lib/turnstile";
 const CUSTOM_OAUTH_PROVIDER_ID = "custom";
 const DEFAULT_DISPLAY_NAME = "User";
 
-// The better-auth endpoints Karakeep uses. Everything else (update-user,
+// The better-auth endpoints VaultDock uses. Everything else (update-user,
 // delete-user, account linking, session listing, ...) is rejected, because
-// those endpoints bypass Karakeep's own validation and read-only checks.
+// those endpoints bypass VaultDock's own validation and read-only checks.
 const ALLOWED_PATHS = new Set([
   "/ok",
   "/error",
@@ -184,7 +184,7 @@ function assertWritesAllowed() {
 }
 
 // The origin of the host the request was sent to. next-auth accepted sign-ins
-// from any address Karakeep was reached at, even when it didn't match
+// from any address VaultDock was reached at, even when it didn't match
 // NEXTAUTH_URL (e.g. a LAN IP), and trusting the request's own host keeps that
 // working. A cross-site request can't make the browser send a Host (or a custom
 // X-Forwarded-Host header) other than the server's, so this only ever matches
@@ -210,7 +210,7 @@ const REQUEST_ORIGIN = "*";
 function getTrustedOrigins(request: Request | undefined): string[] {
   // The mobile app's deep links are allowed as callback urls (e.g. after
   // verifying an email address).
-  const origins = ["karakeep://"];
+  const origins = ["vaultdock://"];
   for (const origin of serverConfig.auth.trustedOrigins) {
     if (origin === REQUEST_ORIGIN) {
       origins.push(...getRequestOrigins(request));
@@ -419,20 +419,20 @@ export const oauthProviders = oauthConfig
   : [];
 
 export const auth = betterAuth({
-  appName: "Karakeep",
+  appName: "VaultDock",
   baseURL: serverConfig.publicUrl,
   secret: serverConfig.signingSecret(),
   // NEXTAUTH_URL is always trusted on top of these.
   trustedOrigins: getTrustedOrigins,
   telemetry: { enabled: false },
   advanced: {
-    // Same ids as the rest of Karakeep (see the schema's $defaultFn).
+    // Same ids as the rest of VaultDock (see the schema's $defaultFn).
     database: { generateId: () => createId() },
     // better-auth skips origin checks when it detects a test environment. Keep
     // them on so that tests exercise them too.
     disableOriginCheck: false,
   },
-  // Karakeep's own rate limiter is applied in the before hook instead, so that
+  // VaultDock's own rate limiter is applied in the before hook instead, so that
   // it honors the rate limiting configuration.
   rateLimit: { enabled: false },
   database: drizzleAdapter(db, {

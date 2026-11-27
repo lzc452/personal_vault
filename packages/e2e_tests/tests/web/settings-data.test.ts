@@ -36,7 +36,7 @@ const NETSCAPE_FILE = `<!DOCTYPE NETSCAPE-Bookmark-file-1>
 </DL><p>
 `;
 
-it("exports bookmarks as Karakeep JSON and Netscape HTML", async ({ page }) => {
+it("exports bookmarks as VaultDock JSON and Netscape HTML", async ({ page }) => {
   const { trpc, email } = await createWebTestUser();
   const note = await trpc.bookmarks.createBookmark.mutate({
     type: BookmarkTypes.TEXT,

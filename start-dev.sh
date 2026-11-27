@@ -25,7 +25,7 @@ fi
 # Start Meilisearch if not already running
 if ! port_in_use 7700; then
     echo "Starting Meilisearch..."
-    docker run -d -p 7700:7700 --name karakeep-meilisearch getmeili/meilisearch:v1.55.0
+    docker run -d -p 7700:7700 --name vaultdock-meilisearch getmeili/meilisearch:v1.55.0
 else
     echo "Meilisearch is already running on port 7700"
 fi
@@ -35,8 +35,8 @@ if ! port_in_use 9222; then
     echo "Starting headless Chrome..."
     docker run -d --init \
         -p 127.0.0.1:9222:9222 \
-        --name karakeep-chrome \
-        ghcr.io/karakeep-app/karakeep-chrome:release \
+        --name vaultdock-chrome \
+        ghcr.io/lzc452/vaultdock-chrome:release \
         --disable-gpu \
         --disable-dev-shm-usage \
         --hide-scrollbars \
@@ -74,8 +74,8 @@ pnpm workers & WORKERS_PID=$!
 cleanup() {
     echo "Shutting down services..."
     kill $WEB_PID $WORKERS_PID 2>/dev/null
-    docker stop karakeep-meilisearch karakeep-chrome 2>/dev/null
-    docker rm karakeep-meilisearch karakeep-chrome 2>/dev/null
+    docker stop vaultdock-meilisearch vaultdock-chrome 2>/dev/null
+    docker rm vaultdock-meilisearch vaultdock-chrome 2>/dev/null
     exit 0
 }
 
