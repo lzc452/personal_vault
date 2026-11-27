@@ -12,11 +12,11 @@ import {
   Tag as TagIcon,
 } from "lucide-react";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
-import { useTagAutocomplete } from "@karakeep/shared-react/hooks/tags";
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { zBookmarkSourceSchema } from "@karakeep/shared/types/bookmarks";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
+import { useTagAutocomplete } from "@vaultdock/shared-react/hooks/tags";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { zBookmarkSourceSchema } from "@vaultdock/shared/types/bookmarks";
 
 const MAX_DISPLAY_SUGGESTIONS = 5;
 

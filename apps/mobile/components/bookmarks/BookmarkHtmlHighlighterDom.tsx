@@ -7,9 +7,9 @@ import { useEffect, useRef } from "react";
 import type {
   Highlight,
   HighlightDockLabels,
-} from "@karakeep/shared-react/components/BookmarkHtmlHighlighter";
-import BookmarkHTMLHighlighter from "@karakeep/shared-react/components/BookmarkHtmlHighlighter";
-import ScrollProgressTracker from "@karakeep/shared-react/components/ScrollProgressTracker";
+} from "@vaultdock/shared-react/components/BookmarkHtmlHighlighter";
+import BookmarkHTMLHighlighter from "@vaultdock/shared-react/components/BookmarkHtmlHighlighter";
+import ScrollProgressTracker from "@vaultdock/shared-react/components/ScrollProgressTracker";
 
 export default function BookmarkHtmlHighlighterDom({
   htmlContent,

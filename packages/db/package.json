@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@karakeep/db",
+  "name": "@vaultdock/db",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -16,7 +16,7 @@
     "lint:fix": "oxlint --ignore-path=../../.gitignore . --fix"
   },
   "dependencies": {
-    "@karakeep/shared": "workspace:*",
+    "@vaultdock/shared": "workspace:*",
     "@opentelemetry/api": "^1.9.0",
     "@paralleldrive/cuid2": "^2.2.2",
     "better-sqlite3": "^13.0.3",
@@ -24,7 +24,7 @@
     "drizzle-orm": "^0.45.4"
   },
   "devDependencies": {
-    "@karakeep/tsconfig": "workspace:^0.1.0",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@types/better-sqlite3": "^7.6.11",
     "drizzle-kit": "^0.31.10",
     "rolldown": "^1.2.16",

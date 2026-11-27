@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@karakeep/api",
+  "name": "@vaultdock/api",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -17,10 +17,10 @@
     "@hono/prometheus": "^1.0.2",
     "@hono/trpc-server": "^0.4.2",
     "@hono/zod-validator": "^0.7.6",
-    "@karakeep/db": "workspace:*",
-    "@karakeep/shared": "workspace:*",
-    "@karakeep/shared-server": "workspace:*",
-    "@karakeep/trpc": "workspace:*",
+    "@vaultdock/db": "workspace:*",
+    "@vaultdock/shared": "workspace:*",
+    "@vaultdock/shared-server": "workspace:*",
+    "@vaultdock/trpc": "workspace:*",
     "@trpc/server": "^11.9.0",
     "drizzle-orm": "^0.45.4",
     "file-type": "^21.3.4",
@@ -30,7 +30,7 @@
     "zod": "^4.2.0"
   },
   "devDependencies": {
-    "@karakeep/tsconfig": "workspace:^0.1.0",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@types/bcryptjs": "^2.4.6",
     "@types/rss": "^0.0.32",
     "typescript": "^7.0.2",

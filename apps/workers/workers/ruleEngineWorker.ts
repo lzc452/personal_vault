@@ -1,17 +1,17 @@
 import { eq } from "drizzle-orm";
 
-import type { ZRuleEngineRequest } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
-import { bookmarks } from "@karakeep/db/schema";
+import type { ZRuleEngineRequest } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
+import { bookmarks } from "@vaultdock/db/schema";
 import {
   addLogFields,
   RuleEngineQueue,
   zRuleEngineRequestSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
-import { RuleEngine } from "@karakeep/trpc/lib/ruleEngine";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
+import { RuleEngine } from "@vaultdock/trpc/lib/ruleEngine";
 
 import { workerStatsCounter } from "../metrics";
 import { buildImpersonatingAuthedContext } from "../trpc";

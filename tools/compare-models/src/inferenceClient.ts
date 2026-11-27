@@ -1,8 +1,8 @@
-import type { InferenceClient } from "@karakeep/shared/inference";
+import type { InferenceClient } from "@vaultdock/shared/inference";
 import {
   OpenAIInferenceClient,
   type OpenAIInferenceConfig,
-} from "@karakeep/shared/inference";
+} from "@vaultdock/shared/inference";
 import { z } from "zod";
 
 import { config } from "./config";

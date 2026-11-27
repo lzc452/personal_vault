@@ -12,8 +12,8 @@ import {
 } from "@/components/ui/select";
 import { useTranslation } from "@/lib/i18n/client";
 
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
 
 import { IconTooltip } from "./IconControl";
 import { CONTAINED_IMAGE_CLASS } from "./SavedPageOverview";

@@ -1,7 +1,7 @@
 import { Sparkles } from "lucide-react";
 
-import { useAutoRefreshingBookmarkQuery } from "@karakeep/shared-react/hooks/bookmarks";
-import { isBookmarkStillTagging } from "@karakeep/shared/utils/bookmarkUtils";
+import { useAutoRefreshingBookmarkQuery } from "@vaultdock/shared-react/hooks/bookmarks";
+import { isBookmarkStillTagging } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import Spinner from "../Spinner";
 import { Badge } from "./ui/badge";

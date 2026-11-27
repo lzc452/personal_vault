@@ -1,1 +1,1 @@
-export { useClientConfig } from "@karakeep/shared-react/providers/client-config-provider";
+export { useClientConfig } from "@vaultdock/shared-react/providers/client-config-provider";

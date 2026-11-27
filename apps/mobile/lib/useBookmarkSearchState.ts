@@ -6,12 +6,12 @@ import {
   useQueryClient,
 } from "@tanstack/react-query";
 
-import { useSearchHistory } from "@karakeep/shared-react/hooks/search-history";
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
+import { useSearchHistory } from "@vaultdock/shared-react/hooks/search-history";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { parseSearchQuery } from "@vaultdock/shared/searchQueryParser";
 
-import type { ZBookmarkSearchMode } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmarkSearchMode } from "@vaultdock/shared/types/bookmarks";
 
 import { useClientConfig } from "./client-config";
 

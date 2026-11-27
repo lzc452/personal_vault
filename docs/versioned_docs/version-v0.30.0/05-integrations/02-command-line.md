@@ -10,7 +10,7 @@ Karakeep comes with a simple CLI for those users who want to do more advanced ma
 ## Installation (NPM)
 
 ```
-npm install -g @karakeep/cli
+npm install -g @vaultdock/cli
 ```
 
 

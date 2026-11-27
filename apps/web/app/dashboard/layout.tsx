@@ -19,8 +19,8 @@ import {
   Tag,
 } from "lucide-react";
 
-import { PluginManager, PluginType } from "@karakeep/shared/plugins";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+import { PluginManager, PluginType } from "@vaultdock/shared/plugins";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 export default async function Dashboard({
   children,

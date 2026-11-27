@@ -1,6 +1,6 @@
 import Database from "better-sqlite3";
 
-import logger from "@karakeep/shared/logger";
+import logger from "@vaultdock/shared/logger";
 
 const OPTIMIZE_INTERVAL_MS = 24 * 60 * 60 * 1000;
 

@@ -3,7 +3,7 @@ import KarakeepLogo from "@/components/KarakeepIcon";
 import SignInForm from "@/components/signin/SignInForm";
 import { getServerAuthSession } from "@/server/auth";
 
-import { validateRedirectUrl } from "@karakeep/shared/utils/redirectUrl";
+import { validateRedirectUrl } from "@vaultdock/shared/utils/redirectUrl";
 
 export default async function SignInPage({
   searchParams,

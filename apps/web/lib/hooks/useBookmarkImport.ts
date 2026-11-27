@@ -5,14 +5,14 @@ import { toast } from "@/components/ui/sonner";
 import { useTranslation } from "@/lib/i18n/client";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 
-import { useCreateBookmarkList } from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useCreateBookmarkList } from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import {
   importBookmarksFromFile,
   ImportSource,
   parseImportFile,
-} from "@karakeep/shared/import-export";
-import type { ParsedImportFile } from "@karakeep/shared/import-export";
+} from "@vaultdock/shared/import-export";
+import type { ParsedImportFile } from "@vaultdock/shared/import-export";
 
 import { useCreateImportSession } from "./useImportSessions";
 

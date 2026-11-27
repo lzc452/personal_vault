@@ -1,12 +1,12 @@
 import { count, eq } from "drizzle-orm";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
-import { rssFeedsTable } from "@karakeep/db/schema";
+import type { DB } from "@vaultdock/db";
+import { rssFeedsTable } from "@vaultdock/db/schema";
 import {
   zNewFeedSchema,
   zUpdateFeedSchema,
-} from "@karakeep/shared/types/feeds";
+} from "@vaultdock/shared/types/feeds";
 
 type Feed = typeof rssFeedsTable.$inferSelect;
 

@@ -1,10 +1,10 @@
 import { z } from "zod";
 
-import { AssetTypes } from "@karakeep/db/schema";
+import { AssetTypes } from "@vaultdock/db/schema";
 import {
   ZAssetType,
   zAssetTypesSchema,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 export function mapDBAssetTypeToUserType(assetType: AssetTypes): ZAssetType {
   const map: Record<AssetTypes, z.infer<typeof zAssetTypesSchema>> = {
@@ -45,7 +45,7 @@ export function mapSchemaAssetTypeToDB(
   return map[assetType];
 }
 
-export { humanFriendlyNameForAssertType } from "@karakeep/shared/utils/assetUtils";
+export { humanFriendlyNameForAssertType } from "@vaultdock/shared/utils/assetUtils";
 
 export function isAllowedToAttachAsset(type: ZAssetType) {
   const map: Record<ZAssetType, boolean> = {

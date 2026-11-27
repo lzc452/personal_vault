@@ -1,13 +1,13 @@
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { CustomTestContext } from "../testUtils";
 import { buildProblemReportEmail, sendProblemReportEmail } from "../email";
 import { createTestUser, defaultBeforeEach, getApiCaller } from "../testUtils";
 
-vi.mock("@karakeep/shared/config", async (original) => {
-  const mod = (await original()) as typeof import("@karakeep/shared/config");
+vi.mock("@vaultdock/shared/config", async (original) => {
+  const mod = (await original()) as typeof import("@vaultdock/shared/config");
   return {
     ...mod,
     default: {

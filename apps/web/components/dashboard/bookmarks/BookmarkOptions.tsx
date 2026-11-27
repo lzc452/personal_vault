@@ -58,23 +58,23 @@ import type {
   ZBookmark,
   ZBookmarkedAsset,
   ZBookmarkedLink,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 import {
   useAttachBookmarkAsset,
   useReplaceBookmarkAsset,
-} from "@karakeep/shared-react/hooks/assets";
-import { useBookmarkGridContext } from "@karakeep/shared-react/hooks/bookmark-grid-context";
-import { useBookmarkListContext } from "@karakeep/shared-react/hooks/bookmark-list-context";
+} from "@vaultdock/shared-react/hooks/assets";
+import { useBookmarkGridContext } from "@vaultdock/shared-react/hooks/bookmark-grid-context";
+import { useBookmarkListContext } from "@vaultdock/shared-react/hooks/bookmark-list-context";
 import {
   usePreserveBookmarkVideo,
   usePreserveOfflineCopy,
   useRecrawlBookmark,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { useRemoveBookmarkFromList } from "@karakeep/shared-react/hooks/lists";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
-import { getBookmarkDisplayTitle } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { useRemoveBookmarkFromList } from "@vaultdock/shared-react/hooks/lists";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
+import { getBookmarkDisplayTitle } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { BOTTOM_SHEET_CLASS } from "../header/toolbarButton";
 import { BookmarkedTextEditor } from "./BookmarkedTextEditor";

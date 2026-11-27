@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@karakeep/mcp",
+  "name": "@vaultdock/mcp",
   "version": "0.35.0",
   "description": "MCP server for Karakeep",
   "license": "GNU Affero General Public License version 3",
@@ -14,8 +14,8 @@
     "karakeep-mcp": "dist/index.js"
   },
   "devDependencies": {
-    "@karakeep/shared": "workspace:*",
-    "@karakeep/tsconfig": "workspace:^0.1.0",
+    "@vaultdock/shared": "workspace:*",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@tsconfig/node22": "^22.0.0",
     "@types/turndown": "^5.0.5",
     "tsx": "^4.23.13",
@@ -40,7 +40,7 @@
     "directory": "apps/mcp"
   },
   "dependencies": {
-    "@karakeep/sdk": "workspace:*",
+    "@vaultdock/sdk": "workspace:*",
     "@modelcontextprotocol/server": "^2.0.0",
     "turndown": "^7.2.0",
     "zod": "^4.2.0"

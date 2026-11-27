@@ -8,9 +8,9 @@ import {
   zTagListResponseSchema,
   zTagListValidatedRequestSchema,
   zUpdateTagRequestSchema,
-} from "@karakeep/shared/types/tags";
+} from "@vaultdock/shared/types/tags";
 
-import { addLogFields } from "@karakeep/shared-server";
+import { addLogFields } from "@vaultdock/shared-server";
 
 import type { AuthedContext } from "../index";
 import {

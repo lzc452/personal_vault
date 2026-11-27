@@ -7,9 +7,9 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { useTranslation } from "@/lib/i18n/client";
 import { Pencil } from "lucide-react";
 
-import type { ZBookmarkTypeText } from "@karakeep/shared/types/bookmarks";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
+import type { ZBookmarkTypeText } from "@vaultdock/shared/types/bookmarks";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
 
 import ArticleTitleBlock from "./ArticleTitleBlock";
 

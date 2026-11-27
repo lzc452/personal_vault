@@ -5,9 +5,9 @@ import { useNavigate, useParams } from "react-router-dom";
 import {
   useAutoRefreshingBookmarkQuery,
   useDeleteBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { getSourceUrl } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { getSourceUrl } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import BookmarkLists from "./components/BookmarkLists";
 import { ErrorCallout } from "./components/ErrorCallout";

@@ -6,11 +6,11 @@ import { z } from "zod";
 import {
   BookmarkTypes,
   zBookmarkSchema,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 import {
   getBookmarkTitle,
   getSourceUrl,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 import type { Settings } from "./settings";
 import { i18n } from "./i18n";

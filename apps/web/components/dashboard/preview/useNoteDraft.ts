@@ -3,8 +3,8 @@ import { useTranslation } from "@/lib/i18n/client";
 import { useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const AUTOSAVE_DELAY_MS = 800;
 const SAVE_FAILED_TOAST_ID = "note-save-failed";

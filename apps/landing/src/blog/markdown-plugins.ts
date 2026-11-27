@@ -76,7 +76,7 @@ const releaseNoteImageSizes: MdastPlugin = {
   },
 };
 
-// `@user` (but not emails or npm scopes like `@karakeep/cli`) and `#1234`.
+// `@user` (but not emails or npm scopes like `@vaultdock/cli`) and `#1234`.
 const GITHUB_REF =
   /(^|[^\w@/`])(@([a-z\d](?:[a-z\d-]{0,38}))(?![\w/-])|#(\d+)\b)/gi;
 

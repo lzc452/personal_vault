@@ -13,8 +13,8 @@ import { ChevronUp, RefreshCw, Sparkles, Trash2 } from "lucide-react";
 import {
   useSummarizeBookmark,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 import {
   DESTRUCTIVE_ICON_CONTROL_CLASS,

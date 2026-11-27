@@ -6,12 +6,12 @@
 
 import type { RunProxyConfig } from "../../network";
 
-import { getTracer, withSpan } from "@karakeep/shared-server";
-import logger from "@karakeep/shared/logger";
+import { getTracer, withSpan } from "@vaultdock/shared-server";
+import logger from "@vaultdock/shared/logger";
 
 import type { ParseSubprocessOutput } from "../utils/parseHtmlSubprocessIpc";
 
-const tracer = getTracer("@karakeep/workers");
+const tracer = getTracer("@vaultdock/workers");
 
 // Runs fn in a "crawlerWorker.<name>" span, a child of the current span.
 // Job-level attributes (job, bookmark, user) live on the root

@@ -6,12 +6,12 @@ import { cn } from "@/lib/utils";
 import { useQuery } from "@tanstack/react-query";
 import { ExternalLink } from "lucide-react";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 import {
   getBookmarkDisplayTitle,
   getSourceUrl,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { hostname } from "./SavedPageOverview";
 

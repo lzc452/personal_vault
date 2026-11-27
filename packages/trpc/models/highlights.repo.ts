@@ -2,24 +2,24 @@ import type { SQL } from "drizzle-orm";
 import { and, desc, eq, like, or, sql } from "drizzle-orm";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
+import type { DB } from "@vaultdock/db";
 import {
   bookmarkAssets,
   bookmarkLinks,
   bookmarks,
   bookmarkTexts,
   highlights,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import type {
   ZHighlightColor,
   ZHighlightWithBookmark,
-} from "@karakeep/shared/types/highlights";
+} from "@vaultdock/shared/types/highlights";
 import {
   zHighlightSchema,
   zNewHighlightSchema,
   zUpdateHighlightSchema,
-} from "@karakeep/shared/types/highlights";
-import { zCursorV2 } from "@karakeep/shared/types/pagination";
+} from "@vaultdock/shared/types/highlights";
+import { zCursorV2 } from "@vaultdock/shared/types/pagination";
 
 type Highlight = z.infer<typeof zHighlightSchema>;
 interface HighlightsPage {

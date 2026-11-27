@@ -2,13 +2,13 @@ import { useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { Check } from "lucide-react";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 import {
   useAutoRefreshingBookmarkQuery,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { isBookmarkStillCrawling } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { isBookmarkStillCrawling } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import Spinner from "../Spinner";
 import { useTRPC } from "../utils/trpc";

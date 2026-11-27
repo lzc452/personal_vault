@@ -1,17 +1,17 @@
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
+import type { DB } from "@vaultdock/db";
 import type {
   ZGetAllHighlightsResponse,
   ZHighlightColor,
-} from "@karakeep/shared/types/highlights";
+} from "@vaultdock/shared/types/highlights";
 import {
   zHighlightSchema,
   zNewHighlightSchema,
   zUpdateHighlightSchema,
-} from "@karakeep/shared/types/highlights";
-import { zCursorV2 } from "@karakeep/shared/types/pagination";
+} from "@vaultdock/shared/types/highlights";
+import { zCursorV2 } from "@vaultdock/shared/types/pagination";
 
 import type { Actor, Authorized } from "../lib/actor";
 import { actorUserId, assertOwnership, authorize } from "../lib/actor";

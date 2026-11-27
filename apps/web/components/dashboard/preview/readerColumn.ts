@@ -1,4 +1,4 @@
-import type { ZReaderFontFamily } from "@karakeep/shared/types/users";
+import type { ZReaderFontFamily } from "@vaultdock/shared/types/users";
 
 /**
  * The widest the reading column gets, which comes to about 68 characters a line.

@@ -17,7 +17,7 @@ import {
   Workflow,
 } from "lucide-react";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { SectionNavGroup } from "./SectionNav";
 

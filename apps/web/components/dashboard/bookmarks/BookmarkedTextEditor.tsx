@@ -15,12 +15,12 @@ import MarkdownEditor from "@/components/ui/markdown/markdown-editor";
 import { toast } from "@/components/ui/sonner";
 import { useTranslation } from "@/lib/i18n/client";
 
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
 import {
   MAX_BOOKMARK_TITLE_LENGTH,
   ZBookmark,
   ZBookmarkTypeText,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 export function BookmarkedTextEditor({
   bookmark,

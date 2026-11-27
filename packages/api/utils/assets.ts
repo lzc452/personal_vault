@@ -5,7 +5,7 @@ import {
   createAssetReadStream,
   getAssetSize,
   readAssetMetadata,
-} from "@karakeep/shared-server";
+} from "@vaultdock/shared-server";
 
 import { toWebReadableStream } from "./upload";
 

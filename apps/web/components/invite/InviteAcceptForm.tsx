@@ -31,8 +31,8 @@ import { AlertCircle, Clock, Loader2, Mail, UserPlus } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { PASSWORD_MIN_LENGTH } from "@karakeep/shared/types/users";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { PASSWORD_MIN_LENGTH } from "@vaultdock/shared/types/users";
 
 import { humanAuthErrors } from "../signin/authFormErrors";
 

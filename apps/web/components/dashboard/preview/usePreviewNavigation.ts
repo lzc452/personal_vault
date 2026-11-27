@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import useBulkActionsStore from "@/lib/bulkActions";
 import { useKeyboardNavigationStore } from "@/lib/store/useKeyboardNavigationStore";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 export interface PreviewNavigation {
   onPrevious?: () => void;

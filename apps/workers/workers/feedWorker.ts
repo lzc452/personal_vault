@@ -3,13 +3,13 @@ import cron from "node-cron";
 import { TRPCError } from "@trpc/server";
 import { ZodError } from "zod";
 
-import type { ZFeedRequestSchema } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
-import { rssFeedImportsTable, rssFeedsTable } from "@karakeep/db/schema";
-import { addLogFields, FeedQueue, QuotaService } from "@karakeep/shared-server";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import type { ZFeedRequestSchema } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
+import { rssFeedImportsTable, rssFeedsTable } from "@vaultdock/db/schema";
+import { addLogFields, FeedQueue, QuotaService } from "@vaultdock/shared-server";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import { workerStatsCounter } from "../metrics";
 import { fetchWithProxy } from "../network";

@@ -1,19 +1,19 @@
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
-import type { webhooksTable } from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
+import type { DB } from "@vaultdock/db";
+import type { webhooksTable } from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
 import {
   zNewWebhookSchema,
   zUpdateWebhookSchema,
-} from "@karakeep/shared/types/webhooks";
+} from "@vaultdock/shared/types/webhooks";
 
 import type { Actor, Authorized } from "../lib/actor";
 import { actorUserId, assertOwnership, authorize } from "../lib/actor";
 import { WebhooksRepo } from "./webhooks.repo";
-import { WebhookQueue, ZWebhookRequest } from "@karakeep/shared-server";
-import { EnqueueOptions } from "@karakeep/shared/queueing";
+import { WebhookQueue, ZWebhookRequest } from "@vaultdock/shared-server";
+import { EnqueueOptions } from "@vaultdock/shared/queueing";
 
 type Webhook = typeof webhooksTable.$inferSelect;
 

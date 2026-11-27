@@ -2,11 +2,11 @@ import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import bcrypt from "bcryptjs";
 import { and, eq } from "drizzle-orm";
 
-import { accounts, apiKeys } from "@karakeep/db/schema";
-import type { ZApiKeyScope } from "@karakeep/shared/types/apiKeys";
-import { API_KEY_FULL_ACCESS_SCOPE } from "@karakeep/shared/types/apiKeys";
-import serverConfig from "@karakeep/shared/config";
-import { getReadOnlyModeError } from "@karakeep/shared/readOnlyMode";
+import { accounts, apiKeys } from "@vaultdock/db/schema";
+import type { ZApiKeyScope } from "@vaultdock/shared/types/apiKeys";
+import { API_KEY_FULL_ACCESS_SCOPE } from "@vaultdock/shared/types/apiKeys";
+import serverConfig from "@vaultdock/shared/config";
+import { getReadOnlyModeError } from "@vaultdock/shared/readOnlyMode";
 
 import type { Context } from "./index";
 

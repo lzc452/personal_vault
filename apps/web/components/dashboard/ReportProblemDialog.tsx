@@ -49,12 +49,12 @@ import { useForm } from "react-hook-form";
 import { toast } from "sonner";
 import { z } from "zod";
 
-import type { ZProblemReportClientDiagnostics } from "@karakeep/shared/types/problemReports";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import type { ZProblemReportClientDiagnostics } from "@vaultdock/shared/types/problemReports";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import {
   PROBLEM_REPORT_CATEGORIES,
   zProblemReportCategorySchema,
-} from "@karakeep/shared/types/problemReports";
+} from "@vaultdock/shared/types/problemReports";
 
 const DIALOG_CLOSE_RESET_DELAY_MS = 200;
 

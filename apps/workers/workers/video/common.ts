@@ -10,7 +10,7 @@ import path from "path";
 
 import type { RunProxyConfig } from "../../network";
 
-import logger from "@karakeep/shared/logger";
+import logger from "@vaultdock/shared/logger";
 
 /** Where the videos are downloaded to before they're saved as assets. */
 export const VIDEO_TMP_FOLDER = path.join(os.tmpdir(), "video_downloads");

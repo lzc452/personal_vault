@@ -8,15 +8,15 @@ import { fileURLToPath } from "url";
 import { createTRPCClient, httpBatchLink } from "@trpc/client";
 import superjson from "superjson";
 
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 import type {
   ZBookmark,
   ZBookmarkedLink,
-} from "@karakeep/shared/types/bookmarks";
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
-import type { ZTagBasic } from "@karakeep/shared/types/tags";
-import { normalizeTextLength } from "@karakeep/shared/utils/reading-progress-dom";
-import type { AppRouter } from "@karakeep/trpc/routers/_app";
+} from "@vaultdock/shared/types/bookmarks";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
+import type { ZTagBasic } from "@vaultdock/shared/types/tags";
+import { normalizeTextLength } from "@vaultdock/shared/utils/reading-progress-dom";
+import type { AppRouter } from "@vaultdock/trpc/routers/_app";
 
 // The generator can seed either a local build of HEAD or a released image
 // (`--release 0.32.0`). Releases are seeded through the same tRPC client, so

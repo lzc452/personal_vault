@@ -22,8 +22,8 @@ import {
 } from "lucide-react";
 import { z } from "zod";
 
-import { zBookmarkSourceSchema } from "@karakeep/shared/types/bookmarks";
-import { zWrappedStatsResponseSchema } from "@karakeep/shared/types/users";
+import { zBookmarkSourceSchema } from "@vaultdock/shared/types/bookmarks";
+import { zWrappedStatsResponseSchema } from "@vaultdock/shared/types/users";
 
 type WrappedStats = z.infer<typeof zWrappedStatsResponseSchema>;
 type BookmarkSource = z.infer<typeof zBookmarkSourceSchema>;

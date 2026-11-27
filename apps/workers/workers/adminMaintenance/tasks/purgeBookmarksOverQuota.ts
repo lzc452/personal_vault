@@ -4,14 +4,14 @@ import { asc, count, eq } from "drizzle-orm";
 import type {
   ZAdminMaintenancePurgeBookmarksOverQuotaTask,
   ZAdminMaintenanceTask,
-} from "@karakeep/shared-server";
-import type { DequeuedJob } from "@karakeep/shared/queueing";
-import { db } from "@karakeep/db";
-import { bookmarks, users } from "@karakeep/db/schema";
-import { AdminMaintenanceQueue } from "@karakeep/shared-server";
-import logger from "@karakeep/shared/logger";
-import { buildImpersonatingAuthedContext } from "@karakeep/trpc/lib/impersonate";
-import { Bookmark } from "@karakeep/trpc/models/bookmarks";
+} from "@vaultdock/shared-server";
+import type { DequeuedJob } from "@vaultdock/shared/queueing";
+import { db } from "@vaultdock/db";
+import { bookmarks, users } from "@vaultdock/db/schema";
+import { AdminMaintenanceQueue } from "@vaultdock/shared-server";
+import logger from "@vaultdock/shared/logger";
+import { buildImpersonatingAuthedContext } from "@vaultdock/trpc/lib/impersonate";
+import { Bookmark } from "@vaultdock/trpc/models/bookmarks";
 
 const DEFAULT_OPTS = {
   // Bookmarks deleted between re-checks of the user's excess.

@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 import { assetBookmark, linkBookmark } from "./testing/bookmarks";
 
@@ -87,7 +87,7 @@ function page(
   };
 }
 
-vi.mock("@karakeep/shared-react/providers/trpc-provider", () => ({
+vi.mock("@vaultdock/shared-react/providers/trpc-provider", () => ({
   getTRPCClient: () => ({
     bookmarks: {
       getBookmarks: {

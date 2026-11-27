@@ -7,17 +7,17 @@ import { useQuery } from "@tanstack/react-query";
 import { FileX } from "lucide-react";
 import { useQueryState } from "nuqs";
 
-import BookmarkHTMLHighlighter from "@karakeep/shared-react/components/BookmarkHtmlHighlighter";
-import ScrollProgressTracker from "@karakeep/shared-react/components/ScrollProgressTracker";
+import BookmarkHTMLHighlighter from "@vaultdock/shared-react/components/BookmarkHtmlHighlighter";
+import ScrollProgressTracker from "@vaultdock/shared-react/components/ScrollProgressTracker";
 import {
   useCreateHighlight,
   useUpdateHighlight,
-} from "@karakeep/shared-react/hooks/highlights";
-import { useReadingProgress } from "@karakeep/shared-react/hooks/reading-progress";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import type { ReadingPosition } from "@karakeep/shared/utils/reading-progress-dom";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { getReadingPosition } from "@karakeep/shared/utils/reading-progress-dom";
+} from "@vaultdock/shared-react/hooks/highlights";
+import { useReadingProgress } from "@vaultdock/shared-react/hooks/reading-progress";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import type { ReadingPosition } from "@vaultdock/shared/utils/reading-progress-dom";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { getReadingPosition } from "@vaultdock/shared/utils/reading-progress-dom";
 
 import { useDeleteHighlightWithUndo } from "../highlights/useDeleteHighlightWithUndo";
 import BookmarkLoadError, { retryBookmarkQuery } from "./BookmarkLoadError";

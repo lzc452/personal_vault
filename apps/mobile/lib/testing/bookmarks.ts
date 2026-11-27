@@ -1,5 +1,5 @@
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 function bareBookmark(id: string, createdAt: number) {
   return {

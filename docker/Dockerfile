@@ -98,7 +98,7 @@ RUN (cd apps/web && pnpm exec next build --experimental-build-mode compile)
 FROM base AS workers_builder
 
 RUN (cd apps/workers && pnpm build)
-RUN CI=true pnpm deploy --node-linker=isolated --legacy --filter @karakeep/workers --prod /prod/workers
+RUN CI=true pnpm deploy --node-linker=isolated --legacy --filter @vaultdock/workers --prod /prod/workers
 
 ################# CLI Builder ##############
 FROM base AS cli_builder

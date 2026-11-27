@@ -6,10 +6,10 @@ import * as os from "node:os";
 import * as path from "node:path";
 import { execa } from "execa";
 
-import { getTracer, withSpan } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+import { getTracer, withSpan } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import type {
   ParseSubprocessError,
@@ -24,7 +24,7 @@ import {
   parseSubprocessOutputSchema,
 } from "./parseHtmlSubprocessIpc";
 
-const tracer = getTracer("@karakeep/workers");
+const tracer = getTracer("@vaultdock/workers");
 
 export async function runParseSubprocess(
   htmlContent: string,

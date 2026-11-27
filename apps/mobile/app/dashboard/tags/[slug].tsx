@@ -16,8 +16,8 @@ import { MenuView } from "@react-native-menu/menu";
 import { useQuery } from "@tanstack/react-query";
 import { Ellipsis } from "lucide-react-native";
 
-import { useDeleteTag } from "@karakeep/shared-react/hooks/tags";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useDeleteTag } from "@vaultdock/shared-react/hooks/tags";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 export default function TagView() {
   const { slug } = useLocalSearchParams();

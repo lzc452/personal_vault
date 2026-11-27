@@ -5,7 +5,7 @@ This package spins up a production-like Karakeep stack in Docker, seeds it with 
 ## Usage
 
 ```bash
-pnpm --filter @karakeep/benchmarks bench
+pnpm --filter @vaultdock/benchmarks bench
 ```
 
 The command will:

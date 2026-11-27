@@ -6,8 +6,8 @@ import type { LoggerProvider } from "@opentelemetry/sdk-logs";
 import type winstonType from "winston";
 import type { EventLog, EventLogType } from "./eventLogTypes";
 
-import serverConfig from "@karakeep/shared/config";
-import appLogger from "@karakeep/shared/logger";
+import serverConfig from "@vaultdock/shared/config";
+import appLogger from "@vaultdock/shared/logger";
 
 interface LogEventContext {
   name: string;

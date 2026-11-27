@@ -8,7 +8,7 @@ import type {
   Page,
 } from "patchright";
 
-import logger from "@karakeep/shared/logger";
+import logger from "@vaultdock/shared/logger";
 
 import { matchesNoProxy, validateUrl } from "../../network";
 

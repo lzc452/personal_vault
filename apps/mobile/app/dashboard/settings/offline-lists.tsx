@@ -16,7 +16,7 @@ import {
 import { getOfflineLibraryScope } from "@/lib/offlineLibrary";
 import useAppSettings from "@/lib/settings";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
 
 export default function OfflineLists() {
   const { settings } = useAppSettings();

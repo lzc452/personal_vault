@@ -6,18 +6,18 @@ import {
 import { and, eq, inArray } from "drizzle-orm";
 import { z } from "zod";
 
-import { db } from "@karakeep/db";
+import { db } from "@vaultdock/db";
 import {
   bookmarksInLists,
   bookmarks as bookmarksTable,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   toExportFormat,
   toExportListFormat,
   toNetscapeFormat,
   zExportSchema,
-} from "@karakeep/shared/import-export";
-import { MAX_NUM_BOOKMARKS_PER_PAGE } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/import-export";
+import { MAX_NUM_BOOKMARKS_PER_PAGE } from "@vaultdock/shared/types/bookmarks";
 
 export const dynamic = "force-dynamic";
 export async function GET(request: NextRequest) {

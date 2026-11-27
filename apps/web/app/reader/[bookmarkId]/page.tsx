@@ -45,13 +45,13 @@ import {
   X,
 } from "lucide-react";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { READER_FONT_FAMILIES } from "@karakeep/shared/types/readers";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { READER_FONT_FAMILIES } from "@vaultdock/shared/types/readers";
 import {
   getBookmarkDisplayTitle,
   getSourceUrl,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 /** The height of the bar, for what lines up under it. */
 const BAR_HEIGHT_PX = 56;

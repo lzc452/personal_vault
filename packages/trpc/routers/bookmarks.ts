@@ -14,7 +14,7 @@ import {
   tagsOnBookmarks,
   userReadingProgress,
   users,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   addLogFields,
   AssetPreprocessingQueue,
@@ -29,23 +29,23 @@ import {
   SUPPORTED_BOOKMARK_ASSET_TYPES,
   triggerSearchReindex,
   VideoWorkerQueue,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 import {
   EmbeddingClientFactory,
   InferenceClientFactory,
-} from "@karakeep/shared/inference";
-import logger from "@karakeep/shared/logger";
-import { buildSummaryPrompt } from "@karakeep/shared/prompts.server";
-import { EnqueueOptions } from "@karakeep/shared/queueing";
-import { getRateLimitClient } from "@karakeep/shared/ratelimiting";
-import { FilterQuery, getSearchClient } from "@karakeep/shared/search";
-import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
-import { buildSummarizationInput } from "@karakeep/shared/summarization";
+} from "@vaultdock/shared/inference";
+import logger from "@vaultdock/shared/logger";
+import { buildSummaryPrompt } from "@vaultdock/shared/prompts.server";
+import { EnqueueOptions } from "@vaultdock/shared/queueing";
+import { getRateLimitClient } from "@vaultdock/shared/ratelimiting";
+import { FilterQuery, getSearchClient } from "@vaultdock/shared/search";
+import { parseSearchQuery } from "@vaultdock/shared/searchQueryParser";
+import { buildSummarizationInput } from "@vaultdock/shared/summarization";
 import type {
   ZBookmarkContent,
   ZBookmarkSource,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 import {
   BookmarkTypes,
   DEFAULT_NUM_BOOKMARKS_PER_PAGE,
@@ -60,12 +60,12 @@ import {
   zSearchBookmarksCursor,
   zSearchBookmarksRequestSchema,
   zUpdateBookmarksRequestSchema,
-} from "@karakeep/shared/types/bookmarks";
-import type { ZBookmarkTags } from "@karakeep/shared/types/tags";
-import { ANCHOR_TEXT_MAX_LENGTH } from "@karakeep/shared/utils/reading-progress-dom";
-import { normalizeTagName } from "@karakeep/shared/utils/tag";
-import { getVectorStoreClient } from "@karakeep/shared/vectorStore";
-import type { VectorFilterQuery } from "@karakeep/shared/vectorStore";
+} from "@vaultdock/shared/types/bookmarks";
+import type { ZBookmarkTags } from "@vaultdock/shared/types/tags";
+import { ANCHOR_TEXT_MAX_LENGTH } from "@vaultdock/shared/utils/reading-progress-dom";
+import { normalizeTagName } from "@vaultdock/shared/utils/tag";
+import { getVectorStoreClient } from "@vaultdock/shared/vectorStore";
+import type { VectorFilterQuery } from "@vaultdock/shared/vectorStore";
 import { bookmarkCreationCounter } from "../stats";
 
 import type { AuthedContext } from "../index";

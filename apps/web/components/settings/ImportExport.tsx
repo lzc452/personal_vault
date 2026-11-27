@@ -20,8 +20,8 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { cn } from "@/lib/utils";
 import { AlertCircle, Download, ListFilter, Upload } from "lucide-react";
 
-import type { ImportSource } from "@karakeep/shared/import-export";
-import { parseImportFile } from "@karakeep/shared/import-export";
+import type { ImportSource } from "@vaultdock/shared/import-export";
+import { parseImportFile } from "@vaultdock/shared/import-export";
 
 import { Label } from "../ui/label";
 import { ImportSessionsSection } from "./ImportSessionsSection";

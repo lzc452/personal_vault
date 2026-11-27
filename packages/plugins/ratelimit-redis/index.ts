@@ -1,8 +1,8 @@
 // Auto-register the RateLimit plugin when this package is imported
-import serverConfig from "@karakeep/shared/config";
-import { PluginManager, PluginType } from "@karakeep/shared/plugins";
-import type { PluginProvider } from "@karakeep/shared/plugins";
-import type { RateLimitClient } from "@karakeep/shared/ratelimiting";
+import serverConfig from "@vaultdock/shared/config";
+import { PluginManager, PluginType } from "@vaultdock/shared/plugins";
+import type { PluginProvider } from "@vaultdock/shared/plugins";
+import type { RateLimitClient } from "@vaultdock/shared/ratelimiting";
 
 interface RedisRateLimiterOptions {
   url: string;

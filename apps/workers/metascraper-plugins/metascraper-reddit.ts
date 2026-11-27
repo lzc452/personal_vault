@@ -3,7 +3,7 @@ import type { Rules, RulesOptions } from "metascraper";
 import { decode as decodeHtmlEntities } from "html-entities";
 import { z } from "zod";
 
-import logger from "@karakeep/shared/logger";
+import logger from "@vaultdock/shared/logger";
 
 import { fetchWithProxy } from "../network";
 

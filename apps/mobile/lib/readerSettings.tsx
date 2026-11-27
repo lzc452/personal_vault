@@ -4,9 +4,9 @@ import { Platform } from "react-native";
 import {
   ReaderSettingsProvider as BaseReaderSettingsProvider,
   useReaderSettingsContext,
-} from "@karakeep/shared-react/hooks/reader-settings";
-import { ReaderSettingsPartial } from "@karakeep/shared/types/readers";
-import { ZReaderFontFamily } from "@karakeep/shared/types/users";
+} from "@vaultdock/shared-react/hooks/reader-settings";
+import { ReaderSettingsPartial } from "@vaultdock/shared/types/readers";
+import { ZReaderFontFamily } from "@vaultdock/shared/types/users";
 
 import { useSettings } from "./settings";
 

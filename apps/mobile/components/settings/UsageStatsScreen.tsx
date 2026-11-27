@@ -38,9 +38,9 @@ import {
 } from "lucide-react-native";
 import type { z } from "zod";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import type { ZBookmarkSource } from "@karakeep/shared/types/bookmarks";
-import { zUserStatsResponseSchema } from "@karakeep/shared/types/users";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import type { ZBookmarkSource } from "@vaultdock/shared/types/bookmarks";
+import { zUserStatsResponseSchema } from "@vaultdock/shared/types/users";
 
 type UserStats = z.infer<typeof zUserStatsResponseSchema>;
 

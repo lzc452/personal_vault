@@ -1,7 +1,7 @@
 import { Hono } from "hono";
 
-import serverConfig from "@karakeep/shared/config";
-import { Context } from "@karakeep/trpc";
+import serverConfig from "@vaultdock/shared/config";
+import { Context } from "@vaultdock/trpc";
 
 const version = new Hono<{
   Variables: {

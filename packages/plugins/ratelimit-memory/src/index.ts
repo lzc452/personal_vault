@@ -2,8 +2,8 @@ import type {
   RateLimitClient,
   RateLimitConfig,
   RateLimitResult,
-} from "@karakeep/shared/ratelimiting";
-import { PluginProvider } from "@karakeep/shared/plugins";
+} from "@vaultdock/shared/ratelimiting";
+import { PluginProvider } from "@vaultdock/shared/plugins";
 
 interface RateLimitEntry {
   count: number;

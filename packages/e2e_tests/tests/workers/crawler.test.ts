@@ -2,7 +2,7 @@ import * as fs from "fs";
 import * as path from "path";
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@karakeep/sdk";
+import { createKarakeepClient } from "@vaultdock/sdk";
 
 import { createTestUser } from "../../utils/api";
 import { waitUntil } from "../../utils/general";

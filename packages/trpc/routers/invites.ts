@@ -3,8 +3,8 @@ import { TRPCError } from "@trpc/server";
 import { eq } from "drizzle-orm";
 import { z } from "zod";
 
-import { invites, users } from "@karakeep/db/schema";
-import { zUserNameSchema } from "@karakeep/shared/types/users";
+import { invites, users } from "@vaultdock/db/schema";
+import { zUserNameSchema } from "@vaultdock/shared/types/users";
 
 import { sendInviteEmail } from "../email";
 import {

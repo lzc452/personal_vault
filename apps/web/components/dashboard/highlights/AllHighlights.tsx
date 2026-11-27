@@ -19,14 +19,14 @@ import { Check, Highlighter, ListFilter, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useInView } from "react-intersection-observer";
 
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import {
   SUPPORTED_HIGHLIGHT_COLORS,
   ZGetAllHighlightsResponse,
   ZHighlightColor,
   ZHighlightWithBookmark,
-} from "@karakeep/shared/types/highlights";
+} from "@vaultdock/shared/types/highlights";
 
 import { HIGHLIGHT_COLOR_MAP } from "../preview/highlights";
 import { ICON_CONTROL_CLASS, IconTooltip } from "../preview/IconControl";

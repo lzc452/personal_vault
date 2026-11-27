@@ -1,19 +1,19 @@
 import { and, asc, eq, gt, isNotNull, isNull, sql } from "drizzle-orm";
 
-import type { ZAdminMaintenanceMigrateLargeLinkHtmlTask } from "@karakeep/shared-server";
-import type { DequeuedJob } from "@karakeep/shared/queueing";
-import { db } from "@karakeep/db";
-import { AssetTypes, bookmarkLinks, bookmarks } from "@karakeep/db/schema";
+import type { ZAdminMaintenanceMigrateLargeLinkHtmlTask } from "@vaultdock/shared-server";
+import type { DequeuedJob } from "@vaultdock/shared/queueing";
+import { db } from "@vaultdock/db";
+import { AssetTypes, bookmarkLinks, bookmarks } from "@vaultdock/db/schema";
 import {
   ASSET_TYPES,
   deleteAsset,
   newAssetId,
   QuotaService,
   saveAsset,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import { updateAsset } from "../../../workerUtils";
 

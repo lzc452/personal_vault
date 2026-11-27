@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Alert } from "react-native";
 import { onlineManager, useQueryClient } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import { useCommonActions, useTranslation } from "@/lib/i18n/hooks";
 import { useToast } from "../ui/Toast";

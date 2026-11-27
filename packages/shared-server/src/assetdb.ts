@@ -1,6 +1,6 @@
-import type { AssetMetadata, AssetStore } from "@karakeep/shared/assetdb";
-import { PluginManager, PluginType } from "@karakeep/shared/plugins";
-import type { QuotaApproved } from "@karakeep/shared/storageQuota";
+import type { AssetMetadata, AssetStore } from "@vaultdock/shared/assetdb";
+import { PluginManager, PluginType } from "@vaultdock/shared/plugins";
+import type { QuotaApproved } from "@vaultdock/shared/storageQuota";
 
 import { loadAllPlugins } from "./plugins";
 
@@ -12,12 +12,12 @@ export {
   SUPPORTED_UPLOAD_ASSET_TYPES,
   VIDEO_ASSET_TYPES,
   zAssetMetadataSchema,
-} from "@karakeep/shared/assetdb";
+} from "@vaultdock/shared/assetdb";
 export type {
   AssetInfo,
   AssetMetadata,
   AssetStore,
-} from "@karakeep/shared/assetdb";
+} from "@vaultdock/shared/assetdb";
 
 async function getAssetStore(): Promise<AssetStore> {
   await loadAllPlugins();

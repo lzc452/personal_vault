@@ -48,8 +48,8 @@ import {
 } from "lucide-react";
 import { useInView } from "react-intersection-observer";
 
-import type { ZImportSessionStatus } from "@karakeep/shared/types/importSessions";
-import { switchCase } from "@karakeep/shared/utils/switch";
+import type { ZImportSessionStatus } from "@vaultdock/shared/types/importSessions";
+import { switchCase } from "@vaultdock/shared/utils/switch";
 
 type FilterType =
   | "all"

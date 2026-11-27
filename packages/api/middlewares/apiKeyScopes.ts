@@ -4,12 +4,12 @@ import { HTTPException } from "hono/http-exception";
 import {
   apiKeyScopesGrantScope,
   getApiKeyScope,
-} from "@karakeep/shared/types/apiKeys";
+} from "@vaultdock/shared/types/apiKeys";
 import type {
   ZApiKeyScopeAccess,
   ZApiKeyScopeResource,
-} from "@karakeep/shared/types/apiKeys";
-import type { AuthedContext } from "@karakeep/trpc";
+} from "@vaultdock/shared/types/apiKeys";
+import type { AuthedContext } from "@vaultdock/trpc";
 
 export function apiKeyScopeMiddleware(
   resource: ZApiKeyScopeResource,

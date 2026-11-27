@@ -7,7 +7,7 @@ import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client
 import { SIDEBAR_WIDTH, useShowSidebar } from "@/lib/responsive";
 import { Toaster } from "sonner-native";
 
-import { TRPCSettingsProvider } from "@karakeep/shared-react/providers/trpc-provider";
+import { TRPCSettingsProvider } from "@vaultdock/shared-react/providers/trpc-provider";
 
 import {
   CACHE_MAX_AGE,

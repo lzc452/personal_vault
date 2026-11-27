@@ -51,10 +51,10 @@ import {
 import type { LucideIcon } from "lucide-react";
 import { z } from "zod";
 
-import type { AssetTypes } from "@karakeep/db/schema";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { zBookmarkSourceSchema } from "@karakeep/shared/types/bookmarks";
-import { mapDBAssetTypeToUserType } from "@karakeep/trpc/lib/attachments";
+import type { AssetTypes } from "@vaultdock/db/schema";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { zBookmarkSourceSchema } from "@vaultdock/shared/types/bookmarks";
+import { mapDBAssetTypeToUserType } from "@vaultdock/trpc/lib/attachments";
 
 type BookmarkSource = z.infer<typeof zBookmarkSourceSchema>;
 

@@ -1,6 +1,6 @@
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@karakeep/sdk";
+import { createKarakeepClient } from "@vaultdock/sdk";
 
 import { createTestUser, uploadTestAsset } from "../../utils/api";
 import { createTestPdfFileWithText } from "../../utils/assets";

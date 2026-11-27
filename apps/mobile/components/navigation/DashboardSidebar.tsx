@@ -29,9 +29,9 @@ import {
   Tag,
 } from "lucide-react-native";
 
-import type { ZBookmarkListTreeNode } from "@karakeep/shared/utils/listUtils";
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import type { ZBookmarkListTreeNode } from "@vaultdock/shared/utils/listUtils";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const ICON_SIZE = 20;
 // The disclosure chevron's column in the lists section. Rows without children

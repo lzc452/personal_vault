@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
-import { inAppSubscriptions, subscriptions, users } from "@karakeep/db/schema";
+import { inAppSubscriptions, subscriptions, users } from "@vaultdock/db/schema";
 
 import type { CustomTestContext, TestDB } from "../testUtils";
 import { createTestUser, defaultBeforeEach, getApiCaller } from "../testUtils";
@@ -19,8 +19,8 @@ vi.mock("stripe", () => ({
   }),
 }));
 
-vi.mock("@karakeep/shared/config", async (original) => {
-  const mod = (await original()) as typeof import("@karakeep/shared/config");
+vi.mock("@vaultdock/shared/config", async (original) => {
+  const mod = (await original()) as typeof import("@vaultdock/shared/config");
   return {
     ...mod,
     default: {

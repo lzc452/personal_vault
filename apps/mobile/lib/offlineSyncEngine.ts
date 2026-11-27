@@ -1,6 +1,6 @@
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { isBookmarkStillCrawling } from "@karakeep/shared/utils/bookmarkUtils";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { isBookmarkStillCrawling } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import type { OfflineLibraryItem } from "./offlineLibrary";
 

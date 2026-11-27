@@ -1,27 +1,27 @@
 import { isDeepStrictEqual } from "node:util";
 import { and, eq } from "drizzle-orm";
 
-import { db as globalDb, DB } from "@karakeep/db";
+import { db as globalDb, DB } from "@vaultdock/db";
 import {
   bookmarks,
   ruleEngineRulesTable,
   tagsOnBookmarks,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   buildCrawlIdempotencyKey,
   LowPriorityCrawlerQueue,
   QueuePriority,
   RuleEngineQueue,
-} from "@karakeep/shared-server";
-import { EnqueueOptions } from "@karakeep/shared/queueing";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared-server";
+import { EnqueueOptions } from "@vaultdock/shared/queueing";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 import {
   RuleEngineAction,
   RuleEngineCondition,
   RuleEngineEvent,
   RuleEngineRule,
   zRuleEngineRuleEventSchema,
-} from "@karakeep/shared/types/rules";
+} from "@vaultdock/shared/types/rules";
 
 import { AuthedContext } from "..";
 import { List } from "../models/lists";

@@ -1,7 +1,7 @@
 // Auto-register the Restate queue provider when this package is imported
-import { PluginManager, PluginType } from "@karakeep/shared/plugins";
-import type { PluginProvider } from "@karakeep/shared/plugins";
-import type { QueueClient } from "@karakeep/shared/queueing";
+import { PluginManager, PluginType } from "@vaultdock/shared/plugins";
+import type { PluginProvider } from "@vaultdock/shared/plugins";
+import type { QueueClient } from "@vaultdock/shared/queueing";
 
 import { envConfig } from "./src/env";
 

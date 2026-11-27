@@ -10,8 +10,8 @@ import { useTranslation } from "@/lib/i18n/hooks";
 import { useColorScheme } from "@/lib/useColorScheme";
 import { Link as LinkIcon, NotepadText } from "lucide-react-native";
 
-import { useCreateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { useCreateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 // People type links as "example.com/page" as often as with a scheme.
 const BARE_DOMAIN = /^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(\/\S*)?$/i;

@@ -9,7 +9,7 @@ import { getSystemLanguage, SUPPORTED_LANGUAGES } from "@/lib/i18n";
 import { useTranslation } from "@/lib/i18n/hooks";
 import useAppSettings from "@/lib/settings";
 
-import { langNameMappings } from "@karakeep/shared/langs";
+import { langNameMappings } from "@vaultdock/shared/langs";
 
 export default function LanguagePage() {
   const { settings, setSettings } = useAppSettings();

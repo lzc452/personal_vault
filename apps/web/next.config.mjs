@@ -53,7 +53,7 @@ const nextConfig = {
     ];
   },
 
-  // transpilePackages: ["@karakeep/shared", "@karakeep/db", "@karakeep/trpc"],
+  // transpilePackages: ["@vaultdock/shared", "@vaultdock/db", "@vaultdock/trpc"],
 
   /** We already do linting and typechecking as separate tasks in CI */
   typescript: { ignoreBuildErrors: true },

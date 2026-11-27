@@ -1,17 +1,17 @@
 import { and, eq } from "drizzle-orm";
 
-import type { ZOpenAIRequest } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
-import { bookmarks } from "@karakeep/db/schema";
+import type { ZOpenAIRequest } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
+import { bookmarks } from "@vaultdock/db/schema";
 import {
   addLogFields,
   OpenAIQueue,
   zOpenAIRequestSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { InferenceClientFactory } from "@karakeep/shared/inference";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { InferenceClientFactory } from "@vaultdock/shared/inference";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
 
 import { workerStatsCounter } from "../../metrics";
 import { withWorkerEventLog, withWorkerTracing } from "../../workerTracing";

@@ -5,7 +5,7 @@ import { router, Stack, useLocalSearchParams } from "expo-router";
 import { HeaderTextButton } from "@/components/ui/SheetHeader";
 import { useTranslation } from "@/lib/i18n/hooks";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 export default function BookmarkHighlightsPage() {
   const { slug } = useLocalSearchParams();

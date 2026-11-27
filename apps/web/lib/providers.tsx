@@ -12,13 +12,13 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { createTRPCClient, httpBatchLink, loggerLink } from "@trpc/client";
 import superjson from "superjson";
 
-import type { ClientConfig } from "@karakeep/shared/config";
-import type { AppRouter } from "@karakeep/trpc/routers/_app";
-import { ClientConfigProvider } from "@karakeep/shared-react/providers/client-config-provider";
+import type { ClientConfig } from "@vaultdock/shared/config";
+import type { AppRouter } from "@vaultdock/trpc/routers/_app";
+import { ClientConfigProvider } from "@vaultdock/shared-react/providers/client-config-provider";
 import {
   TRPC_MAX_URL_LENGTH_INTERNAL,
   TRPCProvider,
-} from "@karakeep/shared-react/trpc";
+} from "@vaultdock/shared-react/trpc";
 
 import CustomI18nextProvider from "./i18n/provider";
 

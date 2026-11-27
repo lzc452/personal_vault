@@ -5,7 +5,7 @@ import { useTranslation } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
 import { Trash2 } from "lucide-react";
 
-import { ZHighlight } from "@karakeep/shared/types/highlights";
+import { ZHighlight } from "@vaultdock/shared/types/highlights";
 
 import { flashHighlight, HIGHLIGHT_COLOR_MAP } from "../preview/highlights";
 import {

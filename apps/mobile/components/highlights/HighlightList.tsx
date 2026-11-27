@@ -5,7 +5,7 @@ import { getGridColumns, useContainerWidth } from "@/lib/responsive";
 import { useTranslation } from "@/lib/i18n/hooks";
 import { PenLine } from "lucide-react-native";
 
-import type { ZHighlight } from "@karakeep/shared/types/highlights";
+import type { ZHighlight } from "@vaultdock/shared/types/highlights";
 
 import HighlightCard from "./HighlightCard";
 

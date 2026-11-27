@@ -23,14 +23,14 @@ import { Globe, NotepadText, SearchX } from "lucide-react-native";
 import {
   useAddBookmarkToList,
   useRemoveBookmarkFromList,
-} from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 import {
   BookmarkTypes,
   MAX_NUM_BOOKMARKS_PER_PAGE,
-} from "@karakeep/shared/types/bookmarks";
-import { getBookmarkLinkImageUrl } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkLinkImageUrl } from "@vaultdock/shared/utils/bookmarkUtils";
 
 function subtitleFor(bookmark: ZBookmark) {
   return bookmark.content.type === BookmarkTypes.LINK

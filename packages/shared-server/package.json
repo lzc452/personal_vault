@@ -1,13 +1,13 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@karakeep/shared-server",
+  "name": "@vaultdock/shared-server",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "dependencies": {
-    "@karakeep/db": "workspace:^0.1.0",
-    "@karakeep/plugins": "workspace:^0.1.0",
-    "@karakeep/shared": "workspace:^0.1.0",
+    "@vaultdock/db": "workspace:^0.1.0",
+    "@vaultdock/plugins": "workspace:^0.1.0",
+    "@vaultdock/shared": "workspace:^0.1.0",
     "@opentelemetry/api": "^1.9.0",
     "@opentelemetry/api-logs": "^0.213.0",
     "@opentelemetry/exporter-logs-otlp-http": "^0.213.0",
@@ -25,7 +25,7 @@
     "zod": "^4.2.0"
   },
   "devDependencies": {
-    "@karakeep/tsconfig": "workspace:^0.1.0",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "typescript": "^7.0.2",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "^4.1.11"

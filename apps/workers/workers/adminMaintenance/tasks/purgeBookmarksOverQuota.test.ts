@@ -1,15 +1,15 @@
 import { asc, eq } from "drizzle-orm";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
-import type { ZAdminMaintenanceTask } from "@karakeep/shared-server";
-import type { DequeuedJob } from "@karakeep/shared/queueing";
-import { bookmarks, users } from "@karakeep/db/schema";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import type { ZAdminMaintenanceTask } from "@vaultdock/shared-server";
+import type { DequeuedJob } from "@vaultdock/shared/queueing";
+import { bookmarks, users } from "@vaultdock/db/schema";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import { runPurgeBookmarksOverQuotaTask } from "./purgeBookmarksOverQuota";
 
 const mocks = await vi.hoisted(async () => {
-  const { getInMemoryDB } = await import("@karakeep/db/drizzle");
+  const { getInMemoryDB } = await import("@vaultdock/db/drizzle");
   return {
     db: getInMemoryDB(true),
     adminMaintenanceEnqueue: vi.fn(),
@@ -18,13 +18,13 @@ const mocks = await vi.hoisted(async () => {
   };
 });
 
-vi.mock("@karakeep/db", async (original) => ({
-  ...(await original<typeof import("@karakeep/db")>()),
+vi.mock("@vaultdock/db", async (original) => ({
+  ...(await original<typeof import("@vaultdock/db")>()),
   db: mocks.db,
 }));
 
-vi.mock("@karakeep/shared-server", async (original) => ({
-  ...(await original<typeof import("@karakeep/shared-server")>()),
+vi.mock("@vaultdock/shared-server", async (original) => ({
+  ...(await original<typeof import("@vaultdock/shared-server")>()),
   AdminMaintenanceQueue: { enqueue: mocks.adminMaintenanceEnqueue },
   SearchIndexingQueue: { enqueue: mocks.searchIndexingEnqueue },
   EmbeddingsQueue: { enqueue: mocks.embeddingsEnqueue },

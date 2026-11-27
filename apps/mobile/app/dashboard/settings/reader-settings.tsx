@@ -19,8 +19,8 @@ import { MOBILE_FONT_FAMILIES, useReaderSettings } from "@/lib/readerSettings";
 import {
   formatLineHeight,
   READER_SETTING_CONSTRAINTS,
-} from "@karakeep/shared/types/readers";
-import { ZReaderFontFamily } from "@karakeep/shared/types/users";
+} from "@vaultdock/shared/types/readers";
+import { ZReaderFontFamily } from "@vaultdock/shared/types/users";
 
 export default function ReaderSettingsPage() {
   const { t } = useTranslation();

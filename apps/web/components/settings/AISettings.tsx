@@ -45,21 +45,21 @@ import { Plus, ScrollText, Trash2 } from "lucide-react";
 import { Controller, useForm } from "react-hook-form";
 import { z } from "zod";
 
-import type { ZBookmarkTags } from "@karakeep/shared/types/tags";
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
-import { useUpdateUserSettings } from "@karakeep/shared-react/hooks/users";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import type { ZBookmarkTags } from "@vaultdock/shared/types/tags";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
+import { useUpdateUserSettings } from "@vaultdock/shared-react/hooks/users";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import {
   buildImagePrompt,
   buildSummaryPromptUntruncated,
   buildTextPromptUntruncated,
-} from "@karakeep/shared/prompts";
+} from "@vaultdock/shared/prompts";
 import {
   zNewPromptSchema,
   ZPrompt,
   zUpdatePromptSchema,
-} from "@karakeep/shared/types/prompts";
-import { zUpdateUserSettingsSchema } from "@karakeep/shared/types/users";
+} from "@vaultdock/shared/types/prompts";
+import { zUpdateUserSettingsSchema } from "@vaultdock/shared/types/users";
 
 import {
   Empty,

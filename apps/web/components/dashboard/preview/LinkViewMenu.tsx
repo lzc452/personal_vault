@@ -34,11 +34,11 @@ import { toast } from "sonner";
 import type {
   ZBookmark,
   ZBookmarkedLink,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 import {
   usePreserveBookmarkVideo,
   usePreserveOfflineCopy,
-} from "@karakeep/shared-react/hooks/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
 
 import type { ContentRenderer } from "./content-renderers";
 import { IconTooltip } from "./IconControl";

@@ -1,7 +1,7 @@
 import { prometheus } from "@hono/prometheus";
 import { Counter, Histogram, Registry } from "prom-client";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 export const registry = new Registry();
 

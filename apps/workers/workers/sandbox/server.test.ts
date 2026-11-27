@@ -7,7 +7,7 @@
 
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-vi.mock("@karakeep/shared/config", () => ({
+vi.mock("@vaultdock/shared/config", () => ({
   default: {
     sandbox: { url: "http://sandbox:4000", token: "token" },
     crawler: { numWorkers: 1, jobTimeoutSec: 60, downloadVideoTimeout: 60 },
@@ -29,7 +29,7 @@ vi.mock("../assetPreprocessing/localAssetProcessor", () => ({
   },
 }));
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { AssetJob, PdfStepResult } from "../assetPreprocessing/common";
 import { AssetProcessorUnavailableError } from "../assetPreprocessing/common";

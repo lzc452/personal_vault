@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
 
-import { db, KarakeepDBTransaction } from "@karakeep/db";
-import { assets, AssetTypes, bookmarks } from "@karakeep/db/schema";
+import { db, KarakeepDBTransaction } from "@vaultdock/db";
+import { assets, AssetTypes, bookmarks } from "@vaultdock/db/schema";
 
 type DBAssetType = typeof assets.$inferInsert;
 export function updateAsset(

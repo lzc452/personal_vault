@@ -23,7 +23,7 @@ metadata:
     cliHelp: karakeep --help
     install:
       - kind: node
-        package: "@karakeep/cli"
+        package: "@vaultdock/cli"
         bins: [karakeep]
 ---
 
@@ -92,7 +92,7 @@ machine learning is:fav -is:archived
 ## Install the CLI
 
 ```bash
-npm install -g @karakeep/cli
+npm install -g @vaultdock/cli
 ```
 
 The container image is also available:

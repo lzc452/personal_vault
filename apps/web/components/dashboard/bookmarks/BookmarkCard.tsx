@@ -1,8 +1,8 @@
 import { useQuery } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { getBookmarkRefreshInterval } from "@karakeep/shared/utils/bookmarkUtils";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkRefreshInterval } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import AssetCard from "./AssetCard";
 import LinkCard from "./LinkCard";

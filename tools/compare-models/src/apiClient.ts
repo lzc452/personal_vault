@@ -1,4 +1,4 @@
-import { createKarakeepClient } from "@karakeep/sdk";
+import { createKarakeepClient } from "@vaultdock/sdk";
 
 import type { Bookmark } from "./types";
 import { config } from "./config";

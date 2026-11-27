@@ -11,9 +11,9 @@ import {
   inAppSubscriptions,
   subscriptions,
   users,
-} from "@karakeep/db/schema";
-import { addLogFields, withEventLog } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+} from "@vaultdock/db/schema";
+import { addLogFields, withEventLog } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 
 import {
   Context,

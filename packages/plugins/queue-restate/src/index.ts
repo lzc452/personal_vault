@@ -11,9 +11,9 @@ import type {
   Runner,
   RunnerFuncs,
   RunnerOptions,
-} from "@karakeep/shared/queueing";
-import logger from "@karakeep/shared/logger";
-import { queueOptionsEqual } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared/queueing";
+import logger from "@vaultdock/shared/logger";
+import { queueOptionsEqual } from "@vaultdock/shared/queueing";
 
 import { envConfig } from "./env";
 import { idProvider } from "./idProvider";

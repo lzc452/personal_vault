@@ -38,14 +38,14 @@ import { format } from "date-fns";
 import { CalendarIcon } from "lucide-react";
 import { useForm } from "react-hook-form";
 
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import {
   BookmarkTypes,
   ZBookmark,
   zUpdateBookmarksRequestSchema,
-} from "@karakeep/shared/types/bookmarks";
-import { getBookmarkTitle } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkTitle } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { BookmarkTagsEditor } from "./BookmarkTagsEditor";
 

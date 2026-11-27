@@ -1,6 +1,6 @@
 import net from "node:net";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 // Loopback and private-network ranges, used by the "private" keyword in
 // TRUSTED_PROXIES.

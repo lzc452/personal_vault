@@ -4,7 +4,7 @@
 
 import os from "os";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { AssetJob, AssetProcessor, StepResult } from "./common";
 import { runPdfParseSubprocess } from "../utils/pdfSubprocess";

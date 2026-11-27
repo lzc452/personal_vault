@@ -15,7 +15,7 @@
 // - Language detection prefers an explicit user override (persisted in the
 //   existing app settings store under the `language` key) and otherwise
 //   follows the OS preferred locales via expo-localization.
-// - `supportedLangs` from `@karakeep/shared/langs` is the source of truth
+// - `supportedLangs` from `@vaultdock/shared/langs` is the source of truth
 //   for language codes; `SUPPORTED_LANGUAGES` below is the subset mobile has
 //   complete `mobile`-namespace translations for (all but `en_US`, since
 //   the English source is already US English).

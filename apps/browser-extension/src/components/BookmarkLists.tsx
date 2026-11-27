@@ -1,11 +1,11 @@
 import { useQuery } from "@tanstack/react-query";
 import { X } from "lucide-react";
 
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
 import {
   useBookmarkLists,
   useRemoveBookmarkFromList,
-} from "@karakeep/shared-react/hooks/lists";
+} from "@vaultdock/shared-react/hooks/lists";
 
 import { useTRPC } from "../utils/trpc";
 

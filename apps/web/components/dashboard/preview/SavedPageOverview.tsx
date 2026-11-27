@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button";
 import { useTranslation } from "@/lib/i18n/client";
 import { BookOpen, ExternalLink, Globe2 } from "lucide-react";
 
-import type { ZBookmarkedLink } from "@karakeep/shared/types/bookmarks";
-import { getBookmarkLinkImageUrl } from "@karakeep/shared/utils/bookmarkUtils";
+import type { ZBookmarkedLink } from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkLinkImageUrl } from "@vaultdock/shared/utils/bookmarkUtils";
 
 export function hostname(url: string) {
   try {

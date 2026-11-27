@@ -1,14 +1,14 @@
 import { createTransport } from "nodemailer";
 
-import { getTracer, withSpan } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+import { getTracer, withSpan } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 import type {
   ZProblemReportClientDiagnostics,
   ZProblemReportCategory,
-} from "@karakeep/shared/types/problemReports";
-import { escapeHtml } from "@karakeep/shared/utils/htmlUtils";
+} from "@vaultdock/shared/types/problemReports";
+import { escapeHtml } from "@vaultdock/shared/utils/htmlUtils";
 
-const tracer = getTracer("@karakeep/trpc");
+const tracer = getTracer("@vaultdock/trpc");
 
 function buildTransporter() {
   if (!serverConfig.email.smtp) {

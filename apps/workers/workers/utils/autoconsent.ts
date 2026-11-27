@@ -14,8 +14,8 @@ import * as path from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
 import type { Page } from "patchright";
 
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
 
 import { abortRaceResolve, raceWith } from "../../utils";
 

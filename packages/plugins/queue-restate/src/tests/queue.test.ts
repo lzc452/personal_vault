@@ -15,8 +15,8 @@ import type {
   Queue,
   QueueClient,
   RunnerFuncs,
-} from "@karakeep/shared/queueing";
-import { QueueRetryAfterError } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared/queueing";
+import { QueueRetryAfterError } from "@vaultdock/shared/queueing";
 
 import { RestateQueueProvider } from "../../index";
 import { AdminClient } from "../admin";

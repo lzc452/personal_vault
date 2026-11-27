@@ -1,13 +1,13 @@
 import { and, eq } from "drizzle-orm";
 
-import type { AssetPreprocessingRequest } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
+import type { AssetPreprocessingRequest } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
 import {
   assets,
   AssetTypes,
   bookmarkAssets,
   bookmarks,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   addLogFields,
   AssetPreprocessingQueue,
@@ -19,16 +19,16 @@ import {
   saveAsset,
   StorageQuotaError,
   triggerSearchReindex,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { InferenceClientFactory } from "@karakeep/shared/inference";
-import logger from "@karakeep/shared/logger";
-import { buildOCRPrompt } from "@karakeep/shared/prompts";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { InferenceClientFactory } from "@vaultdock/shared/inference";
+import logger from "@vaultdock/shared/logger";
+import { buildOCRPrompt } from "@vaultdock/shared/prompts";
 import {
   DequeuedJob,
   EnqueueOptions,
   getQueueClient,
-} from "@karakeep/shared/queueing";
+} from "@vaultdock/shared/queueing";
 
 import type {
   AssetJob,

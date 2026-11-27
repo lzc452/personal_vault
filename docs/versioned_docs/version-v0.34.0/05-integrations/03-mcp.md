@@ -38,7 +38,7 @@ From NPM:
     "karakeep": {
       "command": "npx",
       "args": [
-        "@karakeep/mcp"
+        "@vaultdock/mcp"
       ],
       "env": {
         "KARAKEEP_API_ADDR": "https://cloud.karakeep.com",

@@ -13,11 +13,11 @@ import { Check, Trash2, X } from "lucide-react";
 import {
   SUPPORTED_HIGHLIGHT_COLORS,
   ZHighlightColor,
-} from "@karakeep/shared/types/highlights";
+} from "@vaultdock/shared/types/highlights";
 import {
   createHighlightResolver,
   getHighlightContext,
-} from "@karakeep/shared/utils/highlight-anchoring";
+} from "@vaultdock/shared/utils/highlight-anchoring";
 
 import { HIGHLIGHT_COLOR_MAP } from "./highlights";
 import { Button } from "./ui/button";

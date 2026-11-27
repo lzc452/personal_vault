@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-import { ZSortOrder } from "@karakeep/shared/types/bookmarks";
+import { ZSortOrder } from "@vaultdock/shared/types/bookmarks";
 
 interface SortOrderState {
   sortOrder: ZSortOrder;

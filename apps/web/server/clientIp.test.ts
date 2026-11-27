@@ -114,7 +114,7 @@ describe("TRUSTED_PROXIES config", () => {
       vi.stubEnv("TRUSTED_PROXIES", value);
     }
     try {
-      return (await import("@karakeep/shared/config")).default.trustedProxies;
+      return (await import("@vaultdock/shared/config")).default.trustedProxies;
     } finally {
       vi.unstubAllEnvs();
     }

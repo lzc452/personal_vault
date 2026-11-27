@@ -1,5 +1,5 @@
-import { clientConfig } from "@karakeep/shared/config";
-import { zClientConfigSchema } from "@karakeep/shared/types/config";
+import { clientConfig } from "@vaultdock/shared/config";
+import { zClientConfigSchema } from "@vaultdock/shared/types/config";
 
 import { publicProcedure, router } from "../index";
 

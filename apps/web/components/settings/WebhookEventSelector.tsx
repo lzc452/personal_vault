@@ -18,7 +18,7 @@ import { Check, ChevronDown } from "lucide-react";
 import {
   ZWebhookEvent,
   zWebhookEventSchema,
-} from "@karakeep/shared/types/webhooks";
+} from "@vaultdock/shared/types/webhooks";
 
 export function WebhookEventSelector({
   value,

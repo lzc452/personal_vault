@@ -2,14 +2,14 @@ import { count, eq, isNotNull, or, sql, sum } from "drizzle-orm";
 import { Counter, Gauge, Histogram, register } from "prom-client";
 import type { Metric } from "prom-client";
 
-import { db } from "@karakeep/db";
+import { db } from "@vaultdock/db";
 import {
   assets,
   bookmarks,
   inAppSubscriptions,
   subscriptions,
   users,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   AdminMaintenanceQueue,
   AssetPreprocessingQueue,
@@ -23,8 +23,8 @@ import {
   SearchIndexingQueue,
   VideoWorkerQueue,
   WebhookQueue,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 
 function getOrCreateMetric<T extends Metric>(
   name: string,

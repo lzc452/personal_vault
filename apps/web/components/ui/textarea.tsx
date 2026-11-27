@@ -1,8 +1,8 @@
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
-import type { TextareaProps } from "@karakeep/shared-react/components/ui/textarea";
-import { Textarea as SharedTextarea } from "@karakeep/shared-react/components/ui/textarea";
+import type { TextareaProps } from "@vaultdock/shared-react/components/ui/textarea";
+import { Textarea as SharedTextarea } from "@vaultdock/shared-react/components/ui/textarea";
 
 export type { TextareaProps };
 

@@ -20,9 +20,9 @@ import {
   startQueue,
   VideoWorkerQueue,
   WebhookQueue,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
 
 import { shutdownPromise } from "./exit";
 import { buildServer } from "./server";

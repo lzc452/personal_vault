@@ -15,13 +15,13 @@ import { useQuery } from "@tanstack/react-query";
 import { Plus } from "lucide-react-native";
 import { useHeaderHeight } from "expo-router/react-navigation";
 
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
 import {
   useAddBookmarkToList,
   useBookmarkLists,
   useRemoveBookmarkFromList,
-} from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+} from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const ListPickerPage = () => {
   const headerHeight = useHeaderHeight();

@@ -6,7 +6,7 @@ import { useTranslation } from "@/lib/i18n/hooks";
 import { WEBVIEW_FONT_FAMILIES } from "@/lib/readerSettings";
 import { useColorScheme } from "@/lib/useColorScheme";
 
-import { ZReaderFontFamily } from "@karakeep/shared/types/users";
+import { ZReaderFontFamily } from "@vaultdock/shared/types/users";
 
 interface WebViewHandle {
   injectJavaScript: (script: string) => void;

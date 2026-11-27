@@ -6,9 +6,9 @@ import { cn } from "@/lib/utils";
 import { useQueryClient } from "@tanstack/react-query";
 import { AlertCircle, Check } from "lucide-react";
 
-import type { ZUserSettings } from "@karakeep/shared/types/users";
-import { useUpdateUserSettings } from "@karakeep/shared-react/hooks/users";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import type { ZUserSettings } from "@vaultdock/shared/types/users";
+import { useUpdateUserSettings } from "@vaultdock/shared-react/hooks/users";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const SAVED_MS = 2000;
 // Longer than the good news: it needs reading, and the value has jumped back.

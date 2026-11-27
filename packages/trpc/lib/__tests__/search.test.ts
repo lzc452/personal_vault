@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 
-import { getInMemoryDB } from "@karakeep/db/drizzle";
+import { getInMemoryDB } from "@vaultdock/db/drizzle";
 import {
   bookmarkAssets,
   bookmarkLinks,
@@ -14,9 +14,9 @@ import {
   rssFeedsTable,
   tagsOnBookmarks,
   users,
-} from "@karakeep/db/schema";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { Matcher } from "@karakeep/shared/types/search";
+} from "@vaultdock/db/schema";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { Matcher } from "@vaultdock/shared/types/search";
 
 import { AuthedContext } from "../..";
 import { getBookmarkIdsFromMatcher } from "../search";

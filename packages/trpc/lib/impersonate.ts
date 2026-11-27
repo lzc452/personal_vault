@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
 
-import { db as globalDb } from "@karakeep/db";
-import { users } from "@karakeep/db/schema";
+import { db as globalDb } from "@vaultdock/db";
+import { users } from "@vaultdock/db/schema";
 
 import { AuthedContext } from "..";
 

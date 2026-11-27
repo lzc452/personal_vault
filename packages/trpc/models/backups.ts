@@ -2,9 +2,9 @@ import { TRPCError } from "@trpc/server";
 import { and, desc, eq, lt } from "drizzle-orm";
 import { z } from "zod";
 
-import { assets, backupsTable } from "@karakeep/db/schema";
-import { BackupQueue, deleteAsset } from "@karakeep/shared-server";
-import { zBackupSchema } from "@karakeep/shared/types/backups";
+import { assets, backupsTable } from "@vaultdock/db/schema";
+import { BackupQueue, deleteAsset } from "@vaultdock/shared-server";
+import { zBackupSchema } from "@vaultdock/shared/types/backups";
 
 import { AuthedContext } from "..";
 

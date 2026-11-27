@@ -31,11 +31,11 @@ import { formatBytes } from "@/lib/utils";
 import { keepPreviousData, useInfiniteQuery } from "@tanstack/react-query";
 import { ExternalLink, HardDrive, Trash2 } from "lucide-react";
 
-import type { ZAssetType } from "@karakeep/shared/types/bookmarks";
-import { useDetachBookmarkAsset } from "@karakeep/shared-react/hooks/assets";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
-import { isAllowedToDetachAsset } from "@karakeep/trpc/lib/attachments";
+import type { ZAssetType } from "@vaultdock/shared/types/bookmarks";
+import { useDetachBookmarkAsset } from "@vaultdock/shared-react/hooks/assets";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
+import { isAllowedToDetachAsset } from "@vaultdock/trpc/lib/attachments";
 
 type SortBy = "size" | "newest";
 

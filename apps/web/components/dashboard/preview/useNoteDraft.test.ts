@@ -20,13 +20,13 @@ const mocks = vi.hoisted(() => ({
   toastError: vi.fn(),
 }));
 
-vi.mock("@karakeep/shared-react/hooks/bookmarks", () => ({
+vi.mock("@vaultdock/shared-react/hooks/bookmarks", () => ({
   useUpdateBookmark: (options: typeof mocks.options) => {
     mocks.options = options;
     return { mutate: mocks.mutate, isPending: mocks.isPending };
   },
 }));
-vi.mock("@karakeep/shared-react/trpc", () => ({
+vi.mock("@vaultdock/shared-react/trpc", () => ({
   useTRPC: () => ({
     bookmarks: { getBookmark: { queryFilter: (input: unknown) => input } },
   }),

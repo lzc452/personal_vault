@@ -2,7 +2,7 @@ import {
   initEventLogger,
   initTracing,
   loadAllPlugins,
-} from "@karakeep/shared-server";
+} from "@vaultdock/shared-server";
 
 await loadAllPlugins();
 await initTracing("web");

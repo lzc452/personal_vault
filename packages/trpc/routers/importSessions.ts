@@ -10,7 +10,7 @@ import {
   zImportSessionWithStatsSchema,
   zListImportSessionsRequestSchema,
   zListImportSessionsResponseSchema,
-} from "@karakeep/shared/types/importSessions";
+} from "@vaultdock/shared/types/importSessions";
 
 import type { AuthedContext } from "../index";
 import { createScopedAuthedProcedure, router } from "../index";

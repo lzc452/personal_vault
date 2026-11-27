@@ -10,8 +10,8 @@ import { useToast } from "@/components/ui/Toast";
 import { useCommonStrings, useTranslation } from "@/lib/i18n/hooks";
 import { useQuery } from "@tanstack/react-query";
 
-import { useUpdateTag } from "@karakeep/shared-react/hooks/tags";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useUpdateTag } from "@vaultdock/shared-react/hooks/tags";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 export default function EditTagPage() {
   const { slug: tagId } = useLocalSearchParams<{

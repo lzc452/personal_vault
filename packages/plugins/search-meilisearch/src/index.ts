@@ -8,9 +8,9 @@ import type {
   SearchIndexClient,
   SearchOptions,
   SearchResponse,
-} from "@karakeep/shared/search";
-import serverConfig from "@karakeep/shared/config";
-import { PluginProvider } from "@karakeep/shared/plugins";
+} from "@vaultdock/shared/search";
+import serverConfig from "@vaultdock/shared/config";
+import { PluginProvider } from "@vaultdock/shared/plugins";
 
 import { envConfig } from "./env";
 import { BatchingDocumentQueue } from "../../lib/batchingDocumentQueue";

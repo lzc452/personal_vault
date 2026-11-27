@@ -4,7 +4,7 @@ import { and, count, desc, eq, inArray, or, SQL, sql } from "drizzle-orm";
 import invariant from "tiny-invariant";
 import { z } from "zod";
 
-import { KarakeepDBTransaction, SqliteError } from "@karakeep/db";
+import { KarakeepDBTransaction, SqliteError } from "@vaultdock/db";
 import {
   bookmarkAssets,
   bookmarkLinks,
@@ -15,17 +15,17 @@ import {
   listCollaborators,
   ruleEngineRulesTable,
   users,
-} from "@karakeep/db/schema";
-import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
-import { ZSortOrder } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/db/schema";
+import { parseSearchQuery } from "@vaultdock/shared/searchQueryParser";
+import { ZSortOrder } from "@vaultdock/shared/types/bookmarks";
 import {
   ZBookmarkList,
   zEditBookmarkListSchemaWithValidation,
   zNewBookmarkListSchema,
-} from "@karakeep/shared/types/lists";
-import { ZCursor } from "@karakeep/shared/types/pagination";
-import { getTextDisplayTitle } from "@karakeep/shared/utils/bookmarkUtils";
-import { switchCase } from "@karakeep/shared/utils/switch";
+} from "@vaultdock/shared/types/lists";
+import { ZCursor } from "@vaultdock/shared/types/pagination";
+import { getTextDisplayTitle } from "@vaultdock/shared/utils/bookmarkUtils";
+import { switchCase } from "@vaultdock/shared/utils/switch";
 
 import { AuthedContext, Context } from "..";
 import { buildImpersonatingAuthedContext } from "../lib/impersonate";
@@ -33,7 +33,7 @@ import { RuleEngine } from "../lib/ruleEngine";
 import { getBookmarksConditionFromMatcher } from "../lib/search";
 import { Bookmark } from "./bookmarks";
 import { ListInvitation } from "./listInvitations";
-import { zRuleEngineRuleEventSchema } from "@karakeep/shared/types/rules";
+import { zRuleEngineRuleEventSchema } from "@vaultdock/shared/types/rules";
 
 interface ListCollaboratorEntry {
   membershipId: string;

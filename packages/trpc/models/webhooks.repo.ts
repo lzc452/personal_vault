@@ -1,12 +1,12 @@
 import { count, eq } from "drizzle-orm";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
-import { webhooksTable } from "@karakeep/db/schema";
+import type { DB } from "@vaultdock/db";
+import { webhooksTable } from "@vaultdock/db/schema";
 import {
   zNewWebhookSchema,
   zUpdateWebhookSchema,
-} from "@karakeep/shared/types/webhooks";
+} from "@vaultdock/shared/types/webhooks";
 
 type Webhook = typeof webhooksTable.$inferSelect;
 

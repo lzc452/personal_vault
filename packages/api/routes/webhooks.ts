@@ -1,8 +1,8 @@
 import { TRPCError } from "@trpc/server";
 import { Hono } from "hono";
 
-import { Context, createCallerFactory } from "@karakeep/trpc";
-import { appRouter } from "@karakeep/trpc/routers/_app";
+import { Context, createCallerFactory } from "@vaultdock/trpc";
+import { appRouter } from "@vaultdock/trpc/routers/_app";
 
 const createCaller = createCallerFactory(appRouter);
 

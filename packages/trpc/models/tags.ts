@@ -13,17 +13,17 @@ import {
 } from "drizzle-orm";
 import { z } from "zod";
 
-import type { ZAttachedByEnum } from "@karakeep/shared/types/tags";
-import { SqliteError } from "@karakeep/db";
-import { bookmarkTags, tagsOnBookmarks } from "@karakeep/db/schema";
-import { triggerSearchReindex } from "@karakeep/shared-server";
+import type { ZAttachedByEnum } from "@vaultdock/shared/types/tags";
+import { SqliteError } from "@vaultdock/db";
+import { bookmarkTags, tagsOnBookmarks } from "@vaultdock/db/schema";
+import { triggerSearchReindex } from "@vaultdock/shared-server";
 import {
   zCreateTagRequestSchema,
   zGetTagResponseSchema,
   zTagBasicSchema,
   zUpdateTagRequestSchema,
-} from "@karakeep/shared/types/tags";
-import { switchCase } from "@karakeep/shared/utils/switch";
+} from "@vaultdock/shared/types/tags";
+import { switchCase } from "@vaultdock/shared/utils/switch";
 
 import { AuthedContext } from "..";
 

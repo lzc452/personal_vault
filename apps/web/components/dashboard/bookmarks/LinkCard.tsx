@@ -14,13 +14,13 @@ import { useUserSettings } from "@/lib/userSettings";
 import { cn } from "@/lib/utils";
 import { TriangleAlert } from "lucide-react";
 
-import type { ZBookmarkTypeLink } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmarkTypeLink } from "@vaultdock/shared/types/bookmarks";
 import {
   getBookmarkDisplayTitle,
   getBookmarkLinkImageUrl,
   getSourceUrl,
   isBookmarkStillCrawling,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { BookmarkLayoutAdaptingCard } from "./BookmarkLayoutAdaptingCard";
 import BookmarkFavicon from "./BookmarkFavicon";

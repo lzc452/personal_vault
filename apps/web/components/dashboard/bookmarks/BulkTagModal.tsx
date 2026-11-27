@@ -13,11 +13,11 @@ import { useTranslation } from "@/lib/i18n/client";
 import { useQueries } from "@tanstack/react-query";
 import { Plus, X } from "lucide-react";
 
-import { useUpdateBookmarkTags } from "@karakeep/shared-react/hooks/bookmarks";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { limitConcurrency } from "@karakeep/shared/concurrency";
-import { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { ZBookmarkTags } from "@karakeep/shared/types/tags";
+import { useUpdateBookmarkTags } from "@vaultdock/shared-react/hooks/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { limitConcurrency } from "@vaultdock/shared/concurrency";
+import { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { ZBookmarkTags } from "@vaultdock/shared/types/tags";
 
 import { useFocusTagInputOnOpen } from "./TagModal";
 import { TagsEditor } from "./TagsEditor";

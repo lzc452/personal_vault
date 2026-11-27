@@ -7,7 +7,7 @@ import { useTranslation } from "@/lib/i18n/client";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { Check, Loader2, TriangleAlert } from "lucide-react";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import { Alert, AlertDescription, AlertTitle } from "../ui/alert";
 import { Badge } from "../ui/badge";

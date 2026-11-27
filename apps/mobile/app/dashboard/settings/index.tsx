@@ -35,8 +35,8 @@ import {
 import useAppSettings from "@/lib/settings";
 import { useMutation, useQuery } from "@tanstack/react-query";
 
-import { langNameMappings } from "@karakeep/shared/langs";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { langNameMappings } from "@vaultdock/shared/langs";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 export default function Settings() {
   const router = useRouter();

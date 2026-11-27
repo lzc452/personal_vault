@@ -1,8 +1,8 @@
 import { createMiddleware } from "hono/factory";
 import { HTTPException } from "hono/http-exception";
 
-import { AuthedContext, Context, createCallerFactory } from "@karakeep/trpc";
-import { appRouter } from "@karakeep/trpc/routers/_app";
+import { AuthedContext, Context, createCallerFactory } from "@vaultdock/trpc";
+import { appRouter } from "@vaultdock/trpc/routers/_app";
 
 const createCaller = createCallerFactory(appRouter);
 

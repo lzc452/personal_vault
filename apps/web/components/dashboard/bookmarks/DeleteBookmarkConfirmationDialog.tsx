@@ -4,9 +4,9 @@ import ActionConfirmingDialog from "@/components/ui/action-confirming-dialog";
 import { toast } from "@/components/ui/sonner";
 import { useTranslation } from "@/lib/i18n/client";
 
-import { useDeleteBookmark } from "@karakeep/shared-react/hooks//bookmarks";
-import { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { getBookmarkDisplayTitle } from "@karakeep/shared/utils/bookmarkUtils";
+import { useDeleteBookmark } from "@vaultdock/shared-react/hooks//bookmarks";
+import { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkDisplayTitle } from "@vaultdock/shared/utils/bookmarkUtils";
 
 const MAX_LISTED_TITLES = 3;
 

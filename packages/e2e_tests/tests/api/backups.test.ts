@@ -1,7 +1,7 @@
 import AdmZip from "adm-zip";
 import { beforeEach, describe, expect, inject, it } from "vitest";
 
-import { createKarakeepClient } from "@karakeep/sdk";
+import { createKarakeepClient } from "@vaultdock/sdk";
 
 import { createTestUser } from "../../utils/api";
 

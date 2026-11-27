@@ -21,14 +21,14 @@ import { cn } from "@/lib/utils";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Check, Plus } from "lucide-react";
 
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
 import {
   useAddBookmarkToList,
   useBookmarkLists,
   useRemoveBookmarkFromList,
-} from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
+} from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { listNameFromPath } from "@vaultdock/shared/utils/listUtils";
 
 /** Matches on list names only, as an item's value is its id. */
 function filterByName(_value: string, search: string, keywords?: string[]) {

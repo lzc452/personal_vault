@@ -67,8 +67,8 @@ import {
   Trash2,
 } from "lucide-react";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { limitConcurrency } from "@karakeep/shared/concurrency";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { limitConcurrency } from "@vaultdock/shared/concurrency";
 import { MAX_CONCURRENT_BULK_ACTIONS } from "@/lib/hooks/useBookmarkBulkActions";
 
 const categories = ["all", "blocked", "missing", "errors"] as const;

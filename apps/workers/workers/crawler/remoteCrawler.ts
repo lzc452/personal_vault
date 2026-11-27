@@ -6,8 +6,8 @@ import { createWriteStream } from "fs";
 import { pipeline } from "stream/promises";
 import type { MultipartPart } from "@remix-run/multipart-parser";
 
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
 
 import type {
   CrawlContext,

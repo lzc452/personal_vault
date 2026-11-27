@@ -2,7 +2,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useClientConfig } from "@/lib/clientConfig";
 import { useTranslation } from "@/lib/i18n/client";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 import { useNoteDraft } from "./useNoteDraft";
 

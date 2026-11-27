@@ -35,8 +35,8 @@ import {
 import { parseAsString, useQueryState } from "nuqs";
 import { toast } from "sonner";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 export default function BookmarkDebugger() {
   const api = useTRPC();

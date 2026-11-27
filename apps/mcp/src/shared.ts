@@ -7,7 +7,7 @@ import type {
 } from "@modelcontextprotocol/server";
 import TurndownService from "turndown";
 
-import { createKarakeepClient } from "@karakeep/sdk";
+import { createKarakeepClient } from "@vaultdock/sdk";
 
 import packageJson from "../package.json";
 

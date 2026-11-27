@@ -5,13 +5,13 @@ This package contains the official typescript SDK for the karakeep API.
 ## Installation
 
 ```
-npm install @karakeep/sdk
+npm install @vaultdock/sdk
 ```
 
 ## Usage
 
 ```typescript
-import { createKarakeepClient } from "@karakeep/sdk";
+import { createKarakeepClient } from "@vaultdock/sdk";
 
 // Create a client
 const apiKey = "my-super-secret-key";

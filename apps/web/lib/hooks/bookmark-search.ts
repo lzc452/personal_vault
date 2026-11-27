@@ -4,9 +4,9 @@ import { useClientConfig } from "@/lib/clientConfig";
 import { useSortOrderStore } from "@/lib/store/useSortOrderStore";
 import { keepPreviousData, useInfiniteQuery } from "@tanstack/react-query";
 
-import type { ZBookmarkSearchMode } from "@karakeep/shared/types/bookmarks";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
+import type { ZBookmarkSearchMode } from "@vaultdock/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { parseSearchQuery } from "@vaultdock/shared/searchQueryParser";
 
 import { useInSearchPageStore } from "../store/useInSearchPageStore";
 

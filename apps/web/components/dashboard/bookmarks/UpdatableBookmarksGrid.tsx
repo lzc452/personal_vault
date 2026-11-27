@@ -10,9 +10,9 @@ import { useInfiniteQuery } from "@tanstack/react-query";
 import type {
   ZGetBookmarksRequest,
   ZGetBookmarksResponse,
-} from "@karakeep/shared/types/bookmarks";
-import { BookmarkGridContextProvider } from "@karakeep/shared-react/hooks/bookmark-grid-context";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+} from "@vaultdock/shared/types/bookmarks";
+import { BookmarkGridContextProvider } from "@vaultdock/shared-react/hooks/bookmark-grid-context";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import BookmarksGrid from "./BookmarksGrid";
 

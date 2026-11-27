@@ -8,8 +8,8 @@ import {
   zHighlightSchema,
   zNewHighlightSchema,
   zUpdateHighlightSchema,
-} from "@karakeep/shared/types/highlights";
-import { zCursorV2 } from "@karakeep/shared/types/pagination";
+} from "@vaultdock/shared/types/highlights";
+import { zCursorV2 } from "@vaultdock/shared/types/pagination";
 
 import type { AuthedContext } from "../index";
 import { createScopedAuthedProcedure, router } from "../index";

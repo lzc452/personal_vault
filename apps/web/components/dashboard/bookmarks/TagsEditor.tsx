@@ -20,9 +20,9 @@ import { isServer, keepPreviousData, useQuery } from "@tanstack/react-query";
 import { Command as CommandPrimitive } from "cmdk";
 import { Check, Loader2, Plus, Sparkles, X } from "lucide-react";
 
-import type { ZBookmarkTags } from "@karakeep/shared/types/tags";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { normalizeTagName } from "@karakeep/shared/utils/tag";
+import type { ZBookmarkTags } from "@vaultdock/shared/types/tags";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { normalizeTagName } from "@vaultdock/shared/utils/tag";
 
 import { IconTooltip } from "../preview/IconControl";
 

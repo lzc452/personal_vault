@@ -3,7 +3,7 @@ import SidebarVersion from "@/components/shared/sidebar/SidebarVersion";
 import { useTranslation } from "@/lib/i18n/server";
 import { ArrowLeft } from "lucide-react";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { SectionNavGroup } from "./SectionNav";
 

@@ -2,9 +2,9 @@ import { timingSafeEqual } from "node:crypto";
 import { eq } from "drizzle-orm";
 import { z } from "zod";
 
-import { inAppSubscriptions } from "@karakeep/db/schema";
-import { addLogFields, withEventLog } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+import { inAppSubscriptions } from "@vaultdock/db/schema";
+import { addLogFields, withEventLog } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { Context } from "../index";
 import { applyUserTierQuotas } from "./subscriptionEntitlements";

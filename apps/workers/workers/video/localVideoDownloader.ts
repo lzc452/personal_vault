@@ -6,8 +6,8 @@ import fs from "fs";
 import path from "path";
 import { execa } from "execa";
 
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
 
 import type { VideoDownloader } from "./common";
 import { getProxyAgent, resolveValidatedRedirectUrl } from "../../network";

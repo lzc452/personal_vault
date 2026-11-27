@@ -1,22 +1,22 @@
 import { eq } from "drizzle-orm";
 
-import type { ZSearchIndexingRequest } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
-import { bookmarks } from "@karakeep/db/schema";
+import type { ZSearchIndexingRequest } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
+import { bookmarks } from "@vaultdock/db/schema";
 import {
   addLogFields,
   SearchIndexingQueue,
   zSearchIndexingRequestSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
 import {
   BookmarkSearchDocument,
   getSearchClient,
   SearchIndexClient,
-} from "@karakeep/shared/search";
-import { Bookmark } from "@karakeep/trpc/models/bookmarks";
+} from "@vaultdock/shared/search";
+import { Bookmark } from "@vaultdock/trpc/models/bookmarks";
 
 import { workerStatsCounter } from "../metrics";
 import { withWorkerEventLog, withWorkerTracing } from "../workerTracing";

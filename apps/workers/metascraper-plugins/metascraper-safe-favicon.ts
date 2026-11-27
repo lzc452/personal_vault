@@ -2,7 +2,7 @@ import { HttpProxyAgent } from "http-proxy-agent";
 import { HttpsProxyAgent } from "https-proxy-agent";
 import metascraperLogo from "metascraper-logo-favicon";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import { getRandomProxy } from "../network";
 

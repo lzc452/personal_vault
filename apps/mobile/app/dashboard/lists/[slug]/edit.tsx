@@ -15,8 +15,8 @@ import { useCommonStrings, useTranslation } from "@/lib/i18n/hooks";
 import { NO_PARENT_VALUE } from "@/lib/list-parent-selection";
 import { useQuery } from "@tanstack/react-query";
 
-import { useEditBookmarkList } from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useEditBookmarkList } from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const EditListPage = () => {
   const { slug: listId, selectedParentId } = useLocalSearchParams<{

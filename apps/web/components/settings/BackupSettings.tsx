@@ -42,11 +42,11 @@ import {
 import { useForm, useWatch } from "react-hook-form";
 import { z } from "zod";
 
-import { useUpdateUserSettings } from "@karakeep/shared-react/hooks/users";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { zBackupSchema } from "@karakeep/shared/types/backups";
-import { zUpdateBackupSettingsSchema } from "@karakeep/shared/types/users";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
+import { useUpdateUserSettings } from "@vaultdock/shared-react/hooks/users";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { zBackupSchema } from "@vaultdock/shared/types/backups";
+import { zUpdateBackupSettingsSchema } from "@vaultdock/shared/types/users";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
 
 import ActionConfirmingDialog from "../ui/action-confirming-dialog";
 import {

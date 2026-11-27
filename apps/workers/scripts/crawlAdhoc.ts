@@ -38,7 +38,7 @@ import { parseArgs } from "node:util";
  */
 
 // Repoint the DB at a throwaway location before importing anything that pulls
-// in @karakeep/db. Static imports above are node built-ins + dotenv only.
+// in @vaultdock/db. Static imports above are node built-ins + dotenv only.
 if (process.env.KARAKEEP_ADHOC_USE_REAL_DB !== "1") {
   const scratch = mkdtempSync(path.join(os.tmpdir(), "karakeep-adhoc-"));
   process.env.DATA_DIR = scratch;
@@ -89,7 +89,7 @@ function scoreHtml(
 
 async function main() {
   // Dynamic imports so the DATA_DIR override above takes effect first.
-  const { default: serverConfig } = await import("@karakeep/shared/config");
+  const { default: serverConfig } = await import("@vaultdock/shared/config");
   const { selectRunProxies } = await import("../network");
   const { CrawlerWorker } = await import("../workers/crawlerWorker");
   const { crawlLogger } = await import("../workers/crawler/common");

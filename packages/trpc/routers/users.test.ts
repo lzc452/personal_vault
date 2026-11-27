@@ -18,9 +18,9 @@ import {
   bookmarks,
   subscriptions,
   users,
-} from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import type { CustomTestContext } from "../testUtils";
 import {
@@ -31,8 +31,8 @@ import {
 import { createTestUser, defaultBeforeEach, getApiCaller } from "../testUtils";
 
 // Mock server config with email settings
-vi.mock("@karakeep/shared/config", async (original) => {
-  const mod = (await original()) as typeof import("@karakeep/shared/config");
+vi.mock("@vaultdock/shared/config", async (original) => {
+  const mod = (await original()) as typeof import("@vaultdock/shared/config");
   const fs = await import("node:fs");
   const os = await import("node:os");
   const path = await import("node:path");

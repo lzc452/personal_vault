@@ -3,10 +3,10 @@ import { and, eq } from "drizzle-orm";
 import { Hono } from "hono";
 import { z } from "zod";
 
-import { assets } from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
-import { verifySignedToken } from "@karakeep/shared/signedTokens";
-import { zAssetSignedTokenSchema } from "@karakeep/shared/types/assets";
+import { assets } from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
+import { verifySignedToken } from "@vaultdock/shared/signedTokens";
+import { zAssetSignedTokenSchema } from "@vaultdock/shared/types/assets";
 
 import { unauthedMiddleware } from "../../middlewares/auth";
 import { serveAsset } from "../../utils/assets";

@@ -1,4 +1,4 @@
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 const SECURITY_TXT_EXPIRY = "2027-08-01T00:00:00Z";
 

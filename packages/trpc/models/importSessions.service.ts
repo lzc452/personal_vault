@@ -1,12 +1,12 @@
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
-import type { importSessions } from "@karakeep/db/schema";
+import type { DB } from "@vaultdock/db";
+import type { importSessions } from "@vaultdock/db/schema";
 import {
   zCreateImportSessionRequestSchema,
   ZImportSessionWithStats,
-} from "@karakeep/shared/types/importSessions";
+} from "@vaultdock/shared/types/importSessions";
 
 import type { Actor, Authorized } from "../lib/actor";
 import { actorUserId, assertOwnership, authorize } from "../lib/actor";

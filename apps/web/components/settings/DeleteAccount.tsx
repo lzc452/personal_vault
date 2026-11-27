@@ -24,7 +24,7 @@ import { z } from "zod";
 import {
   useDeleteAccount,
   useWhoAmI,
-} from "@karakeep/shared-react/hooks/users";
+} from "@vaultdock/shared-react/hooks/users";
 
 import { Button } from "../ui/button";
 import { destructiveTextClass } from "./RowActions";

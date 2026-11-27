@@ -23,8 +23,8 @@ import { TFunction } from "i18next";
 import { KeyRound, Pencil, Trash, UserPlus } from "lucide-react";
 import { z } from "zod";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { zAdminUserSchema } from "@karakeep/shared/types/admin";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { zAdminUserSchema } from "@vaultdock/shared/types/admin";
 
 import ActionConfirmingDialog from "../ui/action-confirming-dialog";
 import AddUserDialog from "./AddUserDialog";

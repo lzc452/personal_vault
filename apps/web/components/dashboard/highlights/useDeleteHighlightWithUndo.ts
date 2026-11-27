@@ -5,8 +5,8 @@ import { toast } from "sonner";
 import {
   useCreateHighlight,
   useDeleteHighlight,
-} from "@karakeep/shared-react/hooks/highlights";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+} from "@vaultdock/shared-react/hooks/highlights";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 /**
  * Deletes a highlight straight away and offers Undo in the toast. Undo recreates

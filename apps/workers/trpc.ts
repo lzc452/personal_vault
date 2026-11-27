@@ -1,6 +1,6 @@
-import { createCallerFactory } from "@karakeep/trpc";
-import { buildImpersonatingAuthedContext as buildAuthedContext } from "@karakeep/trpc/lib/impersonate";
-import { appRouter } from "@karakeep/trpc/routers/_app";
+import { createCallerFactory } from "@vaultdock/trpc";
+import { buildImpersonatingAuthedContext as buildAuthedContext } from "@vaultdock/trpc/lib/impersonate";
+import { appRouter } from "@vaultdock/trpc/routers/_app";
 
 export const buildImpersonatingAuthedContext = buildAuthedContext;
 

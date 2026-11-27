@@ -2,8 +2,8 @@ import bcrypt from "bcryptjs";
 import { eq } from "drizzle-orm";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
-import { accounts, apiKeys } from "@karakeep/db/schema";
-import { API_KEY_FULL_ACCESS_SCOPE } from "@karakeep/shared/types/apiKeys";
+import { accounts, apiKeys } from "@vaultdock/db/schema";
+import { API_KEY_FULL_ACCESS_SCOPE } from "@vaultdock/shared/types/apiKeys";
 
 import type { CustomTestContext } from "../testUtils";
 import { CREDENTIAL_PROVIDER_ID } from "../auth";
@@ -14,8 +14,8 @@ import {
   getApiKeyCallerForPlainKey,
 } from "../testUtils";
 
-vi.mock("@karakeep/shared/config", async (original) => {
-  const mod = (await original()) as typeof import("@karakeep/shared/config");
+vi.mock("@vaultdock/shared/config", async (original) => {
+  const mod = (await original()) as typeof import("@vaultdock/shared/config");
   return {
     ...mod,
     default: {
@@ -603,7 +603,7 @@ describe("API Keys Routes", () => {
       });
 
       // Mock serverConfig to enable email verification requirement
-      const originalConfig = (await import("@karakeep/shared/config")).default;
+      const originalConfig = (await import("@vaultdock/shared/config")).default;
       vi.spyOn(
         originalConfig.auth,
         "emailVerificationRequired",

@@ -3,7 +3,7 @@ import { Platform } from "react-native";
 import Purchases from "react-native-purchases";
 import { useQuery } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import { useClientConfig } from "./client-config";
 

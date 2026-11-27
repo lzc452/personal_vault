@@ -1,9 +1,9 @@
 import { trpcServer } from "@hono/trpc-server";
 import { Hono } from "hono";
 
-import logger from "@karakeep/shared/logger";
-import { Context } from "@karakeep/trpc";
-import { appRouter } from "@karakeep/trpc/routers/_app";
+import logger from "@vaultdock/shared/logger";
+import { Context } from "@vaultdock/trpc";
+import { appRouter } from "@vaultdock/trpc/routers/_app";
 
 const trpc = new Hono<{
   Variables: {

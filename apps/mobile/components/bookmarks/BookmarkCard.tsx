@@ -2,7 +2,7 @@ import { AppIcon } from "@/components/ui/AppIcon";
 import { Text } from "@/components/ui/Text";
 import useAppSettings from "@/lib/settings";
 import { buildApiHeaders } from "@/lib/utils";
-import { useWhoAmI } from "@karakeep/shared-react/hooks/users";
+import { useWhoAmI } from "@vaultdock/shared-react/hooks/users";
 import { useQuery } from "@tanstack/react-query";
 import { isAfter, subYears } from "date-fns";
 import type { ImageSource } from "expo-image";
@@ -25,15 +25,15 @@ import {
 } from "@/lib/bookmarkDisplay";
 import { useColorScheme } from "@/lib/useColorScheme";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 import {
   getBookmarkLinkImageUrl,
   getBookmarkRefreshInterval,
   isBookmarkStillCrawling,
   isBookmarkStillTagging,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { getIntlLocale } from "@/lib/i18n";
 import { useTranslation } from "@/lib/i18n/hooks";

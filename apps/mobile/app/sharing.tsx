@@ -14,8 +14,8 @@ import { useUploadAsset } from "@/lib/upload";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { z } from "zod";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 type Mode =
   | { type: "idle" }

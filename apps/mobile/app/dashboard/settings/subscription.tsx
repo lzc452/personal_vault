@@ -17,7 +17,7 @@ import { useInAppPurchases } from "@/lib/purchases";
 import { formatStorageSize } from "@/lib/storageSize";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 const STORE_SUBSCRIPTIONS_URL = Platform.select({
   ios: "https://apps.apple.com/account/subscriptions",

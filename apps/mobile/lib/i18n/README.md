@@ -54,7 +54,7 @@ in `index.ts`, so adding one is a small, mechanical task.
 3. `I18nProvider` (mounted in `apps/mobile/lib/providers.tsx`) applies the
    resolved language at startup and on every override change.
 
-Language codes are the web app's (`@karakeep/shared/langs`), and some of
+Language codes are the web app's (`@vaultdock/shared/langs`), and some of
 them aren't valid BCP-47 (`zhtw`, `pt_BR`, `nb_NO`). `Intl.PluralRules`
 throws on those, which would make i18next drop plural forms, so every
 `LANGUAGES` entry also has a `tag` (`zh-Hant`, `pt-BR`, `nb-NO`, and

@@ -16,12 +16,12 @@ import {
   rssFeedImportsTable,
   tagsOnBookmarks,
   users,
-} from "@karakeep/db/schema";
-import * as sharedServer from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import type { InferenceClient } from "@karakeep/shared/inference";
-import { InferenceClientFactory } from "@karakeep/shared/inference";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/db/schema";
+import * as sharedServer from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import type { InferenceClient } from "@vaultdock/shared/inference";
+import { InferenceClientFactory } from "@vaultdock/shared/inference";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import { WebhooksService } from "../models/webhooks.service";
 import type { APICallerType, CustomTestContext } from "../testUtils";
@@ -31,8 +31,8 @@ import {
   getTestQueueMocks,
 } from "../testUtils";
 
-vi.mock("@karakeep/shared-server", async (original) => {
-  const mod = (await original()) as typeof import("@karakeep/shared-server");
+vi.mock("@vaultdock/shared-server", async (original) => {
+  const mod = (await original()) as typeof import("@vaultdock/shared-server");
   return {
     ...mod,
     LinkCrawlerQueue: {

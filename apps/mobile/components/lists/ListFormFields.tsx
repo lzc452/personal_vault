@@ -9,8 +9,8 @@ import { Text } from "@/components/ui/Text";
 import { i18n } from "@/lib/i18n";
 import { useTranslation } from "@/lib/i18n/hooks";
 
-import { useTagAutocomplete } from "@karakeep/shared-react/hooks/tags";
-import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
+import { useTagAutocomplete } from "@vaultdock/shared-react/hooks/tags";
+import { parseSearchQuery } from "@vaultdock/shared/searchQueryParser";
 
 /**
  * Turns the server's search-parser wording into something a person can act on.

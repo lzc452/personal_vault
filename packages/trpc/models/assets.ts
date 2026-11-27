@@ -17,13 +17,13 @@ import {
   bookmarkLinks,
   bookmarks,
   bookmarkTexts,
-} from "@karakeep/db/schema";
-import { deleteAsset } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { createSignedToken } from "@karakeep/shared/signedTokens";
-import { zAssetSignedTokenSchema } from "@karakeep/shared/types/assets";
-import { zAssetTypesSchema } from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
+} from "@vaultdock/db/schema";
+import { deleteAsset } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { createSignedToken } from "@vaultdock/shared/signedTokens";
+import { zAssetSignedTokenSchema } from "@vaultdock/shared/types/assets";
+import { zAssetTypesSchema } from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
 
 import { AuthedContext } from "..";
 import {

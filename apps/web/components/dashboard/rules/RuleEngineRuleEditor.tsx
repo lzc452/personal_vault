@@ -18,11 +18,11 @@ import type {
   RuleEngineCondition,
   RuleEngineRule,
   RuleEngineRuleEvent,
-} from "@karakeep/shared/types/rules";
+} from "@vaultdock/shared/types/rules";
 import {
   useCreateRule,
   useUpdateRule,
-} from "@karakeep/shared-react/hooks/rules";
+} from "@vaultdock/shared-react/hooks/rules";
 
 interface RuleEditorProps {
   rule: Omit<RuleEngineRule, "id"> & { id: string | null };

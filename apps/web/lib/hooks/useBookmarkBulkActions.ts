@@ -2,16 +2,16 @@
 
 import { useCallback } from "react";
 
-import { limitConcurrency } from "@karakeep/shared/concurrency";
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { limitConcurrency } from "@vaultdock/shared/concurrency";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 import {
   useDeleteBookmark,
   useRecrawlBookmark,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { useRemoveBookmarkFromList } from "@karakeep/shared-react/hooks/lists";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { useRemoveBookmarkFromList } from "@vaultdock/shared-react/hooks/lists";
 
 export const MAX_CONCURRENT_BULK_ACTIONS = 50;
 

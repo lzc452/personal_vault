@@ -3,7 +3,7 @@ import { and, count, desc, eq, gte, lte, sql } from "drizzle-orm";
 import invariant from "tiny-invariant";
 import { z } from "zod";
 
-import { SqliteError } from "@karakeep/db";
+import { SqliteError } from "@vaultdock/db";
 import {
   accounts,
   assets,
@@ -16,9 +16,9 @@ import {
   subscriptions,
   tagsOnBookmarks,
   users,
-} from "@karakeep/db/schema";
-import { deleteAsset, deleteUserAssets } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+} from "@vaultdock/db/schema";
+import { deleteAsset, deleteUserAssets } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 import {
   zUpdateUserProfileSchema,
   zUpdateUserSettingsSchema,
@@ -27,7 +27,7 @@ import {
   zUserStatsResponseSchema,
   zWhoAmIResponseSchema,
   zWrappedStatsResponseSchema,
-} from "@karakeep/shared/types/users";
+} from "@vaultdock/shared/types/users";
 
 import { AuthedContext, Context } from "..";
 import {

@@ -22,7 +22,7 @@ import { AlertCircle, Lock } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 
-import { isMobileAppRedirect } from "@karakeep/shared/utils/redirectUrl";
+import { isMobileAppRedirect } from "@vaultdock/shared/utils/redirectUrl";
 
 import { humanAuthErrors } from "./authFormErrors";
 

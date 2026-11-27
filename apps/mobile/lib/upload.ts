@@ -1,12 +1,12 @@
 import ReactNativeBlobUtil from "react-native-blob-util";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 import {
   zUploadErrorSchema,
   zUploadResponseSchema,
-} from "@karakeep/shared/types/uploads";
+} from "@vaultdock/shared/types/uploads";
 
 import type { Settings } from "./settings";
 import { buildApiHeaders } from "./utils";

@@ -9,7 +9,7 @@ import {
 import { oauthProviders } from "@/server/auth";
 import { Info } from "lucide-react";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import CredentialsForm from "./CredentialsForm";
 import OAuthAutoRedirect from "./OAuthAutoRedirect";

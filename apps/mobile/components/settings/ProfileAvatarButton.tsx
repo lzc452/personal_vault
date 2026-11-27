@@ -4,7 +4,7 @@ import { ConnectionStatusIndicator } from "@/components/ConnectionStatusIndicato
 import { Avatar } from "@/components/ui/Avatar";
 import { useQuery } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import { useTranslation } from "@/lib/i18n/hooks";
 
 const AVATAR_SIZE = 28;

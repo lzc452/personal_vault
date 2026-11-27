@@ -5,7 +5,7 @@ import fs, { createWriteStream } from "fs";
 import path from "path";
 import { pipeline } from "stream/promises";
 
-import { tryCatch } from "@karakeep/shared/tryCatch";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import type { VideoDownloader } from "./common";
 import { SKIP_REASON_HEADER, WORK_FAILED_STATUS } from "../sandbox/protocol";

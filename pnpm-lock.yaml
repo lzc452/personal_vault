@@ -55,13 +55,13 @@ importers:
 
   apps/browser-extension:
     dependencies:
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
-      '@karakeep/shared-react':
+      '@vaultdock/shared-react':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared-react
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
       '@radix-ui/react-dialog':
@@ -137,10 +137,10 @@ importers:
       '@crxjs/vite-plugin':
         specifier: 3.0.0
         version: 3.0.0(supports-color@8.1.1)(vite@8.3.8(@types/node@24.10.3)(esbuild@0.28.2)(jiti@2.4.2)(sass@1.102.0)(terser@5.51.2)(tsx@4.23.13)(yaml@2.8.3))
-      '@karakeep/tailwind-config':
+      '@vaultdock/tailwind-config':
         specifier: workspace:^0.1.0
         version: link:../../tooling/tailwind
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@types/chrome':
@@ -176,13 +176,13 @@ importers:
       '@commander-js/extra-typings':
         specifier: ^12.0.1
         version: 12.1.0(commander@12.1.0)
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@trpc/client':
@@ -267,10 +267,10 @@ importers:
         specifier: ^1.0.7
         version: 1.0.7(tailwindcss@3.4.1)
     devDependencies:
-      '@karakeep/tailwind-config':
+      '@vaultdock/tailwind-config':
         specifier: workspace:^0.1.0
         version: link:../../tooling/tailwind
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@tailwindcss/typography':
@@ -306,7 +306,7 @@ importers:
 
   apps/mcp:
     dependencies:
-      '@karakeep/sdk':
+      '@vaultdock/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
       '@modelcontextprotocol/server':
@@ -319,10 +319,10 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:*
         version: link:../../packages/shared
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@tsconfig/node22':
@@ -361,13 +361,13 @@ importers:
       '@expo/vector-icons':
         specifier: ^15.0.3
         version: 15.0.3(expo-font@58.0.12)(react-native@0.88.1(patch_hash=491ba7dc2b54e34aae156987bef5916ac91c2440b53b0659f7504aea21f9f361)(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
-      '@karakeep/shared-react':
+      '@vaultdock/shared-react':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared-react
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
       '@react-native-async-storage/async-storage':
@@ -578,10 +578,10 @@ importers:
       '@babel/core':
         specifier: ^7.29.7
         version: 7.29.7(supports-color@8.1.1)
-      '@karakeep/tailwind-config':
+      '@vaultdock/tailwind-config':
         specifier: workspace:^0.1.0
         version: link:../../tooling/tailwind
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@tailwindcss/typography':
@@ -617,22 +617,22 @@ importers:
       '@hookform/resolvers':
         specifier: ^5.2.2
         version: 5.2.2(react-hook-form@7.62.0(react@19.3.0))
-      '@karakeep/api':
+      '@vaultdock/api':
         specifier: workspace:^0.1.0
         version: link:../../packages/api
-      '@karakeep/db':
+      '@vaultdock/db':
         specifier: workspace:^0.1.0
         version: link:../../packages/db
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
-      '@karakeep/shared-react':
+      '@vaultdock/shared-react':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared-react
-      '@karakeep/shared-server':
+      '@vaultdock/shared-server':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared-server
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
       '@lexical/code':
@@ -852,10 +852,10 @@ importers:
         specifier: ^5.0.5
         version: 5.0.8(@types/react@19.3.0)(immer@11.1.15)(react@19.3.0)(use-sync-external-store@1.5.0(react@19.3.0))
     devDependencies:
-      '@karakeep/tailwind-config':
+      '@vaultdock/tailwind-config':
         specifier: workspace:^0.1.0
         version: link:../../tooling/tailwind
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@next/bundle-analyzer':
@@ -918,19 +918,19 @@ importers:
       '@hono/prometheus':
         specifier: ^1.0.2
         version: 1.0.2(hono@4.13.16)(prom-client@15.1.3)
-      '@karakeep/db':
+      '@vaultdock/db':
         specifier: workspace:^0.1.0
         version: link:../../packages/db
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
-      '@karakeep/shared-server':
+      '@vaultdock/shared-server':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared-server
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@mozilla/readability':
@@ -1157,16 +1157,16 @@ importers:
       '@hono/zod-validator':
         specifier: ^0.7.6
         version: 0.7.6(hono@4.13.16)(zod@4.6.7)
-      '@karakeep/db':
+      '@vaultdock/db':
         specifier: workspace:*
         version: link:../db
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:*
         version: link:../shared
-      '@karakeep/shared-server':
+      '@vaultdock/shared-server':
         specifier: workspace:*
         version: link:../shared-server
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:*
         version: link:../trpc
       '@trpc/server':
@@ -1191,7 +1191,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@types/bcryptjs':
@@ -1212,10 +1212,10 @@ importers:
 
   packages/benchmarks:
     dependencies:
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../shared
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../trpc
       '@trpc/client':
@@ -1234,7 +1234,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       oxlint:
@@ -1249,7 +1249,7 @@ importers:
 
   packages/db:
     dependencies:
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:*
         version: link:../shared
       '@opentelemetry/api':
@@ -1268,7 +1268,7 @@ importers:
         specifier: ^0.45.4
         version: 0.45.4(@opentelemetry/api@1.9.0)(@types/better-sqlite3@7.6.13)(better-sqlite3@13.0.3)(kysely@0.29.6)
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@types/better-sqlite3':
@@ -1292,16 +1292,16 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1135.0
         version: 3.1135.0
-      '@karakeep/plugins':
+      '@vaultdock/plugins':
         specifier: workspace:^0.1.0
         version: link:../plugins
-      '@karakeep/sdk':
+      '@vaultdock/sdk':
         specifier: workspace:*
         version: link:../sdk
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../shared
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../trpc
       '@trpc/client':
@@ -1314,7 +1314,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@types/adm-zip':
@@ -1341,14 +1341,14 @@ importers:
       '@asteasolutions/zod-to-openapi':
         specifier: ^8.5.0
         version: 8.5.0(zod@4.6.7)
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../shared
       zod:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       tsx:
@@ -1363,7 +1363,7 @@ importers:
       '@aws-sdk/client-s3':
         specifier: ^3.1135.0
         version: 3.1135.0
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:*
         version: link:../shared
       '@restatedev/restate-sdk':
@@ -1388,7 +1388,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       typescript:
@@ -1407,7 +1407,7 @@ importers:
         specifier: ^0.13.3
         version: 0.13.8
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@tsconfig/node22':
@@ -1462,7 +1462,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@types/html-to-text':
@@ -1480,10 +1480,10 @@ importers:
 
   packages/shared-react:
     dependencies:
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../shared
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../trpc
       '@radix-ui/react-popover':
@@ -1529,7 +1529,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       typescript:
@@ -1538,13 +1538,13 @@ importers:
 
   packages/shared-server:
     dependencies:
-      '@karakeep/db':
+      '@vaultdock/db':
         specifier: workspace:^0.1.0
         version: link:../db
-      '@karakeep/plugins':
+      '@vaultdock/plugins':
         specifier: workspace:^0.1.0
         version: link:../plugins
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../shared
       '@opentelemetry/api':
@@ -1593,7 +1593,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       typescript:
@@ -1608,13 +1608,13 @@ importers:
 
   packages/trpc:
     dependencies:
-      '@karakeep/db':
+      '@vaultdock/db':
         specifier: workspace:*
         version: link:../db
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:*
         version: link:../shared
-      '@karakeep/shared-server':
+      '@vaultdock/shared-server':
         specifier: workspace:*
         version: link:../shared-server
       '@opentelemetry/api':
@@ -1651,7 +1651,7 @@ importers:
         specifier: ^4.2.0
         version: 4.6.7
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       '@types/bcryptjs':
@@ -1695,7 +1695,7 @@ importers:
         specifier: ^1.0.7
         version: 1.0.7(tailwindcss@3.4.1)
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../typescript
       typescript:
@@ -1710,10 +1710,10 @@ importers:
 
   tools/compare-models:
     dependencies:
-      '@karakeep/sdk':
+      '@vaultdock/sdk':
         specifier: workspace:^
         version: link:../../packages/sdk
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^
         version: link:../../packages/shared
       chalk:
@@ -1735,10 +1735,10 @@ importers:
 
   tools/seed-snapshot:
     dependencies:
-      '@karakeep/shared':
+      '@vaultdock/shared':
         specifier: workspace:^0.1.0
         version: link:../../packages/shared
-      '@karakeep/trpc':
+      '@vaultdock/trpc':
         specifier: workspace:^0.1.0
         version: link:../../packages/trpc
       '@trpc/client':
@@ -1748,7 +1748,7 @@ importers:
         specifier: ^2.2.1
         version: 2.2.1
     devDependencies:
-      '@karakeep/tsconfig':
+      '@vaultdock/tsconfig':
         specifier: workspace:^0.1.0
         version: link:../../tooling/typescript
       oxlint:

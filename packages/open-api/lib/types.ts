@@ -1,12 +1,12 @@
 import * as z from "zod";
 
-import { zBookmarkSchema } from "@karakeep/shared/types/bookmarks";
+import { zBookmarkSchema } from "@vaultdock/shared/types/bookmarks";
 import {
   zHighlightSchema,
   zHighlightWithBookmarkSchema,
-} from "@karakeep/shared/types/highlights";
-import { zBookmarkListSchema } from "@karakeep/shared/types/lists";
-import { zGetTagResponseSchema } from "@karakeep/shared/types/tags";
+} from "@vaultdock/shared/types/highlights";
+import { zBookmarkListSchema } from "@vaultdock/shared/types/lists";
+import { zGetTagResponseSchema } from "@vaultdock/shared/types/tags";
 
 export const ListSchema = zBookmarkListSchema.openapi("List");
 

@@ -1,5 +1,5 @@
-import type { ZProblemReportRecentError } from "@karakeep/shared/types/problemReports";
-import { MAX_PROBLEM_REPORT_RECENT_ERRORS } from "@karakeep/shared/types/problemReports";
+import type { ZProblemReportRecentError } from "@vaultdock/shared/types/problemReports";
+import { MAX_PROBLEM_REPORT_RECENT_ERRORS } from "@vaultdock/shared/types/problemReports";
 
 const MAX_MESSAGE_LENGTH = 2000;
 

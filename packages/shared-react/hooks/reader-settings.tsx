@@ -15,7 +15,7 @@ import {
   READER_DEFAULTS,
   ReaderSettings,
   ReaderSettingsPartial,
-} from "@karakeep/shared/types/readers";
+} from "@vaultdock/shared/types/readers";
 
 import { useTRPC } from "../trpc";
 

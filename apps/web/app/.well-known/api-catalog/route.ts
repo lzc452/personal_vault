@@ -1,4 +1,4 @@
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 const API_CATALOG_PROFILE = "https://www.rfc-editor.org/info/rfc9727";
 const API_DOCUMENTATION_URL = "https://docs.karakeep.com/api/karakeep-api";

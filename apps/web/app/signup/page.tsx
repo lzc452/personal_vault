@@ -6,7 +6,7 @@ import { getServerAuthSession } from "@/server/auth";
 import {
   isMobileAppRedirect,
   validateRedirectUrl,
-} from "@karakeep/shared/utils/redirectUrl";
+} from "@vaultdock/shared/utils/redirectUrl";
 
 export default async function SignUpPage({
   searchParams,

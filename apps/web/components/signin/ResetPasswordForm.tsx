@@ -30,7 +30,7 @@ import { z } from "zod";
 import {
   PASSWORD_MIN_LENGTH,
   zResetPasswordSchema,
-} from "@karakeep/shared/types/users";
+} from "@vaultdock/shared/types/users";
 
 import { humanAuthErrors } from "./authFormErrors";
 

@@ -3,7 +3,7 @@ import { Pressable, ScrollView, View } from "react-native";
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import QueryPageState from "@/components/QueryPageState";
 import { SelectionIndicator } from "@/components/ui/AppIcon";
-import { useTagAutocomplete } from "@karakeep/shared-react/hooks/tags";
+import { useTagAutocomplete } from "@vaultdock/shared-react/hooks/tags";
 import { GroupedSection, RowSeparator } from "@/components/ui/GroupedList";
 import { HeaderTextButton } from "@/components/ui/SheetHeader";
 import { Text } from "@/components/ui/Text";
@@ -12,12 +12,12 @@ import { useCommonStrings, useTranslation } from "@/lib/i18n/hooks";
 import { useColorScheme } from "@/lib/useColorScheme";
 import { Plus } from "lucide-react-native";
 import { useHeaderHeight } from "expo-router/react-navigation";
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
 
 import {
   useAutoRefreshingBookmarkQuery,
   useUpdateBookmarkTags,
-} from "@karakeep/shared-react/hooks/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
 
 const NEW_TAG_ID = "new-tag";
 

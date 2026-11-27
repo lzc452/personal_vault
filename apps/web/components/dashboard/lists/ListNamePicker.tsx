@@ -19,8 +19,8 @@ import { useTranslation } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
 import { Check, ChevronDown } from "lucide-react";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
+import { listNameFromPath } from "@vaultdock/shared/utils/listUtils";
 
 /**
  * Picks several of your lists by name, the way `list:` matches them. The popover

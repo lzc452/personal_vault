@@ -1,27 +1,27 @@
 import { eq } from "drizzle-orm";
 
-import type { ZEmbeddingsRequest } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
-import { bookmarks } from "@karakeep/db/schema";
+import type { ZEmbeddingsRequest } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
+import { bookmarks } from "@vaultdock/db/schema";
 import {
   addLogFields,
   EmbeddingsQueue,
   OpenAIQueue,
   zEmbeddingsRequestSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { EmbeddingClientFactory } from "@karakeep/shared/inference";
-import logger from "@karakeep/shared/logger";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { EmbeddingClientFactory } from "@vaultdock/shared/inference";
+import logger from "@vaultdock/shared/logger";
 import {
   DequeuedJob,
   DequeuedJobError,
   getQueueClient,
-} from "@karakeep/shared/queueing";
+} from "@vaultdock/shared/queueing";
 import {
   BookmarkVectorDocument,
   getVectorStoreClient,
-} from "@karakeep/shared/vectorStore";
-import { Bookmark } from "@karakeep/trpc/models/bookmarks";
+} from "@vaultdock/shared/vectorStore";
+import { Bookmark } from "@vaultdock/trpc/models/bookmarks";
 
 import { workerStatsCounter } from "../metrics";
 import { withWorkerEventLog, withWorkerTracing } from "../workerTracing";

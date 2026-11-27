@@ -25,8 +25,8 @@ import { toast as sonnerToast } from "sonner-native";
 import {
   useCreateBookmark,
   useDeleteBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 /**
  * The picker can re-encode a HEIC original to JPEG while still describing it by

@@ -9,8 +9,8 @@ import { useUserSettings } from "@/lib/userSettings";
 import { Laptop, Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 
-import { langNameMappings } from "@karakeep/shared/langs";
-import { ZUserSettings } from "@karakeep/shared/types/users";
+import { langNameMappings } from "@vaultdock/shared/langs";
+import { ZUserSettings } from "@vaultdock/shared/types/users";
 
 import { Label } from "../ui/label";
 import {

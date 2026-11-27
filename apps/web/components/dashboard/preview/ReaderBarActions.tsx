@@ -19,8 +19,8 @@ import { useTranslation } from "@/lib/i18n/client";
 import { PopoverAnchor } from "@radix-ui/react-popover";
 import { Highlighter, MoreHorizontal, Printer, Tags } from "lucide-react";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
 
 import { BookmarkTagsEditor } from "../bookmarks/BookmarkTagsEditor";
 import { ArchivedActionIcon, FavouritedActionIcon } from "../bookmarks/icons";

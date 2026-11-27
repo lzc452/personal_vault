@@ -13,8 +13,8 @@ import {
   Video,
 } from "lucide-react-native";
 
-import type { ZAssetType, ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { humanFriendlyNameForAssertType } from "@karakeep/shared/utils/assetUtils";
+import type { ZAssetType, ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { humanFriendlyNameForAssertType } from "@vaultdock/shared/utils/assetUtils";
 
 import { GroupedSection, RowSeparator } from "@/components/ui/GroupedList";
 import { Text } from "@/components/ui/Text";

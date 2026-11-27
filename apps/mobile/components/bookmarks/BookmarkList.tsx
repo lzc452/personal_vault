@@ -20,8 +20,8 @@ import { HeaderHeightContext } from "expo-router/react-navigation";
 import type { LucideIcon } from "lucide-react-native";
 import { Bookmark } from "lucide-react-native";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import BookmarkCard from "./BookmarkCard";
 

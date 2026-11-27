@@ -7,8 +7,8 @@ import * as os from "node:os";
 import * as path from "node:path";
 import { execa } from "execa";
 
-import serverConfig from "@karakeep/shared/config";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+import serverConfig from "@vaultdock/shared/config";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import { parsePdfSubprocessOutputSchema } from "./parsePdfSubprocessIpc";
 import { getScriptCommand } from "./subprocessScript";

@@ -1,21 +1,21 @@
 import { and, eq } from "drizzle-orm";
 
-import { db } from "@karakeep/db";
-import { bookmarks, customPrompts, users } from "@karakeep/db/schema";
+import { db } from "@vaultdock/db";
+import { bookmarks, customPrompts, users } from "@vaultdock/db/schema";
 import {
   addLogFields,
   setSpanAttributes,
   triggerSearchReindex,
   ZOpenAIRequest,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { InferenceClient } from "@karakeep/shared/inference";
-import logger from "@karakeep/shared/logger";
-import { buildSummaryPrompt } from "@karakeep/shared/prompts.server";
-import { DequeuedJob } from "@karakeep/shared/queueing";
-import { buildSummarizationInput } from "@karakeep/shared/summarization";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { Bookmark } from "@karakeep/trpc/models/bookmarks";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { InferenceClient } from "@vaultdock/shared/inference";
+import logger from "@vaultdock/shared/logger";
+import { buildSummaryPrompt } from "@vaultdock/shared/prompts.server";
+import { DequeuedJob } from "@vaultdock/shared/queueing";
+import { buildSummarizationInput } from "@vaultdock/shared/summarization";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { Bookmark } from "@vaultdock/trpc/models/bookmarks";
 
 import { getBookmarkDomain } from "../../network";
 

@@ -3,7 +3,7 @@ import { z } from "zod";
 import {
   zBookmarkSearchMode,
   zSortOrder,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 export const zStringBool = z
   .string()

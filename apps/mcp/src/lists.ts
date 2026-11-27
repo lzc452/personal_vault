@@ -4,7 +4,7 @@ import { z } from "zod";
 import {
   zEditBookmarkListSchema,
   zEditBookmarkListSchemaWithValidation,
-} from "@karakeep/shared/types/lists";
+} from "@vaultdock/shared/types/lists";
 
 import { karakeepClient, registerTool } from "./shared";
 import {

@@ -1,7 +1,7 @@
 import fs from "fs";
 
-import { db } from "@karakeep/db";
-import { AssetTypes } from "@karakeep/db/schema";
+import { db } from "@vaultdock/db";
+import { AssetTypes } from "@vaultdock/db/schema";
 import {
   addLogFields,
   ASSET_TYPES,
@@ -13,10 +13,10 @@ import {
   VideoWorkerQueue,
   ZVideoRequest,
   zvideoRequestSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
 
 import type { VideoDownloader } from "./video/common";
 import { workerStatsCounter } from "../metrics";

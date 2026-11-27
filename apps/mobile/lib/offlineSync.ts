@@ -5,12 +5,12 @@ import { z } from "zod";
 import type {
   ZBookmark,
   ZGetBookmarksResponse,
-} from "@karakeep/shared/types/bookmarks";
-import { getTRPCClient } from "@karakeep/shared-react/providers/trpc-provider";
+} from "@vaultdock/shared/types/bookmarks";
+import { getTRPCClient } from "@vaultdock/shared-react/providers/trpc-provider";
 import {
   BookmarkTypes,
   MAX_NUM_BOOKMARKS_PER_PAGE,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 import type { OfflineDownloadPrefs } from "./offlineDownloadPrefs";
 import type { Settings } from "./settings";

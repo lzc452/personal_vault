@@ -19,7 +19,7 @@ import invariant from "tiny-invariant";
 import TurndownService from "turndown";
 import { z } from "zod";
 
-import { db as DONT_USE_db } from "@karakeep/db";
+import { db as DONT_USE_db } from "@vaultdock/db";
 import {
   assets,
   AssetTypes,
@@ -31,21 +31,21 @@ import {
   bookmarkTexts,
   rssFeedImportsTable,
   tagsOnBookmarks,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   deleteAsset,
   EmbeddingsQueue,
   readAsset,
   SearchIndexingQueue,
-} from "@karakeep/shared-server";
+} from "@vaultdock/shared-server";
 
 import { WebhooksService } from "./webhooks.service";
-import { getAlignedExpiry } from "@karakeep/shared/signedTokens";
+import { getAlignedExpiry } from "@vaultdock/shared/signedTokens";
 import {
   BookmarkTypes,
   DEFAULT_NUM_BOOKMARKS_PER_PAGE,
   zGetBookmarksRequestSchema,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 import type {
   ZBareBookmark,
   ZBookmark,
@@ -53,13 +53,13 @@ import type {
   ZBookmarkReadableContent,
   ZBookmarkReadableContentFormat,
   ZPublicBookmark,
-} from "@karakeep/shared/types/bookmarks";
-import type { ZCursor } from "@karakeep/shared/types/pagination";
+} from "@vaultdock/shared/types/bookmarks";
+import type { ZCursor } from "@vaultdock/shared/types/pagination";
 import {
   getBookmarkLinkAssetIdOrUrl,
   getBookmarkTitle,
-} from "@karakeep/shared/utils/bookmarkUtils";
-import { htmlToPlainText } from "@karakeep/shared/utils/htmlUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
+import { htmlToPlainText } from "@vaultdock/shared/utils/htmlUtils";
 
 import { AuthedContext } from "..";
 import { mapDBAssetTypeToUserType } from "../lib/attachments";

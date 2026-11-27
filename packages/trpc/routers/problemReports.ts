@@ -2,9 +2,9 @@ import { randomUUID } from "crypto";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { zSubmitProblemReportSchema } from "@karakeep/shared/types/problemReports";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { zSubmitProblemReportSchema } from "@vaultdock/shared/types/problemReports";
 
 import { sendProblemReportEmail } from "../email";
 import { createRateLimitMiddleware, router, sessionProcedure } from "../index";

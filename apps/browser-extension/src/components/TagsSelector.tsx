@@ -6,7 +6,7 @@ import { Check, Plus } from "lucide-react";
 import {
   useAutoRefreshingBookmarkQuery,
   useUpdateBookmarkTags,
-} from "@karakeep/shared-react/hooks/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
 
 import { cn } from "../utils/css";
 import { useTRPC } from "../utils/trpc";

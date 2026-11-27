@@ -34,8 +34,8 @@ import { useQuery } from "@tanstack/react-query";
 import { distance } from "fastest-levenshtein";
 import { CircleCheck, Check, Combine, X } from "lucide-react";
 
-import { useMergeTag } from "@karakeep/shared-react/hooks/tags";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useMergeTag } from "@vaultdock/shared-react/hooks/tags";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 interface Suggestion {
   mergeIntoId: string;

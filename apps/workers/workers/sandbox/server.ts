@@ -16,10 +16,10 @@ import { bearerAuth } from "hono/bearer-auth";
 import { stream } from "hono/streaming";
 import type { z } from "zod";
 
-import { ASSET_TYPES, newAssetId } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+import { ASSET_TYPES, newAssetId } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import type { AssetJob, PdfStepResult } from "../assetPreprocessing/common";
 import type { CrawlContext } from "../crawler/common";

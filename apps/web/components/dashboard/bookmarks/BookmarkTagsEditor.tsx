@@ -1,8 +1,8 @@
 import { toast } from "@/components/ui/sonner";
 import { useTranslation } from "@/lib/i18n/client";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useUpdateBookmarkTags } from "@karakeep/shared-react/hooks/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useUpdateBookmarkTags } from "@vaultdock/shared-react/hooks/bookmarks";
 
 import { TagsEditor } from "./TagsEditor";
 

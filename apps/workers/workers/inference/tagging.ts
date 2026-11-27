@@ -1,36 +1,36 @@
 import { and, eq, inArray } from "drizzle-orm";
 import { z } from "zod";
-import { getVectorStoreClient } from "@karakeep/shared/vectorStore";
+import { getVectorStoreClient } from "@vaultdock/shared/vectorStore";
 
-import type { ZOpenAIRequest } from "@karakeep/shared-server";
+import type { ZOpenAIRequest } from "@vaultdock/shared-server";
 import type {
   InferenceClient,
   InferenceResponse,
-} from "@karakeep/shared/inference";
-import type { ZTagStyle } from "@karakeep/shared/types/users";
-import { db } from "@karakeep/db";
+} from "@vaultdock/shared/inference";
+import type { ZTagStyle } from "@vaultdock/shared/types/users";
+import { db } from "@vaultdock/db";
 import {
   bookmarks,
   bookmarkTags,
   customPrompts,
   tagsOnBookmarks,
   users,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   addLogFields,
   ASSET_TYPES,
   readAsset,
   setSpanAttributes,
   triggerSearchReindex,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { buildImagePrompt } from "@karakeep/shared/prompts";
-import { buildTextPrompt } from "@karakeep/shared/prompts.server";
-import { DequeuedJob, EnqueueOptions } from "@karakeep/shared/queueing";
-import { RuleEngine } from "@karakeep/trpc/lib/ruleEngine";
-import { Bookmark } from "@karakeep/trpc/models/bookmarks";
-import { WebhooksService } from "@karakeep/trpc/models/webhooks.service";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { buildImagePrompt } from "@vaultdock/shared/prompts";
+import { buildTextPrompt } from "@vaultdock/shared/prompts.server";
+import { DequeuedJob, EnqueueOptions } from "@vaultdock/shared/queueing";
+import { RuleEngine } from "@vaultdock/trpc/lib/ruleEngine";
+import { Bookmark } from "@vaultdock/trpc/models/bookmarks";
+import { WebhooksService } from "@vaultdock/trpc/models/webhooks.service";
 
 import { getBookmarkDomain } from "../../network";
 import { buildImpersonatingTRPCClient } from "../../trpc";

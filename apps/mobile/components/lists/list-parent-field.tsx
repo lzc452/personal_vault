@@ -3,8 +3,8 @@ import ChevronRight from "@/components/ui/ChevronRight";
 import { Text } from "@/components/ui/Text";
 import { useTranslation } from "@/lib/i18n/hooks";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
+import { listNameFromPath } from "@vaultdock/shared/utils/listUtils";
 
 export function ListParentField({
   value,

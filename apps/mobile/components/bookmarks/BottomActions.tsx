@@ -44,9 +44,9 @@ import {
 import {
   useDeleteBookmark,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { useWhoAmI } from "@karakeep/shared-react/hooks/users";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { useWhoAmI } from "@vaultdock/shared-react/hooks/users";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 const TOOLBAR_HIT_SLOP = { top: 8, bottom: 8 };
 // Past this the row wouldn't fit a small phone with labels, so icons go alone.

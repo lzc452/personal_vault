@@ -7,7 +7,7 @@ import {
   BookmarkTypes,
   ZNewBookmarkRequest,
   zNewBookmarkRequestSchema,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 import { NEW_BOOKMARK_REQUEST_KEY_NAME } from "./background/protocol";
 import { ErrorCallout } from "./components/ErrorCallout";

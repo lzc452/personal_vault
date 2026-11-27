@@ -1,5 +1,5 @@
-import { ASSET_TYPES } from "@karakeep/shared/assetdb";
-import logger from "@karakeep/shared/logger";
+import { ASSET_TYPES } from "@vaultdock/shared/assetdb";
+import logger from "@vaultdock/shared/logger";
 
 // Banners are displayed at most ~768px wide (the bookmark preview), so this
 // leaves enough room for high density screens.

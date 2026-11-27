@@ -19,10 +19,10 @@ import {
 } from "patchright";
 import { z } from "zod";
 
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { setUrlHostnameFromResolvedAddress } from "@karakeep/shared/utils/url";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { setUrlHostnameFromResolvedAddress } from "@vaultdock/shared/utils/url";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import type { RunProxyConfig } from "../../network";
 import { exitAbortController } from "../../exit";

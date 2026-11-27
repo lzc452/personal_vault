@@ -3,7 +3,7 @@ import type { AddressInfo } from "node:net";
 import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
 
 // Loopback is allowlisted so the redirect loop can talk to local test servers.
-vi.mock("@karakeep/shared/config", () => ({
+vi.mock("@vaultdock/shared/config", () => ({
   default: {
     allowedInternalHostnames: ["127.0.0.1", "localhost"],
     crawler: { ipValidation: { dnsResolverTimeoutSec: 1 } },

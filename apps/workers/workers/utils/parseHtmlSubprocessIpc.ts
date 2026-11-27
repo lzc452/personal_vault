@@ -3,7 +3,7 @@ import { z } from "zod";
 import {
   zReaderViewReasonSchema,
   zReaderViewStatusSchema,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 export const parseSubprocessInputSchema = z.object({
   // Path to a temp file containing the HTML to parse. The parent process

@@ -20,10 +20,10 @@ import { cn } from "@/lib/utils";
 import { useQuery } from "@tanstack/react-query";
 import { Check, ChevronDown, ChevronsUpDown, Plus, X } from "lucide-react";
 
-import { useTagAutocomplete } from "@karakeep/shared-react/hooks/tags";
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { normalizeTagName } from "@karakeep/shared/utils/tag";
+import { useTagAutocomplete } from "@vaultdock/shared-react/hooks/tags";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { normalizeTagName } from "@vaultdock/shared/utils/tag";
 
 interface TagAutocompleteProps {
   tagId: string;

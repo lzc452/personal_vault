@@ -2,19 +2,19 @@ import { initTRPC, TRPCError } from "@trpc/server";
 import superjson from "superjson";
 import { ZodError, z } from "zod";
 
-import type { db } from "@karakeep/db";
+import type { db } from "@vaultdock/db";
 import type {
   ZApiKeyAdminScopeResource,
   ZApiKeyScope,
   ZApiKeyScopeResource,
-} from "@karakeep/shared/types/apiKeys";
+} from "@vaultdock/shared/types/apiKeys";
 import {
   apiKeyScopesGrantScope,
   getAdminApiKeyScope,
   getApiKeyScope,
-} from "@karakeep/shared/types/apiKeys";
-import serverConfig from "@karakeep/shared/config";
-import { getReadOnlyModeError } from "@karakeep/shared/readOnlyMode";
+} from "@vaultdock/shared/types/apiKeys";
+import serverConfig from "@vaultdock/shared/config";
+import { getReadOnlyModeError } from "@vaultdock/shared/readOnlyMode";
 
 import { createRateLimitMiddleware } from "./lib/rateLimit";
 import { createTracingMiddleware } from "./lib/tracing";

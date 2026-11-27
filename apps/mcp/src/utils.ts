@@ -1,5 +1,5 @@
 import { CallToolResult } from "@modelcontextprotocol/server";
-import { KarakeepAPISchemas } from "@karakeep/sdk";
+import { KarakeepAPISchemas } from "@vaultdock/sdk";
 
 import { turndownService } from "./shared";
 

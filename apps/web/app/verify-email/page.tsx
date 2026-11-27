@@ -18,7 +18,7 @@ import { CheckCircle, Loader2, XCircle } from "lucide-react";
 import {
   isMobileAppRedirect,
   validateRedirectUrl,
-} from "@karakeep/shared/utils/redirectUrl";
+} from "@vaultdock/shared/utils/redirectUrl";
 
 export default function VerifyEmailPage() {
   const searchParams = useSearchParams();

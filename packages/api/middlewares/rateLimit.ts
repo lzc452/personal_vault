@@ -1,13 +1,13 @@
 import { createMiddleware } from "hono/factory";
 import { HTTPException } from "hono/http-exception";
 
-import type { RateLimitConfig } from "@karakeep/shared/ratelimiting";
-import serverConfig from "@karakeep/shared/config";
+import type { RateLimitConfig } from "@vaultdock/shared/ratelimiting";
+import serverConfig from "@vaultdock/shared/config";
 import {
   getRateLimitClient,
   getRateLimitIdentity,
-} from "@karakeep/shared/ratelimiting";
-import { Context } from "@karakeep/trpc";
+} from "@vaultdock/shared/ratelimiting";
+import { Context } from "@vaultdock/trpc";
 
 export function createRateLimitMiddleware(config: RateLimitConfig) {
   return createMiddleware<{

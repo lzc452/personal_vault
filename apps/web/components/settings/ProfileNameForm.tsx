@@ -18,8 +18,8 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 
-import { useUpdateUserProfile } from "@karakeep/shared-react/hooks/users";
-import { zUpdateUserProfileSchema } from "@karakeep/shared/types/users";
+import { useUpdateUserProfile } from "@vaultdock/shared-react/hooks/users";
+import { zUpdateUserProfileSchema } from "@vaultdock/shared/types/users";
 
 import { SaveBar } from "./SaveBar";
 import { SavedHint, useSavedField } from "./SavedHint";

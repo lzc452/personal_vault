@@ -36,8 +36,8 @@ import { z } from "zod";
 import {
   PASSWORD_MIN_LENGTH,
   zSignUpSchema,
-} from "@karakeep/shared/types/users";
-import { isMobileAppRedirect } from "@karakeep/shared/utils/redirectUrl";
+} from "@vaultdock/shared/types/users";
+import { isMobileAppRedirect } from "@vaultdock/shared/utils/redirectUrl";
 
 import { humanAuthErrors } from "../signin/authFormErrors";
 

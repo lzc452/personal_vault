@@ -10,7 +10,7 @@ import QueryPageState from "@/components/QueryPageState";
 import { useCommonActions, useTranslation } from "@/lib/i18n/hooks";
 import { NO_PARENT_VALUE } from "@/lib/list-parent-selection";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
 
 function stringParam(value: string | string[] | undefined) {
   return typeof value === "string" ? value : undefined;

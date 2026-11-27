@@ -1,4 +1,4 @@
-import { supportedLangs } from "@karakeep/shared/langs";
+import { supportedLangs } from "@vaultdock/shared/langs";
 
 export const fallbackLng = "en";
 export const languages = supportedLangs;

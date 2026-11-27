@@ -21,7 +21,7 @@ import { useForm } from "react-hook-form";
 import {
   PASSWORD_MIN_LENGTH,
   zChangePasswordSchema,
-} from "@karakeep/shared/types/users";
+} from "@vaultdock/shared/types/users";
 
 import { humanAuthErrors } from "../signin/authFormErrors";
 import { SavedHint, useSavedField } from "./SavedHint";

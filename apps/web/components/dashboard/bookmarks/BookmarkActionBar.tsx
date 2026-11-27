@@ -15,9 +15,9 @@ import { cn } from "@/lib/utils";
 import { Maximize2 } from "lucide-react";
 import { toast } from "sonner";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import BookmarkOptions from "./BookmarkOptions";
 import { CARD_ICON_BUTTON_CLASS, FavouritedActionIcon } from "./icons";

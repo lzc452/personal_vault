@@ -2,7 +2,7 @@
 
 import { createContext, useContext } from "react";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 import type { PreviewNavigation } from "./usePreviewNavigation";
 

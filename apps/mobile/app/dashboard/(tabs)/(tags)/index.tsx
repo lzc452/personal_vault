@@ -17,9 +17,9 @@ import { READABLE_CONTENT_MAX_WIDTH } from "@/lib/responsive";
 import { useQueryClient } from "@tanstack/react-query";
 import { Plus, Tag } from "lucide-react-native";
 
-import { usePaginatedSearchTags } from "@karakeep/shared-react/hooks/tags";
-import { useDebounce } from "@karakeep/shared-react/hooks/use-debounce";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { usePaginatedSearchTags } from "@vaultdock/shared-react/hooks/tags";
+import { useDebounce } from "@vaultdock/shared-react/hooks/use-debounce";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 interface TagItem {
   id: string;

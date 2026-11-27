@@ -28,9 +28,9 @@ import { useQuery } from "@tanstack/react-query";
 import { ALargeSmall } from "lucide-react-native";
 import { useColorScheme } from "nativewind";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { getBookmarkRefreshInterval } from "@karakeep/shared/utils/bookmarkUtils";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkRefreshInterval } from "@vaultdock/shared/utils/bookmarkUtils";
 
 function SymbolOrAa({ color }: { color: string }) {
   return Platform.OS === "ios" ? (

@@ -29,17 +29,17 @@ import {
   useAttachBookmarkAsset,
   useDetachBookmarkAsset,
   useReplaceBookmarkAsset,
-} from "@karakeep/shared-react/hooks/assets";
+} from "@vaultdock/shared-react/hooks/assets";
 import {
   BookmarkTypes,
   ZAssetType,
   ZBookmark,
-} from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
+} from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
 import {
   isAllowedToAttachAsset,
   isAllowedToDetachAsset,
-} from "@karakeep/trpc/lib/attachments";
+} from "@vaultdock/trpc/lib/attachments";
 
 import {
   DESTRUCTIVE_ICON_CONTROL_CLASS,

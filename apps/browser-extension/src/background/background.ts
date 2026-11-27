@@ -1,7 +1,7 @@
 import {
   BookmarkTypes,
   ZNewBookmarkRequest,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 import { clearBadgeStatus, getBadgeStatus } from "../utils/badgeCache";
 import {

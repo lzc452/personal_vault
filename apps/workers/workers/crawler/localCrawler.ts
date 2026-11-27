@@ -26,9 +26,9 @@ import {
   addLogFields,
   ASSET_TYPES,
   setSpanAttributes,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { tryCatch } from "@karakeep/shared/tryCatch";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
 
 import type {
   CrawlContext,

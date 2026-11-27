@@ -1,7 +1,7 @@
-import type { AssetStore } from "@karakeep/shared/assetdb";
-import serverConfig from "@karakeep/shared/config";
-import { PluginManager, PluginType } from "@karakeep/shared/plugins";
-import type { PluginProvider } from "@karakeep/shared/plugins";
+import type { AssetStore } from "@vaultdock/shared/assetdb";
+import serverConfig from "@vaultdock/shared/config";
+import { PluginManager, PluginType } from "@vaultdock/shared/plugins";
+import type { PluginProvider } from "@vaultdock/shared/plugins";
 
 export class FileSystemAssetStoreProvider implements PluginProvider<AssetStore> {
   private client: AssetStore | null = null;

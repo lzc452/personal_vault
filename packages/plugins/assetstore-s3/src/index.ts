@@ -10,9 +10,9 @@ import {
   S3Client,
 } from "@aws-sdk/client-s3";
 
-import type { AssetMetadata, AssetStore } from "@karakeep/shared/assetdb";
-import { SUPPORTED_ASSET_TYPES } from "@karakeep/shared/assetdb";
-import logger from "@karakeep/shared/logger";
+import type { AssetMetadata, AssetStore } from "@vaultdock/shared/assetdb";
+import { SUPPORTED_ASSET_TYPES } from "@vaultdock/shared/assetdb";
+import logger from "@vaultdock/shared/logger";
 
 export class S3AssetStore implements AssetStore {
   constructor(

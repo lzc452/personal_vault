@@ -1,10 +1,10 @@
 import { eq } from "drizzle-orm";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 
-import { assets, AssetTypes, subscriptions, users } from "@karakeep/db/schema";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { assets, AssetTypes, subscriptions, users } from "@vaultdock/db/schema";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { CustomTestContext } from "../testUtils";
 import {
@@ -51,8 +51,8 @@ vi.mock("stripe", () => {
 });
 
 // Mock server config with Stripe settings
-vi.mock("@karakeep/shared/config", async (original) => {
-  const mod = (await original()) as typeof import("@karakeep/shared/config");
+vi.mock("@vaultdock/shared/config", async (original) => {
+  const mod = (await original()) as typeof import("@vaultdock/shared/config");
   return {
     ...mod,
     default: {

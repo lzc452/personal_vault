@@ -2,14 +2,14 @@ import { TRPCError } from "@trpc/server";
 import { and, desc, eq } from "drizzle-orm";
 import { z } from "zod";
 
-import { SqliteError } from "@karakeep/db";
-import { apiKeys } from "@karakeep/db/schema";
-import { addLogFields, logEvent } from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
+import { SqliteError } from "@vaultdock/db";
+import { apiKeys } from "@vaultdock/db/schema";
+import { addLogFields, logEvent } from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
 import {
   API_KEY_FULL_ACCESS_SCOPE,
   zApiKeyScopesSchema,
-} from "@karakeep/shared/types/apiKeys";
+} from "@vaultdock/shared/types/apiKeys";
 
 import {
   authenticateApiKey,

@@ -25,12 +25,12 @@ import { KeyRound, Pencil, Plus, Trash2, Webhook } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 import {
   zNewWebhookSchema,
   zUpdateWebhookSchema,
   ZWebhook,
-} from "@karakeep/shared/types/webhooks";
+} from "@vaultdock/shared/types/webhooks";
 
 import ActionConfirmingDialog from "../ui/action-confirming-dialog";
 import { Button } from "../ui/button";

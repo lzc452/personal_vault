@@ -1,16 +1,16 @@
 import { eq } from "drizzle-orm";
 
-import { db } from "@karakeep/db";
-import { assets } from "@karakeep/db/schema";
+import { db } from "@vaultdock/db";
+import { assets } from "@vaultdock/db/schema";
 import {
   deleteAsset,
   getAllAssets,
   ZAdminMaintenanceTidyAssetsTask,
   ZTidyAssetsRequest,
   zTidyAssetsRequestSchema,
-} from "@karakeep/shared-server";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared-server";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob } from "@vaultdock/shared/queueing";
 
 async function handleAsset(
   asset: {

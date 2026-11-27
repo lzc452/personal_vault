@@ -15,7 +15,7 @@ import {
 import { useTranslation } from "@/lib/i18n/client";
 import { X } from "lucide-react";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
 
 import { ListNamePicker } from "./ListNamePicker";
 import {

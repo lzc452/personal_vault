@@ -1,7 +1,7 @@
 import { expect } from "playwright/test";
 import { inject } from "vitest";
 
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import { getAuthHeader } from "../../utils/api";
 import {

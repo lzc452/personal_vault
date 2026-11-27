@@ -1,4 +1,4 @@
-import { PluginManager } from "@karakeep/shared/plugins";
+import { PluginManager } from "@vaultdock/shared/plugins";
 
 const pluginLoaderStateKey = "__karakeep_plugins_loader_state__";
 
@@ -24,16 +24,16 @@ export async function loadAllPlugins() {
   pluginLoaderState.loading = (async () => {
     // Load plugins here. Order of plugin loading matter.
     // Asset store providers (order matters - last one wins)
-    await import("@karakeep/plugins/assetstore-filesystem");
-    await import("@karakeep/plugins/assetstore-s3");
+    await import("@vaultdock/plugins/assetstore-filesystem");
+    await import("@vaultdock/plugins/assetstore-s3");
     // Queue provider(s)
-    await import("@karakeep/plugins/queue-liteque");
-    await import("@karakeep/plugins/queue-restate");
-    await import("@karakeep/plugins/search-meilisearch");
-    await import("@karakeep/plugins/vectorstore-meilisearch");
+    await import("@vaultdock/plugins/queue-liteque");
+    await import("@vaultdock/plugins/queue-restate");
+    await import("@vaultdock/plugins/search-meilisearch");
+    await import("@vaultdock/plugins/vectorstore-meilisearch");
     // Rate limiters (order matters - last one wins)
-    await import("@karakeep/plugins/ratelimit-memory");
-    await import("@karakeep/plugins/ratelimit-redis");
+    await import("@vaultdock/plugins/ratelimit-memory");
+    await import("@vaultdock/plugins/ratelimit-redis");
     PluginManager.logAllPlugins();
     pluginLoaderState.loaded = true;
   })();

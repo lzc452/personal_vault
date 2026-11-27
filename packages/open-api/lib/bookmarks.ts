@@ -14,7 +14,7 @@ import {
   zNewBookmarkRequestSchema,
   zSortOrder,
   zUpdateBookmarksRequestSchema,
-} from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/bookmarks";
 
 import { AssetIdSchema } from "./assets";
 import { BearerAuth } from "./common";

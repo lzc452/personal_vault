@@ -36,7 +36,7 @@ import {
 } from "lucide-react";
 import { useTheme } from "next-themes";
 
-import { useWhoAmI } from "@karakeep/shared-react/hooks/users";
+import { useWhoAmI } from "@vaultdock/shared-react/hooks/users";
 
 import { AdminNoticeBadge } from "../../admin/AdminNotices";
 import ReportProblemDialog from "../ReportProblemDialog";

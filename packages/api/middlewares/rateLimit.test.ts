@@ -1,17 +1,17 @@
 import { Hono } from "hono";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import type { Context } from "@karakeep/trpc";
+import type { Context } from "@vaultdock/trpc";
 import type {
   RateLimitClient,
   RateLimitConfig,
-} from "@karakeep/shared/ratelimiting";
+} from "@vaultdock/shared/ratelimiting";
 
 const { getRateLimitClientMock } = vi.hoisted(() => ({
   getRateLimitClientMock: vi.fn(),
 }));
 
-vi.mock("@karakeep/shared/config", () => ({
+vi.mock("@vaultdock/shared/config", () => ({
   default: {
     rateLimiting: {
       enabled: true,
@@ -19,8 +19,8 @@ vi.mock("@karakeep/shared/config", () => ({
   },
 }));
 
-vi.mock("@karakeep/shared/ratelimiting", async (original) => ({
-  ...(await original<typeof import("@karakeep/shared/ratelimiting")>()),
+vi.mock("@vaultdock/shared/ratelimiting", async (original) => ({
+  ...(await original<typeof import("@vaultdock/shared/ratelimiting")>()),
   getRateLimitClient: getRateLimitClientMock,
 }));
 

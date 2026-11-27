@@ -1,13 +1,13 @@
-import type { DequeuedJob } from "@karakeep/shared/queueing";
+import type { DequeuedJob } from "@vaultdock/shared/queueing";
 import {
   addLogFields,
   getTracer,
   withEventLog,
   withSpan,
   EventLogType,
-} from "@karakeep/shared-server";
+} from "@vaultdock/shared-server";
 
-const tracer = getTracer("@karakeep/workers");
+const tracer = getTracer("@vaultdock/workers");
 
 type WorkerRunFn<TData, TResult = void> = (
   job: DequeuedJob<TData>,

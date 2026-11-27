@@ -31,9 +31,9 @@ import {
   rssFeedImportsTable,
   rssFeedsTable,
   tagsOnBookmarks,
-} from "@karakeep/db/schema";
-import { Matcher } from "@karakeep/shared/types/search";
-import { toAbsoluteDate } from "@karakeep/shared/utils/relativeDateUtils";
+} from "@vaultdock/db/schema";
+import { Matcher } from "@vaultdock/shared/types/search";
+import { toAbsoluteDate } from "@vaultdock/shared/utils/relativeDateUtils";
 
 import { AuthedContext } from "..";
 

@@ -3,7 +3,7 @@ import * as Clipboard from "expo-clipboard";
 import * as FileSystem from "expo-file-system/legacy";
 import * as Sharing from "expo-sharing";
 
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 import { i18n } from "@/lib/i18n";
 import { useToast } from "@/components/ui/Toast";

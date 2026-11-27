@@ -30,15 +30,15 @@ import {
   Square,
 } from "lucide-react";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useBookmarkListContext } from "@karakeep/shared-react/hooks/bookmark-list-context";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useBookmarkListContext } from "@vaultdock/shared-react/hooks/bookmark-list-context";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 import {
   getBookmarkDisplayTitle,
   isBookmarkStillTagging,
-} from "@karakeep/shared/utils/bookmarkUtils";
-import { switchCase } from "@karakeep/shared/utils/switch";
+} from "@vaultdock/shared/utils/bookmarkUtils";
+import { switchCase } from "@vaultdock/shared/utils/switch";
 
 import BookmarkActionBar, { FavouriteButton } from "./BookmarkActionBar";
 import BookmarkFavicon from "./BookmarkFavicon";

@@ -36,9 +36,9 @@ import { Plus } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { API_KEY_FULL_ACCESS_SCOPE } from "@karakeep/shared/types/apiKeys";
-import type { ZApiKeyScope } from "@karakeep/shared/types/apiKeys";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { API_KEY_FULL_ACCESS_SCOPE } from "@vaultdock/shared/types/apiKeys";
+import type { ZApiKeyScope } from "@vaultdock/shared/types/apiKeys";
 
 import ApiKeySuccess from "./ApiKeySuccess";
 import type { ScopeAccessChoice, ScopeOption } from "./apiKeyScopes";

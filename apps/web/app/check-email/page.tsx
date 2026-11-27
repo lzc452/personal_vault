@@ -15,7 +15,7 @@ import { sendVerificationEmail } from "@/lib/auth/client";
 import { useMutation } from "@tanstack/react-query";
 import { Loader2, Mail } from "lucide-react";
 
-import { validateRedirectUrl } from "@karakeep/shared/utils/redirectUrl";
+import { validateRedirectUrl } from "@vaultdock/shared/utils/redirectUrl";
 
 export default function CheckEmailPage() {
   const searchParams = useSearchParams();

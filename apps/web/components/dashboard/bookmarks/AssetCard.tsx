@@ -8,12 +8,12 @@ import { useBookmarkDisplaySettings } from "@/lib/userLocalSettings/bookmarksLay
 import { cn } from "@/lib/utils";
 import { FileText } from "lucide-react";
 
-import type { ZBookmarkTypeAsset } from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
+import type { ZBookmarkTypeAsset } from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
 import {
   getBookmarkDisplayTitle,
   getSourceUrl,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { BookmarkLayoutAdaptingCard } from "./BookmarkLayoutAdaptingCard";
 import CardImage from "./CardImage";

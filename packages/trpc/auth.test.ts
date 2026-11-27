@@ -2,8 +2,8 @@ import bcrypt from "bcryptjs";
 import { eq } from "drizzle-orm";
 import { beforeEach, describe, expect, test } from "vitest";
 
-import { accounts, users } from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
+import { accounts, users } from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
 
 import type { CustomTestContext } from "./testUtils";
 import {

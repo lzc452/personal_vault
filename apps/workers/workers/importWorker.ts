@@ -12,20 +12,20 @@ import {
 } from "drizzle-orm";
 import { Counter, Gauge, Histogram } from "prom-client";
 
-import { db } from "@karakeep/db";
+import { db } from "@vaultdock/db";
 import {
   bookmarkLinks,
   bookmarks,
   importSessions,
   importStagingBookmarks,
-} from "@karakeep/db/schema";
-import { addLogFields, withEventLog } from "@karakeep/shared-server";
-import logger, { throttledLogger } from "@karakeep/shared/logger";
+} from "@vaultdock/db/schema";
+import { addLogFields, withEventLog } from "@vaultdock/shared-server";
+import logger, { throttledLogger } from "@vaultdock/shared/logger";
 import {
   BookmarkTypes,
   MAX_BOOKMARK_TITLE_LENGTH,
-} from "@karakeep/shared/types/bookmarks";
-import { ImportSessionsService } from "@karakeep/trpc/models/importSessions.service";
+} from "@vaultdock/shared/types/bookmarks";
+import { ImportSessionsService } from "@vaultdock/trpc/models/importSessions.service";
 
 import { registry } from "../metrics";
 import { buildImpersonatingTRPCClient } from "../trpc";

@@ -20,9 +20,9 @@ import {
   UserPlus,
 } from "lucide-react-native";
 
-import { useEditBookmarkList } from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import { useEditBookmarkList } from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
 
 import { Button } from "@/components/ui/Button";
 import { GroupedSection, RowSeparator } from "@/components/ui/GroupedList";

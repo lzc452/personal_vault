@@ -1,6 +1,6 @@
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { getBookmarkTitle } from "@karakeep/shared/utils/bookmarkUtils";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { getBookmarkTitle } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { i18n } from "@/lib/i18n";
 

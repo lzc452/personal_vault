@@ -25,9 +25,9 @@ import { dataUriToBuffer } from "data-uri-to-buffer";
 import type { MimeBuffer } from "data-uri-to-buffer";
 import { and, eq, sql } from "drizzle-orm";
 
-import type { AssetMetadata, ZCrawlLinkRequest } from "@karakeep/shared-server";
-import type { ZReaderViewReason } from "@karakeep/shared/types/bookmarks";
-import { db } from "@karakeep/db";
+import type { AssetMetadata, ZCrawlLinkRequest } from "@vaultdock/shared-server";
+import type { ZReaderViewReason } from "@vaultdock/shared/types/bookmarks";
+import { db } from "@vaultdock/db";
 import {
   assets,
   AssetTypes,
@@ -35,7 +35,7 @@ import {
   bookmarkLinks,
   bookmarks,
   users,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   addLogFields,
   ASSET_TYPES,
@@ -56,9 +56,9 @@ import {
   triggerSearchReindex,
   VideoWorkerQueue,
   zCrawlLinkRequestSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
 import {
   DequeuedJob,
   DequeuedJobError,
@@ -66,11 +66,11 @@ import {
   getQueueClient,
   Queue,
   QueueRetryAfterError,
-} from "@karakeep/shared/queueing";
-import { getRateLimitClient } from "@karakeep/shared/ratelimiting";
-import { tryCatch } from "@karakeep/shared/tryCatch";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { WebhooksService } from "@karakeep/trpc/models/webhooks.service";
+} from "@vaultdock/shared/queueing";
+import { getRateLimitClient } from "@vaultdock/shared/ratelimiting";
+import { tryCatch } from "@vaultdock/shared/tryCatch";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { WebhooksService } from "@vaultdock/trpc/models/webhooks.service";
 
 import type { CrawlContext, Crawler, UrlProbeResult } from "./crawler/common";
 import type { ParseSubprocessOutput } from "./utils/parseHtmlSubprocessIpc";

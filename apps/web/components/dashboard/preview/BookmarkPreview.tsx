@@ -39,14 +39,14 @@ import {
   X,
 } from "lucide-react";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 import {
   getBookmarkDisplayTitle,
   getBookmarkRefreshInterval,
   getSourceUrl,
   isBookmarkStillCrawling,
-} from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/utils/bookmarkUtils";
 
 import SummarizeBookmarkArea from "../bookmarks/SummarizeBookmarkArea";
 import ActionBar from "./ActionBar";

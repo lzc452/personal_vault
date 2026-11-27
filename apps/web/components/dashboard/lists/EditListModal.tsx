@@ -55,12 +55,12 @@ import { z } from "zod";
 import {
   useCreateBookmarkList,
   useEditBookmarkList,
-} from "@karakeep/shared-react/hooks/lists";
-import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
+} from "@vaultdock/shared-react/hooks/lists";
+import { parseSearchQuery } from "@vaultdock/shared/searchQueryParser";
 import {
   ZBookmarkList,
   zNewBookmarkListSchema,
-} from "@karakeep/shared/types/lists";
+} from "@vaultdock/shared/types/lists";
 
 import QueryExplainerTooltip from "../search/QueryExplainerTooltip";
 import { BookmarkListSelector } from "./BookmarkListSelector";

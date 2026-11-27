@@ -1,8 +1,8 @@
 import { count, eq, sum } from "drizzle-orm";
 
-import type { DB, KarakeepDBTransaction } from "@karakeep/db";
-import { assets, bookmarks, users } from "@karakeep/db/schema";
-import { QuotaApproved } from "@karakeep/shared/storageQuota";
+import type { DB, KarakeepDBTransaction } from "@vaultdock/db";
+import { assets, bookmarks, users } from "@vaultdock/db/schema";
+import { QuotaApproved } from "@vaultdock/shared/storageQuota";
 
 export class StorageQuotaError extends Error {
   constructor(

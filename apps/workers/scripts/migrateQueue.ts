@@ -1,7 +1,7 @@
-// Must load before @karakeep/shared/config, which parses process.env at import time.
+// Must load before @vaultdock/shared/config, which parses process.env at import time.
 import "dotenv/config";
 
-import { loadAllPlugins, prepareQueue } from "@karakeep/shared-server";
+import { loadAllPlugins, prepareQueue } from "@vaultdock/shared-server";
 
 /**
  * Runs the queue provider's migrations (e.g. liteque's queue.db) without

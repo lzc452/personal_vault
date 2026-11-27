@@ -1,8 +1,8 @@
 import { eq } from "drizzle-orm";
 
-import type { KarakeepDBTransaction } from "@karakeep/db";
-import { inAppSubscriptions, subscriptions, users } from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
+import type { KarakeepDBTransaction } from "@vaultdock/db";
+import { inAppSubscriptions, subscriptions, users } from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
 
 // Statuses that keep the paid entitlements. `past_due` means a renewal charge
 // failed and Stripe is still retrying it; the user keeps the paid tier during

@@ -13,7 +13,7 @@ import { Upload, X } from "lucide-react";
 import {
   useUpdateUserAvatar,
   useWhoAmI,
-} from "@karakeep/shared-react/hooks/users";
+} from "@vaultdock/shared-react/hooks/users";
 
 import { RowIconButton } from "./RowActions";
 import { SettingsRow } from "./SettingsPage";

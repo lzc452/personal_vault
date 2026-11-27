@@ -38,7 +38,7 @@ Run Karakeep's e2e suite, which builds this image through its Compose file and
 exercises it through the real crawler:
 
 ```sh
-pnpm --filter @karakeep/e2e_tests test
+pnpm --filter @vaultdock/e2e_tests test
 ```
 
 The crawler tests cover Playwright compatibility, context creation, local-page

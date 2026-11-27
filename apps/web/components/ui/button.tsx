@@ -1,8 +1,8 @@
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
-import type { ButtonProps } from "@karakeep/shared-react/components/ui/button";
-import { Button as BaseButton } from "@karakeep/shared-react/components/ui/button";
+import type { ButtonProps } from "@vaultdock/shared-react/components/ui/button";
+import { Button as BaseButton } from "@vaultdock/shared-react/components/ui/button";
 
 import {
   Tooltip,
@@ -14,7 +14,7 @@ import {
 export {
   buttonVariants,
   type ButtonProps,
-} from "@karakeep/shared-react/components/ui/button";
+} from "@vaultdock/shared-react/components/ui/button";
 
 // Filled buttons keep their own fill while disabled, so they read as the same
 // button but unavailable. Pointer events are still off through the base class.

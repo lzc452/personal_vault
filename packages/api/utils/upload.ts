@@ -6,16 +6,16 @@ import { pipeline } from "stream/promises";
 import { fileTypeFromBlob, supportedMimeTypes } from "file-type";
 import { bodyLimit } from "hono/body-limit";
 
-import { assets, AssetTypes } from "@karakeep/db/schema";
+import { assets, AssetTypes } from "@vaultdock/db/schema";
 import {
   newAssetId,
   QuotaService,
   saveAssetFromFile,
   StorageQuotaError,
   SUPPORTED_UPLOAD_ASSET_TYPES,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import { AuthedContext } from "@karakeep/trpc";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import { AuthedContext } from "@vaultdock/trpc";
 
 const MAX_UPLOAD_SIZE_BYTES = serverConfig.maxAssetSizeMb * 1024 * 1024;
 

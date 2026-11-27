@@ -7,7 +7,7 @@ import { Text } from "@/components/ui/Text";
 import { useToast } from "@/components/ui/Toast";
 import { useTranslation } from "@/lib/i18n/hooks";
 
-import { useCreateTag } from "@karakeep/shared-react/hooks/tags";
+import { useCreateTag } from "@vaultdock/shared-react/hooks/tags";
 
 export default function NewTagPage() {
   const [name, setName] = useState("");

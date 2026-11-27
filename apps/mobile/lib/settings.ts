@@ -3,7 +3,7 @@ import * as SecureStore from "expo-secure-store";
 import { z } from "zod";
 import { create } from "zustand";
 
-import { zReaderFontFamilySchema } from "@karakeep/shared/types/users";
+import { zReaderFontFamilySchema } from "@vaultdock/shared/types/users";
 
 const SETTING_NAME = "settings";
 

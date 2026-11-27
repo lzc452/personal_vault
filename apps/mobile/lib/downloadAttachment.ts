@@ -1,11 +1,11 @@
 import * as FileSystem from "expo-file-system/legacy";
 import * as Sharing from "expo-sharing";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
 import {
   getAssetUrl,
   humanFriendlyNameForAssertType,
-} from "@karakeep/shared/utils/assetUtils";
+} from "@vaultdock/shared/utils/assetUtils";
 
 import type { Settings } from "@/lib/settings";
 import { buildApiHeaders } from "@/lib/utils";

@@ -8,29 +8,29 @@ import archiver from "archiver";
 import { and, eq, inArray } from "drizzle-orm";
 import cron from "node-cron";
 
-import type { ZBackupRequest } from "@karakeep/shared-server";
-import { db } from "@karakeep/db";
+import type { ZBackupRequest } from "@vaultdock/shared-server";
+import { db } from "@vaultdock/db";
 import {
   assets,
   AssetTypes,
   bookmarksInLists,
   users,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   addLogFields,
   BackupQueue,
   QuotaService,
   saveAssetFromFile,
-} from "@karakeep/shared-server";
+} from "@vaultdock/shared-server";
 import {
   toExportFormat,
   toExportListFormat,
-} from "@karakeep/shared/import-export";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
-import { AuthedContext } from "@karakeep/trpc";
-import { Backup } from "@karakeep/trpc/models/backups";
-import { List } from "@karakeep/trpc/models/lists";
+} from "@vaultdock/shared/import-export";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
+import { AuthedContext } from "@vaultdock/trpc";
+import { Backup } from "@vaultdock/trpc/models/backups";
+import { List } from "@vaultdock/trpc/models/lists";
 
 import { workerStatsCounter } from "../metrics";
 import { buildImpersonatingAuthedContext } from "../trpc";

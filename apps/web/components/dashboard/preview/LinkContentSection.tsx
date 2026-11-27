@@ -20,9 +20,9 @@ import {
   BookmarkTypes,
   ZBookmark,
   ZBookmarkedLink,
-} from "@karakeep/shared/types/bookmarks";
-import { READER_FONT_FAMILIES } from "@karakeep/shared/types/readers";
-import { getBookmarkDisplayTitle } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared/types/bookmarks";
+import { READER_FONT_FAMILIES } from "@vaultdock/shared/types/readers";
+import { getBookmarkDisplayTitle } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import ArticleTitleBlock, { useTitleScrolledAway } from "./ArticleTitleBlock";
 import { contentRendererRegistry } from "./content-renderers";

@@ -11,11 +11,11 @@ import {
 import {
   ReaderSettingsProvider as BaseReaderSettingsProvider,
   useReaderSettingsContext,
-} from "@karakeep/shared-react/hooks/reader-settings";
+} from "@vaultdock/shared-react/hooks/reader-settings";
 import {
   ReaderSettings,
   ReaderSettingsPartial,
-} from "@karakeep/shared/types/readers";
+} from "@vaultdock/shared/types/readers";
 
 const LOCAL_STORAGE_KEY = "karakeep-reader-settings";
 

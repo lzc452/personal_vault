@@ -1,7 +1,7 @@
 import { vi } from "vitest";
 
-import { getInMemoryDB } from "@karakeep/db/drizzle";
-import { users } from "@karakeep/db/schema";
+import { getInMemoryDB } from "@vaultdock/db/drizzle";
+import { users } from "@vaultdock/db/schema";
 
 import type { Context } from "./index";
 import { createCallerFactory } from "./index";
@@ -141,9 +141,9 @@ export async function buildTestContext(
 
 export function defaultBeforeEach(seedDB = true) {
   return async (context: object) => {
-    vi.mock("@karakeep/shared-server", async (original) => {
+    vi.mock("@vaultdock/shared-server", async (original) => {
       const mod =
-        (await original()) as typeof import("@karakeep/shared-server");
+        (await original()) as typeof import("@vaultdock/shared-server");
       return {
         ...mod,
         AdminMaintenanceQueue: {

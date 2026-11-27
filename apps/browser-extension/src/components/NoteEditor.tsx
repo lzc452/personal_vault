@@ -4,7 +4,7 @@ import { Check } from "lucide-react";
 import {
   useAutoRefreshingBookmarkQuery,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
 
 import Spinner from "../Spinner";
 import { Button } from "./ui/button";

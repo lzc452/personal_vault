@@ -9,8 +9,8 @@ import { useMediaQuery } from "@/lib/hooks/useMediaQuery";
 import { useTranslation } from "@/lib/i18n/client";
 import { useQuery } from "@tanstack/react-query";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import { BookmarkTagsEditor } from "./BookmarkTagsEditor";
 

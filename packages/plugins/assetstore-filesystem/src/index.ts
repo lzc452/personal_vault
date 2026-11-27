@@ -1,11 +1,11 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 
-import type { AssetMetadata, AssetStore } from "@karakeep/shared/assetdb";
+import type { AssetMetadata, AssetStore } from "@vaultdock/shared/assetdb";
 import {
   SUPPORTED_ASSET_TYPES,
   zAssetMetadataSchema,
-} from "@karakeep/shared/assetdb";
+} from "@vaultdock/shared/assetdb";
 
 export class LocalFileSystemAssetStore implements AssetStore {
   constructor(private readonly rootPath: string) {}

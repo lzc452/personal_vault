@@ -1,8 +1,8 @@
 import * as fs from "fs";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
-import type { AssetStore } from "@karakeep/shared/assetdb";
-import { ASSET_TYPES } from "@karakeep/shared/assetdb";
+import type { AssetStore } from "@vaultdock/shared/assetdb";
+import { ASSET_TYPES } from "@vaultdock/shared/assetdb";
 
 import {
   assertAssetExists,

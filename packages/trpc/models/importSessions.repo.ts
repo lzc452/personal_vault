@@ -1,16 +1,16 @@
 import { and, count, eq, gt, lte } from "drizzle-orm";
 import { z } from "zod";
 
-import type { DB } from "@karakeep/db";
+import type { DB } from "@vaultdock/db";
 import {
   importSessionBookmarks,
   importSessions,
   importStagingBookmarks,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   zCreateImportSessionRequestSchema,
   ZImportSession,
-} from "@karakeep/shared/types/importSessions";
+} from "@vaultdock/shared/types/importSessions";
 
 type ImportSessionRow = typeof importSessions.$inferSelect;
 type StagingBookmarkRow = typeof importStagingBookmarks.$inferSelect;

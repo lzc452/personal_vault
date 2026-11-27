@@ -1,7 +1,7 @@
 import { ActivityIndicator, View } from "react-native";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import { Button } from "@/components/ui/Button";
 import { Text } from "@/components/ui/Text";

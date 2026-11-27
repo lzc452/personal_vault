@@ -1,8 +1,8 @@
 import pLimit from "p-limit";
 
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
-import type { ZTagBasic } from "@karakeep/shared/types/tags";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
+import type { ZTagBasic } from "@vaultdock/shared/types/tags";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import { logInfo, logStep, logSuccess } from "./log";
 import { getTrpcClient, signUpUser, TrpcClient } from "./trpc";

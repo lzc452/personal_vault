@@ -14,8 +14,8 @@ import { useTranslation } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
 import { MoreHorizontal, Pencil } from "lucide-react";
 
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
 
 import BookmarkOptions from "../bookmarks/BookmarkOptions";
 import { EditBookmarkDialog } from "../bookmarks/EditBookmarkDialog";

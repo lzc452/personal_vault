@@ -6,8 +6,8 @@ import { getAPIClient } from "@/lib/trpc";
 import { Command } from "@commander-js/extra-typings";
 import chalk from "chalk";
 
-import { MAX_NUM_BOOKMARKS_PER_PAGE } from "@karakeep/shared/types/bookmarks";
-import { ZCursor } from "@karakeep/shared/types/pagination";
+import { MAX_NUM_BOOKMARKS_PER_PAGE } from "@vaultdock/shared/types/bookmarks";
+import { ZCursor } from "@vaultdock/shared/types/pagination";
 
 const OK = chalk.green("✓");
 const FAIL = chalk.red("✗");

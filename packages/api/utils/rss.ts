@@ -1,12 +1,12 @@
 import RSS from "rss";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 import {
   BookmarkTypes,
   ZPublicBookmark,
-} from "@karakeep/shared/types/bookmarks";
-import { getAssetUrl } from "@karakeep/shared/utils/assetUtils";
-import { isAllowedBookmarkUrl } from "@karakeep/shared/utils/url";
+} from "@vaultdock/shared/types/bookmarks";
+import { getAssetUrl } from "@vaultdock/shared/utils/assetUtils";
+import { isAllowedBookmarkUrl } from "@vaultdock/shared/utils/url";
 
 export function toRSS(
   params: {

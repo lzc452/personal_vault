@@ -1,8 +1,8 @@
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 
-import { addLogFields } from "@karakeep/shared-server";
-import { zAdminUserSchema } from "@karakeep/shared/types/admin";
+import { addLogFields } from "@vaultdock/shared-server";
+import { zAdminUserSchema } from "@vaultdock/shared/types/admin";
 import {
   zUpdateUserProfileSchema,
   zUpdateUserSettingsSchema,
@@ -11,7 +11,7 @@ import {
   zUserStatsResponseSchema,
   zWhoAmIResponseSchema,
   zWrappedStatsResponseSchema,
-} from "@karakeep/shared/types/users";
+} from "@vaultdock/shared/types/users";
 
 import {
   createAdminScopedProcedure,

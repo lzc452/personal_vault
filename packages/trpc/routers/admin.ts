@@ -11,7 +11,7 @@ import {
   sessions,
   subscriptions,
   users,
-} from "@karakeep/db/schema";
+} from "@vaultdock/db/schema";
 import {
   AdminMaintenanceQueue,
   AssetPreprocessingQueue,
@@ -27,11 +27,11 @@ import {
   VideoWorkerQueue,
   WebhookQueue,
   zSystemAdminMaintenanceTaskSchema,
-} from "@karakeep/shared-server";
-import serverConfig from "@karakeep/shared/config";
-import logger from "@karakeep/shared/logger";
-import { PluginManager, PluginType } from "@karakeep/shared/plugins";
-import { getSearchClient } from "@karakeep/shared/search";
+} from "@vaultdock/shared-server";
+import serverConfig from "@vaultdock/shared/config";
+import logger from "@vaultdock/shared/logger";
+import { PluginManager, PluginType } from "@vaultdock/shared/plugins";
+import { getSearchClient } from "@vaultdock/shared/search";
 import {
   resetPasswordSchema,
   updateUserSchema,
@@ -39,10 +39,10 @@ import {
   zAdminGetUserSchema,
   zAdminUserSchema,
   zAdminJobModifiedWithinSecondsSchema,
-} from "@karakeep/shared/types/admin";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import { setUrlHostnameFromResolvedAddress } from "@karakeep/shared/utils/url";
-import { getVectorStoreClient } from "@karakeep/shared/vectorStore";
+} from "@vaultdock/shared/types/admin";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import { setUrlHostnameFromResolvedAddress } from "@vaultdock/shared/utils/url";
+import { getVectorStoreClient } from "@vaultdock/shared/vectorStore";
 
 import { setUserPassword } from "../auth";
 import { createAdminScopedProcedure, router } from "../index";

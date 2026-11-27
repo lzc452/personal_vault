@@ -1,7 +1,7 @@
 import { useTranslation } from "@/lib/i18n/client";
 import { toast } from "sonner";
 
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
 
 /**
  * Archives or restores a bookmark and offers to undo it from the toast. The

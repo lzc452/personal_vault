@@ -52,11 +52,11 @@ import {
   useCreateHighlight,
   useDeleteHighlight,
   useUpdateHighlight,
-} from "@karakeep/shared-react/hooks/highlights";
-import { useReadingProgress } from "@karakeep/shared-react/hooks/reading-progress";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
-import type { ReadingPosition } from "@karakeep/shared/utils/reading-progress-dom";
+} from "@vaultdock/shared-react/hooks/highlights";
+import { useReadingProgress } from "@vaultdock/shared-react/hooks/reading-progress";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import type { ReadingPosition } from "@vaultdock/shared/utils/reading-progress-dom";
 
 import BookmarkHtmlHighlighterDom from "./BookmarkHtmlHighlighterDom";
 import { PDFViewer } from "./PDFViewer";

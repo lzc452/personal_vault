@@ -42,7 +42,7 @@ import {
   formatLineHeight,
   READER_DEFAULTS,
   READER_SETTING_CONSTRAINTS,
-} from "@karakeep/shared/types/readers";
+} from "@vaultdock/shared/types/readers";
 
 import { ICON_CONTROL_CLASS } from "./IconControl";
 

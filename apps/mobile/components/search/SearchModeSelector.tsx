@@ -14,7 +14,7 @@ import {
   TextSearch,
 } from "lucide-react-native";
 
-import type { ZBookmarkSearchMode } from "@karakeep/shared/types/bookmarks";
+import type { ZBookmarkSearchMode } from "@vaultdock/shared/types/bookmarks";
 
 const SEARCH_MODES = [
   {

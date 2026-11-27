@@ -2,7 +2,7 @@ import { Pressable, View } from "react-native";
 import { Link } from "expo-router";
 import { Text } from "@/components/ui/Text";
 
-import { ZBookmarkTags } from "@karakeep/shared/types/tags";
+import { ZBookmarkTags } from "@vaultdock/shared/types/tags";
 
 export default function TagPill({
   tag,

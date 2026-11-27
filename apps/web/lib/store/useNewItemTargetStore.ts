@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-import type { ZGetBookmarksRequest } from "@karakeep/shared/types/bookmarks";
+import type { ZGetBookmarksRequest } from "@vaultdock/shared/types/bookmarks";
 
 // The query of the bookmark grid on screen, when that grid accepts new
 // bookmarks. The header's new item button uses it so that a bookmark created

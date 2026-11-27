@@ -7,7 +7,7 @@ import { useColorScheme } from "@/lib/useColorScheme";
 
 import { Check } from "lucide-react-native";
 
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
 
 export interface ListPickerOption {
   id: string;

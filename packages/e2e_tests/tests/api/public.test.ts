@@ -1,9 +1,9 @@
 import { assert, beforeEach, describe, expect, inject, it } from "vitest";
 import { z } from "zod";
 
-import { createSignedToken } from "@karakeep/shared/signedTokens";
-import { zAssetSignedTokenSchema } from "@karakeep/shared/types/assets";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { createSignedToken } from "@vaultdock/shared/signedTokens";
+import { zAssetSignedTokenSchema } from "@vaultdock/shared/types/assets";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import { createTestUser, uploadTestAsset } from "../../utils/api";
 import { createTestPdfFile } from "../../utils/assets";

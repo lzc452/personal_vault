@@ -16,7 +16,7 @@ import { useBookmarkDisplaySettings } from "@/lib/userLocalSettings/bookmarksLay
 import { getOS } from "@/lib/utils";
 import { Plus } from "lucide-react";
 
-import { BookmarkGridContextProvider } from "@karakeep/shared-react/hooks/bookmark-grid-context";
+import { BookmarkGridContextProvider } from "@vaultdock/shared-react/hooks/bookmark-grid-context";
 
 // Where the new item card goes when it isn't shown inline in the bookmark grid
 export default function NewItemButton() {

@@ -17,8 +17,8 @@ import { useCommonActions, useTranslation } from "@/lib/i18n/hooks";
 import { READABLE_CONTENT_MAX_WIDTH } from "@/lib/responsive";
 import { useColorScheme } from "@/lib/useColorScheme";
 
-import { useUpdateBookmark } from "@karakeep/shared-react/hooks/bookmarks";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { useUpdateBookmark } from "@vaultdock/shared-react/hooks/bookmarks";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 // Shared by the view and edit states, so the text doesn't move when you tap it.
 const TEXT_PADDING = 20;

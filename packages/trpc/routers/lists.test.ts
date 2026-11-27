@@ -5,9 +5,9 @@ import { z } from "zod";
 import {
   BookmarkTypes,
   zNewBookmarkRequestSchema,
-} from "@karakeep/shared/types/bookmarks";
-import { bookmarkLists } from "@karakeep/db/schema";
-import { zNewBookmarkListSchema } from "@karakeep/shared/types/lists";
+} from "@vaultdock/shared/types/bookmarks";
+import { bookmarkLists } from "@vaultdock/db/schema";
+import { zNewBookmarkListSchema } from "@vaultdock/shared/types/lists";
 
 import type { APICallerType, CustomTestContext } from "../testUtils";
 import { defaultBeforeEach } from "../testUtils";

@@ -7,14 +7,14 @@ import { useTranslation } from "@/lib/i18n/client";
 import { useReaderSettings } from "@/lib/readerSettings";
 import { AlertTriangle, Laptop, RotateCcw } from "lucide-react";
 
-import type { ReaderSettings as ZReaderSettings } from "@karakeep/shared/types/readers";
+import type { ReaderSettings as ZReaderSettings } from "@vaultdock/shared/types/readers";
 import {
   formatFontSize,
   formatLineHeight,
   READER_DEFAULTS,
   READER_FONT_FAMILIES,
   READER_SETTING_CONSTRAINTS,
-} from "@karakeep/shared/types/readers";
+} from "@vaultdock/shared/types/readers";
 
 import { Alert, AlertDescription } from "../ui/alert";
 import { Button } from "../ui/button";

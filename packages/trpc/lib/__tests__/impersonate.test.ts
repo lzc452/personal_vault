@@ -1,9 +1,9 @@
 import { eq } from "drizzle-orm";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 
-import { users } from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+import { users } from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import type { CustomTestContext } from "../../testUtils";
 import { defaultBeforeEach } from "../../testUtils";
@@ -14,8 +14,8 @@ const { getRateLimitClientMock, checkRateLimitMock } = vi.hoisted(() => ({
   checkRateLimitMock: vi.fn(),
 }));
 
-vi.mock("@karakeep/shared/ratelimiting", async (original) => ({
-  ...(await original<typeof import("@karakeep/shared/ratelimiting")>()),
+vi.mock("@vaultdock/shared/ratelimiting", async (original) => ({
+  ...(await original<typeof import("@vaultdock/shared/ratelimiting")>()),
   getRateLimitClient: getRateLimitClientMock,
 }));
 

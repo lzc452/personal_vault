@@ -10,9 +10,9 @@ import { Alert, Platform } from "react-native";
 import {
   useDeleteBookmark,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import {
   useCommonActions,

@@ -22,9 +22,9 @@ import { MenuView } from "@react-native-menu/menu";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Ellipsis, FolderOpen, ListFilter } from "lucide-react-native";
 
-import { useDeleteBookmarkList } from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { ZBookmarkList } from "@karakeep/shared/types/lists";
+import { useDeleteBookmarkList } from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { ZBookmarkList } from "@vaultdock/shared/types/lists";
 
 export default function ListView() {
   const { slug } = useLocalSearchParams();

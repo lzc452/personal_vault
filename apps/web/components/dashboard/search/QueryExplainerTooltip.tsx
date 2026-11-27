@@ -9,8 +9,8 @@ import {
 import { useTranslation } from "@/lib/i18n/client";
 import { match } from "@/lib/utils";
 
-import { TextAndMatcher } from "@karakeep/shared/searchQueryParser";
-import { Matcher } from "@karakeep/shared/types/search";
+import { TextAndMatcher } from "@vaultdock/shared/searchQueryParser";
+import { Matcher } from "@vaultdock/shared/types/search";
 
 function MatcherComp({ matcher }: { matcher: Matcher }) {
   const { t } = useTranslation();

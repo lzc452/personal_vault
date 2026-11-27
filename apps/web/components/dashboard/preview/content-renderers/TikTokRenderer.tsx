@@ -1,6 +1,6 @@
 import { Video } from "lucide-react";
 
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
 
 import { ContentRenderer } from "./types";
 

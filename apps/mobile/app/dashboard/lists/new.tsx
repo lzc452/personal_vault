@@ -16,7 +16,7 @@ import { NO_PARENT_VALUE } from "@/lib/list-parent-selection";
 import {
   useBookmarkLists,
   useCreateBookmarkList,
-} from "@karakeep/shared-react/hooks/lists";
+} from "@vaultdock/shared-react/hooks/lists";
 
 type ListType = "manual" | "smart";
 

@@ -52,17 +52,17 @@ import {
 } from "lucide-react-native";
 import { useHeaderHeight } from "expo-router/react-navigation";
 import { useQuery } from "@tanstack/react-query";
-import { useTRPC } from "@karakeep/shared-react/trpc";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
 
 import {
   useAutoRefreshingBookmarkQuery,
   useDeleteBookmark,
   useSummarizeBookmark,
   useUpdateBookmark,
-} from "@karakeep/shared-react/hooks/bookmarks";
-import { useWhoAmI } from "@karakeep/shared-react/hooks/users";
-import { BookmarkTypes, ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { isBookmarkStillTagging } from "@karakeep/shared/utils/bookmarkUtils";
+} from "@vaultdock/shared-react/hooks/bookmarks";
+import { useWhoAmI } from "@vaultdock/shared-react/hooks/users";
+import { BookmarkTypes, ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { isBookmarkStillTagging } from "@vaultdock/shared/utils/bookmarkUtils";
 
 // Date and time in the app language, e.g. "Nov 8, 2026" and "3:04 PM".
 function formatTimestamp(date: Date) {

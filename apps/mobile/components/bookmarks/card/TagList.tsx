@@ -4,9 +4,9 @@ import { ScrollView } from "react-native-gesture-handler";
 import Svg, { Defs, LinearGradient, Rect, Stop } from "react-native-svg";
 import { useColorScheme } from "@/lib/useColorScheme";
 
-import { useWhoAmI } from "@karakeep/shared-react/hooks/users";
-import type { ZBookmark } from "@karakeep/shared/types/bookmarks";
-import { isBookmarkStillTagging } from "@karakeep/shared/utils/bookmarkUtils";
+import { useWhoAmI } from "@vaultdock/shared-react/hooks/users";
+import type { ZBookmark } from "@vaultdock/shared/types/bookmarks";
+import { isBookmarkStillTagging } from "@vaultdock/shared/utils/bookmarkUtils";
 
 import { Skeleton } from "../../ui/Skeleton";
 import TagPill from "../TagPill";

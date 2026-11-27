@@ -197,9 +197,9 @@ The tool currently tests only:
 ## Architecture
 
 This tool leverages Karakeep's shared infrastructure:
-- **API Client**: Uses `@karakeep/sdk` for type-safe API interactions with proper authentication
-- **Inference**: Reuses `@karakeep/shared/inference` for OpenAI client with structured output support
-- **Prompts**: Uses `@karakeep/shared/prompts` for consistent tagging prompt generation with token management
+- **API Client**: Uses `@vaultdock/sdk` for type-safe API interactions with proper authentication
+- **Inference**: Reuses `@vaultdock/shared/inference` for OpenAI client with structured output support
+- **Prompts**: Uses `@vaultdock/shared/prompts` for consistent tagging prompt generation with token management
 - No code duplication - all core functionality is shared with the main Karakeep application
 
 
@@ -224,7 +224,7 @@ The built binary will be in `dist/index.js`.
 - The tool is designed for manual, human-in-the-loop evaluation
 - No results are persisted - they're only displayed in console
 - Content is fetched with `includeContent=true` from Karakeep API
-- Uses Karakeep SDK (`@karakeep/sdk`) for type-safe API interactions
+- Uses Karakeep SDK (`@vaultdock/sdk`) for type-safe API interactions
 - Inference runs sequentially to keep state management simple
 - Recommended to use `pnpm run` for the best experience (uses tsx for development)
 - **Random shuffling**: For each bookmark, models are randomly assigned to "Model A" or "Model B" to eliminate position bias. The actual model names are only revealed in the final results.

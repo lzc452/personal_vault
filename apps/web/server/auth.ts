@@ -12,38 +12,38 @@ import { APIError, createAuthMiddleware, isAPIError } from "better-auth/api";
 import { genericOAuth } from "better-auth/plugins";
 import type { GenericOAuthConfig } from "better-auth/plugins";
 
-import { db } from "@karakeep/db";
+import { db } from "@vaultdock/db";
 import {
   accounts,
   sessions,
   users,
   verificationTokens,
-} from "@karakeep/db/schema";
-import serverConfig from "@karakeep/shared/config";
-import type { RateLimitConfig } from "@karakeep/shared/ratelimiting";
-import { getRateLimitClient } from "@karakeep/shared/ratelimiting";
-import { getReadOnlyModeError } from "@karakeep/shared/readOnlyMode";
+} from "@vaultdock/db/schema";
+import serverConfig from "@vaultdock/shared/config";
+import type { RateLimitConfig } from "@vaultdock/shared/ratelimiting";
+import { getRateLimitClient } from "@vaultdock/shared/ratelimiting";
+import { getReadOnlyModeError } from "@vaultdock/shared/readOnlyMode";
 import {
   PASSWORD_MAX_LENGTH,
   PASSWORD_MIN_LENGTH,
   zUserNameSchema,
-} from "@karakeep/shared/types/users";
-import { validateRedirectUrl } from "@karakeep/shared/utils/redirectUrl";
+} from "@vaultdock/shared/types/users";
+import { validateRedirectUrl } from "@vaultdock/shared/utils/redirectUrl";
 import {
   containsUnsafeUserNameMarkup,
   normalizeUserNameInput,
-} from "@karakeep/shared/utils/userName";
-import { logEvent } from "@karakeep/shared-server";
+} from "@vaultdock/shared/utils/userName";
+import { logEvent } from "@vaultdock/shared-server";
 import {
   hashPassword,
   hasPassword,
   verifyPasswordHash,
-} from "@karakeep/trpc/auth";
+} from "@vaultdock/trpc/auth";
 import {
   sendPasswordResetEmail,
   sendVerificationEmail,
-} from "@karakeep/trpc/email";
-import { verifyTurnstileToken } from "@karakeep/trpc/lib/turnstile";
+} from "@vaultdock/trpc/email";
+import { verifyTurnstileToken } from "@vaultdock/trpc/lib/turnstile";
 
 const CUSTOM_OAUTH_PROVIDER_ID = "custom";
 const DEFAULT_DISPLAY_NAME = "User";

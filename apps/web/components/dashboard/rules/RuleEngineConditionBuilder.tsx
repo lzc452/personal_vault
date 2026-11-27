@@ -32,8 +32,8 @@ import { useTranslation } from "react-i18next";
 import type {
   RuleEngineCondition,
   RuleEngineEvent,
-} from "@karakeep/shared/types/rules";
-import { zBookmarkSourceSchema } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/shared/types/rules";
+import { zBookmarkSourceSchema } from "@vaultdock/shared/types/bookmarks";
 
 import { FeedSelector } from "../feeds/FeedSelector";
 import { TagAutocomplete } from "../tags/TagAutocomplete";

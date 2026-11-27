@@ -24,7 +24,7 @@ Notes:
 ## Prerequisites
 
 - Install the CLI:
-  - NPM: `npm install -g @karakeep/cli`
+  - NPM: `npm install -g @vaultdock/cli`
   - Docker: `docker run --rm ghcr.io/karakeep-app/karakeep-cli:release --help`
 - Collect API keys and base URLs for both servers:
   - Source: `--server-addr`, `--api-key`

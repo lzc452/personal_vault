@@ -21,8 +21,8 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 
-import { useAddBookmarkToList } from "@karakeep/shared-react/hooks/lists";
-import { limitConcurrency } from "@karakeep/shared/concurrency";
+import { useAddBookmarkToList } from "@vaultdock/shared-react/hooks/lists";
+import { limitConcurrency } from "@vaultdock/shared/concurrency";
 
 import { BookmarkListSelector } from "../lists/BookmarkListSelector";
 

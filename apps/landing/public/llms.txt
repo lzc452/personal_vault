@@ -9,7 +9,7 @@ For AI agents and automation, use the tools below.
 Use the Karakeep CLI to manage bookmarks, lists, tags, and imports from the terminal.
 
 - [CLI documentation](https://docs.karakeep.com/integrations/command-line)
-- [npm package](https://www.npmjs.com/package/@karakeep/cli)
+- [npm package](https://www.npmjs.com/package/@vaultdock/cli)
 - [Source code](https://github.com/karakeep-app/karakeep/tree/main/apps/cli)
 
 ## MCP server
@@ -17,7 +17,7 @@ Use the Karakeep CLI to manage bookmarks, lists, tags, and imports from the term
 Connect Karakeep to Claude Desktop and other MCP clients.
 
 - [MCP documentation](https://docs.karakeep.com/integrations/mcp)
-- [npm package](https://www.npmjs.com/package/@karakeep/mcp)
+- [npm package](https://www.npmjs.com/package/@vaultdock/mcp)
 - [Source code](https://github.com/karakeep-app/karakeep/tree/main/apps/mcp)
 
 ## Skills
@@ -51,7 +51,7 @@ Use the authenticated HTTP API to manage bookmarks, lists, tags, highlights, ass
 
 The official TypeScript client for the Karakeep API.
 
-- [npm package](https://www.npmjs.com/package/@karakeep/sdk)
+- [npm package](https://www.npmjs.com/package/@vaultdock/sdk)
 - [Repository](https://github.com/karakeep-app/karakeep/tree/main/packages/sdk)
 
 ## Self-hosting

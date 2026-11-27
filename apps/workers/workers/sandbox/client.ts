@@ -4,7 +4,7 @@
 import { Readable } from "stream";
 import type { ReadableStream as WebReadableStream } from "stream/web";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 import { encodeRequest, SANDBOX_BASE_PATH } from "./protocol";
 

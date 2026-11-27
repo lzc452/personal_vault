@@ -16,9 +16,9 @@ import {
   bookmarks,
   sessions,
   users,
-} from "@karakeep/db/schema";
-import { QueuePriority } from "@karakeep/shared-server";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
+} from "@vaultdock/db/schema";
+import { QueuePriority } from "@vaultdock/shared-server";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
 
 import type { CustomTestContext } from "../testUtils";
 import {
@@ -43,11 +43,11 @@ const adminJobMocks = vi.hoisted(() => ({
   getVectorStoreClient: vi.fn(),
 }));
 
-vi.mock("@karakeep/shared/search", () => ({
+vi.mock("@vaultdock/shared/search", () => ({
   getSearchClient: adminJobMocks.getSearchClient,
 }));
 
-vi.mock("@karakeep/shared/vectorStore", () => ({
+vi.mock("@vaultdock/shared/vectorStore", () => ({
   getVectorStoreClient: adminJobMocks.getVectorStoreClient,
 }));
 

@@ -1,12 +1,12 @@
 // Import stats to register Prometheus metrics
-import "@karakeep/trpc/stats";
+import "@vaultdock/trpc/stats";
 
 import { prometheus } from "@hono/prometheus";
 import { Hono } from "hono";
 import { bearerAuth } from "hono/bearer-auth";
 import { register } from "prom-client";
 
-import serverConfig from "@karakeep/shared/config";
+import serverConfig from "@vaultdock/shared/config";
 
 type PrometheusHandlers = ReturnType<typeof prometheus>;
 

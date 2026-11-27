@@ -1,11 +1,11 @@
 import { TRPCError } from "@trpc/server";
 
-import type { RateLimitConfig } from "@karakeep/shared/ratelimiting";
-import serverConfig from "@karakeep/shared/config";
+import type { RateLimitConfig } from "@vaultdock/shared/ratelimiting";
+import serverConfig from "@vaultdock/shared/config";
 import {
   getRateLimitClient,
   getRateLimitIdentity,
-} from "@karakeep/shared/ratelimiting";
+} from "@vaultdock/shared/ratelimiting";
 
 /**
  * Create a tRPC middleware for rate limiting

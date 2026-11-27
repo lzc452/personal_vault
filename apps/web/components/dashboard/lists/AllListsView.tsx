@@ -25,11 +25,11 @@ import {
   Star,
 } from "lucide-react";
 
-import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import type { ZBookmarkList } from "@vaultdock/shared/types/lists";
 import {
   augmentBookmarkListsWithInitialData,
   useBookmarkLists,
-} from "@karakeep/shared-react/hooks/lists";
+} from "@vaultdock/shared-react/hooks/lists";
 
 import { CollapsibleBookmarkLists } from "./CollapsibleBookmarkLists";
 import { EditListModal } from "./EditListModal";

@@ -4,9 +4,9 @@ import {
   ZAdminMaintenanceTask,
   zAdminMaintenanceTaskSchema,
   ZAdminMaintenanceTidyAssetsTask,
-} from "@karakeep/shared-server";
-import logger from "@karakeep/shared/logger";
-import { DequeuedJob, getQueueClient } from "@karakeep/shared/queueing";
+} from "@vaultdock/shared-server";
+import logger from "@vaultdock/shared/logger";
+import { DequeuedJob, getQueueClient } from "@vaultdock/shared/queueing";
 
 import { workerStatsCounter } from "../metrics";
 import { withWorkerTracing } from "../workerTracing";

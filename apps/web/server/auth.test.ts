@@ -6,10 +6,10 @@ import { eq } from "drizzle-orm";
 import { afterEach, describe, expect, test, vi } from "vitest";
 import { z } from "zod";
 
-import type { RateLimitConfig } from "@karakeep/shared/ratelimiting";
+import type { RateLimitConfig } from "@vaultdock/shared/ratelimiting";
 
-import { getInMemoryDB } from "@karakeep/db/drizzle";
-import { accounts, sessions, users } from "@karakeep/db/schema";
+import { getInMemoryDB } from "@vaultdock/db/drizzle";
+import { accounts, sessions, users } from "@vaultdock/db/schema";
 
 const BASE_URL = "http://localhost:3000";
 
@@ -30,8 +30,8 @@ async function setup(env: Record<string, string> = {}) {
 
   const db = getInMemoryDB(true);
   const sent: SentEmail[] = [];
-  vi.doMock("@karakeep/db", () => ({ db }));
-  vi.doMock("@karakeep/trpc/email", () => ({
+  vi.doMock("@vaultdock/db", () => ({ db }));
+  vi.doMock("@vaultdock/trpc/email", () => ({
     sendVerificationEmail: async (
       email: string,
       _name: string,
@@ -105,8 +105,8 @@ function tokenFromUrl(url: string) {
 
 afterEach(() => {
   vi.unstubAllEnvs();
-  vi.doUnmock("@karakeep/db");
-  vi.doUnmock("@karakeep/trpc/email");
+  vi.doUnmock("@vaultdock/db");
+  vi.doUnmock("@vaultdock/trpc/email");
 });
 
 describe("better-auth configuration", () => {
@@ -647,9 +647,9 @@ describe("rate limiting", () => {
 
   async function setupWithRateLimits() {
     const limiter = createLimiter();
-    vi.doMock("@karakeep/shared/ratelimiting", async (importOriginal) => ({
+    vi.doMock("@vaultdock/shared/ratelimiting", async (importOriginal) => ({
       ...(await importOriginal<
-        typeof import("@karakeep/shared/ratelimiting")
+        typeof import("@vaultdock/shared/ratelimiting")
       >()),
       getRateLimitClient: async () => limiter,
     }));
@@ -657,7 +657,7 @@ describe("rate limiting", () => {
   }
 
   afterEach(() => {
-    vi.doUnmock("@karakeep/shared/ratelimiting");
+    vi.doUnmock("@vaultdock/shared/ratelimiting");
   });
 
   test("spoofed client-IP headers don't reset the login limit", async () => {

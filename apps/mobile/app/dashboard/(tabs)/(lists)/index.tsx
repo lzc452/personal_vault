@@ -29,9 +29,9 @@ import {
   Users,
 } from "lucide-react-native";
 
-import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
-import { useTRPC } from "@karakeep/shared-react/trpc";
-import { ZBookmarkListTreeNode } from "@karakeep/shared/utils/listUtils";
+import { useBookmarkLists } from "@vaultdock/shared-react/hooks/lists";
+import { useTRPC } from "@vaultdock/shared-react/trpc";
+import { ZBookmarkListTreeNode } from "@vaultdock/shared/utils/listUtils";
 
 const FAVOURITE_COLOR = "#ebb434";
 const LEVEL_INDENT = 22;

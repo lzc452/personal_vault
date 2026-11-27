@@ -8,7 +8,7 @@ const { config } = vi.hoisted(() => ({
   },
 }));
 
-vi.mock("@karakeep/shared/config", () => ({ default: config }));
+vi.mock("@vaultdock/shared/config", () => ({ default: config }));
 
 import { rejectMutationInReadOnlyMode } from "./readOnlyMode";
 

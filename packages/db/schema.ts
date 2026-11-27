@@ -12,10 +12,10 @@ import {
   unique,
 } from "drizzle-orm/sqlite-core";
 
-import type { ZApiKeyScope } from "@karakeep/shared/types/apiKeys";
-import { API_KEY_FULL_ACCESS_SCOPE } from "@karakeep/shared/types/apiKeys";
-import { BookmarkTypes } from "@karakeep/shared/types/bookmarks";
-import type { ZReaderViewReason } from "@karakeep/shared/types/bookmarks";
+import type { ZApiKeyScope } from "@vaultdock/shared/types/apiKeys";
+import { API_KEY_FULL_ACCESS_SCOPE } from "@vaultdock/shared/types/apiKeys";
+import { BookmarkTypes } from "@vaultdock/shared/types/bookmarks";
+import type { ZReaderViewReason } from "@vaultdock/shared/types/bookmarks";
 
 function createdAtField(colName = "createdAt") {
   return integer(colName, { mode: "timestamp" })
