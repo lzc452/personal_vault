@@ -175,3 +175,67 @@ apps/landing/src/content/blog/introducing-the-karakeep-blog.md -> ...-vaultdock-
 3. **环境变量改了名**：已有的部署配置（`.env`、compose、systemd）必须同步从 `KARAKEEP_*` 换成 `VAULTDOCK_*`，否则会静默用默认值。
 4. **监控指标改了名**：`karakeep_*` → `vaultdock_*`，已有 Grafana 面板/告警规则需要同步改查询。
 5. **浏览器扩展**：`addon@karakeep.app` → `addon@vaultdock.app`，扩展 ID 变化，已装用户需要重新加载；本地 `chrome.storage.sync` 里的设置不会丢（同 profile 同扩展目录）。
+
+---
+
+## 七、镜像发布与部署（2026-11-27 落地）
+
+### 7.1 镜像已发布
+
+`.github/workflows/docker.yml` 每次 push 到 main 自动构建 amd64 + arm64 并合并 manifest：
+
+| 镜像 | 说明 |
+|---|---|
+| `ghcr.io/lzc452/vaultdock:latest` | aio 镜像（web + workers + s6），**生产在用** |
+| `ghcr.io/lzc452/vaultdock-web` / `-workers` / `-cli` / `-mcp` | 拆分镜像 |
+| `ghcr.io/lzc452/vaultdock-build-cache` | BuildKit 缓存 |
+
+改动要点：
+
+- 登录改用 `github.token`（fork 没有上游的 `GHCR_GITHUB_PAT` 这个 secret，原工作流每次 18 秒就失败）
+- 去掉 `ghcr.io/hoarder-app/*` 上游别名（本仓库无推送权限，会把整个 job 拖挂）
+- 镜像 label `org.opencontainers.image.source` 指向本仓库
+- `docker-compose.yml` 保留 pull 语义，同时加 `build` 段：镜像还没发布时 `docker compose up -d --build` 直接本地构建，不用改配置
+
+> **chrome 镜像没有 `:release` tag**：`chrome.yml` 按 Chrome 版本号打 tag。服务器上继续复用官方 `karakeep-app/karakeep-chrome:release`——它只是无头浏览器，不涉及产品品牌。
+
+### 7.2 线上实例已切换
+
+`vault.appdockai.cn` 从官方 Karakeep 镜像切到 VaultDock，**数据卷未动**：
+
+| 项 | 改前 | 改后 |
+|---|---|---|
+| web 镜像 | `ghcr.nju.edu.cn/karakeep-app/karakeep:release` | `ghcr.nju.edu.cn/lzc452/vaultdock:latest` |
+| 容器名 | `karakeep-web` / `karakeep-chrome` | `vaultdock-web` / `vaultdock-chrome` |
+| `.env` | 含 `KARAKEEP_VERSION` | 该变量已删除（compose 里固定 tag） |
+| 数据卷 | `karakeep_data` | **不变**（改名会挂到空卷，等于丢数据） |
+| 部署目录 | `/opt/karakeep` | **不变**（compose project 名由目录推导，改名同样会换卷） |
+
+验证：`/api/health` → 200；`/signin` → `<title>VaultDock</title>`，页面内 VaultDock ×8、Karakeep ×0；公网 `https://vault.appdockai.cn/signin` 同样 200；书签数 62 条、归档 5 条，与切换前一致；采集器 dry-run 仍能拉到 62 条。
+
+回滚：
+
+```bash
+cd /opt/karakeep
+cp backup-20261127-153406/docker-compose.yml backup-20261127-153406/.env ./
+docker compose up -d
+```
+
+### 7.3 e2e
+
+- 三个服务（web / web-remote / sandbox）现在共用同一个镜像名，compose 只构建一次
+- 支持 `VAULTDOCK_IMAGE` 复用已发布镜像，跳过构建：
+  ```bash
+  cd packages/e2e_tests
+  VAULTDOCK_IMAGE=ghcr.io/lzc452/vaultdock:latest docker compose up -d
+  ```
+- 本机 Docker 不可用（Rancher 权限被拒），服务器能跑容器但访问不到 GitHub/npm，无法在本地或服务器构建测试栈，所以 e2e 由 GitHub Actions 的 `tests` job 执行。
+
+**e2e 首轮结果（commit `build: publish VaultDock images...`）**：32 个测试文件 31 通过，1 个失败：
+
+```
+FAIL tests/workers/assetPreprocessing.test.ts > extracts a PDF's text and screenshots its first page
+AssertionError: expected 'Karakeep asset summarization end to…' to contain 'VaultDock asset summarization end to…'
+```
+
+根因：`fixtures/test-with-text.pdf` 是二进制，被重命名脚本跳过，PDF 内嵌正文仍是 Karakeep；而测试断言已被替换成 VaultDock。**这正是"文案替换与二进制资产不同步"的典型问题**。已用最小合法 PDF 重新生成该 fixture（保持 `/Length` 与 xref 偏移正确），并用 pdfjs 验证抽取结果为 `VaultDock asset summarization end to end test document.`。
