@@ -16,16 +16,16 @@
     "lint:fix": "oxlint --ignore-path=../../.gitignore . --fix"
   },
   "dependencies": {
-    "@vaultdock/shared": "workspace:*",
     "@opentelemetry/api": "^1.9.0",
     "@paralleldrive/cuid2": "^2.2.2",
+    "@vaultdock/shared": "workspace:*",
     "better-sqlite3": "^13.0.3",
     "dotenv": "^16.4.1",
     "drizzle-orm": "^0.45.4"
   },
   "devDependencies": {
-    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@types/better-sqlite3": "^7.6.11",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "drizzle-kit": "^0.31.10",
     "rolldown": "^1.2.16",
     "tsx": "^4.23.13",

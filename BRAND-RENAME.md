@@ -1,0 +1,177 @@
+# VaultDock 品牌重命名说明（基于 karakeep main）
+
+> 生成时间：2026-11-27
+> 基线：karakeep `main`（含 v0.35.0 发布说明）
+> 目标仓库：https://github.com/lzc452/personal_vault
+> 本地副本：`D:/studyspace/KaraKeep/vaultdock`
+
+---
+
+## 一、结论速览
+
+| 项 | 结果 |
+|---|---|
+| 基线 | 官方 main 快照，**未做任何修改**，完整保留为第一个提交，便于逐行 diff |
+| 替换规模 | 1490 个文件、50 个文件/目录改名、约 5846 行变更 |
+| 包名 | 24 个工作区包 `@karakeep/*` → `@vaultdock/*`（含所有 import 与 tsconfig 映射） |
+| 环境变量 | 211 处 `KARAKEEP_*` → `VAULTDOCK_*` |
+| 镜像 | 90 处 `ghcr.io/karakeep-app/*` → `ghcr.io/lzc452/vaultdock*` |
+| 保留项 | 上游 GitHub 仓库、应用商店、官方 SaaS 域名等 12 类外部标识（见第四节） |
+| 验证 | 见第五节（依赖安装 / 类型检查 / 构建的真实输出） |
+
+---
+
+## 二、提交序列
+
+| # | 提交 | 内容 |
+|---|---|---|
+| 1 | `chore: import karakeep main as VaultDock baseline` | 原封不动的上游快照，diff 基线 |
+| 2 | `chore: enforce LF line endings across the repo` | 补 `.gitattributes`，避免 Windows checkout 出 CRLF 打坏 `.sh`/Dockerfile |
+| 3 | `refactor(brand): rename workspace packages @karakeep/* to @vaultdock/*` | 纯包作用域替换，630 个文件 |
+| 4 | `refactor(brand): rename identifiers, env vars, images, files and copy` | 标识符、环境变量、镜像、文件/目录、UI 文案 |
+| 5 | `feat(extension): require explicit confirmation before saving a bookmark` | 自带产品改动：入库前显式确认 |
+
+> 第 4 个提交同时包含了"把手动替换改错的地方纠回来"的修正（文档站身份、skills 安装命令、上游 issue 引用、真实域名还原），这些是盲目替换必然产生的副作用，处理方式见第四节。
+
+---
+
+## 三、替换范围清单
+
+### 3.1 代码与包
+
+| 类别 | 改前 | 改后 | 数量 |
+|---|---|---|---|
+| 包名/作用域 | `@karakeep/web`、`@karakeep/db` … | `@vaultdock/web`、`@vaultdock/db` … | 24 个包 / 1612 处 |
+| 全部 import | `import { db } from "@karakeep/db"` | `@vaultdock/db` | 630 文件 |
+| TS 路径映射 | `tsconfig.json` paths | 同步替换 | 全量 |
+| 导出函数 | `createKarakeepClient` | `createVaultDockClient` | SDK / e2e |
+| 组件 | `KarakeepIcon.tsx` | `VaultDockIcon.tsx` | 1 个 + 8 处 import |
+| 拖拽 MIME | `application/x-karakeep-bookmark` | `application/x-vaultdock-bookmark` | 1 |
+| 本地存储键 | `karakeep_search_history`、`karakeep-offline-library` | `vaultdock_*` | 各 1 |
+
+### 3.2 环境变量与运行时
+
+| 类别 | 改前 | 改后 |
+|---|---|---|
+| 版本/端口 | `KARAKEEP_VERSION`、`KARAKEEP_PORT`、`KARAKEEP_REMOTE_PORT` | `VAULTDOCK_*` |
+| 客户端配置 | `KARAKEEP_API_KEY`、`KARAKEEP_API_ADDR`、`KARAKEEP_SERVER_ADDR`、`KARAKEEP_ADDRESS`、`KARAKEEP_CUSTOM_HEADERS` | `VAULTDOCK_*` |
+| 容器相关 | `KARAKEEP_CHROME_IMAGE`、`KARAKEEP_CHROME_SANDBOX`、`KARAKEEP_DISABLE_PRIVILEGE_DROP` | `VAULTDOCK_*` |
+| 测试开关 | `KARAKEEP_ADHOC_USE_REAL_DB`、`KARAKEEP_CLOUD` | `VAULTDOCK_*` |
+| Prometheus 指标 | `karakeep_trpc_requests_total`、`karakeep_total_users` 等 | `vaultdock_*` |
+
+### 3.3 镜像与编排
+
+| 文件 | 改动 |
+|---|---|
+| `docker/docker-bake.hcl` | `CACHE_REPO` → `ghcr.io/lzc452/vaultdock-build-cache` |
+| `docker/docker-compose*.yml` | 镜像名、`VAULTDOCK_PORT` 插值 |
+| `kubernetes/*.yaml` | `image: ghcr.io/lzc452/vaultdock[-chrome]:release` |
+| `.github/workflows/*.yml` | 镜像 tag、仓库条件 `github.repository == 'lzc452/personal_vault'` |
+| `vaultdock-linux.sh`（原 `karakeep-linux.sh`） | 脚本内所有品牌、镜像、路径 |
+
+### 3.4 文件与目录改名（节选）
+
+```
+karakeep-linux.sh                              -> vaultdock-linux.sh
+apps/web/components/KarakeepIcon.tsx           -> VaultDockIcon.tsx
+apps/web/public/icons/karakeep-{full,text}.svg -> vaultdock-*.svg
+apps/landing/public/icons/karakeep-*.svg       -> vaultdock-*.svg
+packages/open-api/karakeep-openapi-spec.json   -> vaultdock-openapi-spec.json
+packages/sdk/src/karakeep-api.d.ts             -> vaultdock-api.d.ts
+docs/docs/04-using-karakeep/                   -> 04-using-vaultdock/
+docs/**/api/karakeep-api.info.mdx              -> vaultdock-api.info.mdx
+docs/**/08-hoarder-to-karakeep-migration.md    -> hoarder-to-vaultdock-migration.md
+apps/landing/src/content/blog/introducing-the-karakeep-blog.md -> ...-vaultdock-blog.md
+```
+
+`versioned_docs/` 下 v0.30–v0.35 六份历史文档同步改名，对应的 `versioned_sidebars/*.json` 文档 id 也一起替换，保证 Docusaurus 侧边栏不出现断链。
+
+### 3.5 界面文案与文档
+
+| 位置 | 改动 |
+|---|---|
+| Web/移动端 UI、i18n 文案 | `Karakeep` → `VaultDock` |
+| README、CONTRIBUTING、SECURITY | 产品名、路径、脚本名 |
+| `docs/` 全站（含 6 个历史版本） | 产品名、命令名、`vaultdock-linux.sh` |
+| `skills/SKILL.md`、`.agents/skills/*` | 技能描述里的产品名与命令 |
+| 扩展 `manifest.json` | `name: VaultDock`，描述改为"你的 VaultDock 实例" |
+
+---
+
+## 四、保留项：不能直接替换的外部标识
+
+| # | 标识 | 出现位置 | 保留原因 |
+|---|---|---|---|
+| 1 | `github.com/karakeep-app/karakeep`（177 处） | README、docs、ISSUE 模板、changelog、badge | 上游源码仓库，是真实存在的引用；改成 `lzc452/personal_vault` 会变成"我们自己的 issue/PR 链接"，语义错误 |
+| 2 | `raw.githubusercontent.com/karakeep-app/...`（24 处） | 文档图片、示例配置 | 同上，指向真实托管的静态资源 |
+| 3 | `karakeep.com` / `cloud.karakeep.com`（61 处） | 官网、定价页、`ServerAddressPage` 文案、`security.txt`、support 邮箱 | 上游真实运营的商业服务与邮箱；我们并不运营该域名，替换成 `vaultdock.com` 会造出不存在的地址 |
+| 4 | `docs.karakeep.com` / `docs.karakeep.app`（59 处） | 文档站 `url`、帮助链接 | 上游在线文档，内容与本仓库一致，删掉会让帮助链接 404 |
+| 5 | `try.karakeep.app` / `try.karakeep.com`（40 处） | 文档"在线体验"章节 | 上游公共 demo 环境，账号密码写在同一段落里 |
+| 6 | `chromewebstore.google.com/detail/karakeep/...`（17 处） | 安装文档 | Google 商店里上游发布的应用，我们未发布 |
+| 7 | `addons.mozilla.org/.../karakeep/`（18 处） | 安装文档 | 同上，AMO 上游条目 |
+| 8 | `apps.apple.com/.../karakeep-app/id6479258022`（34 处） | 落地页、文档 | App Store 上游应用；`karakeep-app` 是苹果侧的应用 slug，不是我们的 |
+| 9 | `clawhub.ai/karakeep/karakeep-app`、`skills.sh/karakeep-app/...`（14 处） | 落地页技能市场 | 第三方索引平台里的上游条目，改路径即 404 |
+| 10 | `forums.unraid.net`、`apps.truenas.com`、`aur.archlinux.org`（21 处） | 社区安装文档 | 第三方社区打包的上游应用页面 |
+| 11 | `img.shields.io`、`api.github.com/repos/karakeep-app/karakeep`、`star-history.com` | README 徽章 | 徽章数据源指向上游仓库；我们从上游 fork，星标/版本本就该显示上游 |
+| 12 | `api.karakeep.dev` / `status.karakeep.dev` | 状态页链接 | 上游服务状态页 |
+| 13 | `LICENSE` 全文 | 仓库根 | MIT 许可证要求保留原始版权声明，**不可改写** |
+
+> 另有 3 处"假域名"是本仓库自己的东西，已按品牌改名：`karakeep.invalid`（扩展 content-script 的哨兵 host，永远不发起真实请求）→ `vaultdock.invalid`；`karakeep.example.com`、`your-karakeep-instance.com`、`karakeep.test`、`karakeep.mydomain.com` → 对应 `vaultdock.*`。
+
+### 4.1 反向处理：被误替换后修正回来的地方
+
+全局替换会把"别人的仓库"改成"我们的仓库"，这几处已手工纠正：
+
+| 位置 | 替换结果 | 修正为 | 原因 |
+|---|---|---|---|
+| `docs/docusaurus.config.ts` | `organizationName: "vaultdock-app"` | `"lzc452"` | GitHub Pages 部署路径必须指向真实归属 |
+| 同上 | `projectName: "vaultdock"` | `"personal_vault"` | 同上 |
+| 同上 | `editUrl` → `vaultdock-app/vaultdock` | `lzc452/personal_vault/tree/main/docs/` | "编辑此页"要能打开真实文件 |
+| `docs/**/07-agentic-skills.md` 等 | `npx skills add vaultdock-app/vaultdock` | `npx skills add lzc452/personal_vault` | 该仓库不存在，命令会失败 |
+| `docker/Dockerfile:201` | `vaultdock-app/vaultdock#2758` | `karakeep-app/karakeep#2758` | 注释引用的是上游真实 issue |
+
+---
+
+## 五、验证结果
+
+> 本节内容以实际执行输出为准，见下方"实测记录"。
+
+### 5.1 静态检查
+
+| 项 | 方法 | 结果 |
+|---|---|---|
+| 包作用域残留 | `git grep "@karakeep/"` | 0 |
+| 环境变量残留 | `git grep "KARAKEEP_"` | 0 |
+| 镜像引用残留 | `git grep "ghcr.io/karakeep-app"` | 0 |
+| 文件/目录名残留 | `find . -iname "*karakeep*"` | 0（外部链接除外） |
+| 剩余 karakeep 出现位置 | 脚本分类 | 全部落在外部 URL 或保留注释内 |
+| 被 URL 保护规则误伤的标识符 | 二次扫描 | 发现 2 类共 7 处并修正（`${karakeepPort}`、`${KARAKEEP_PORT}`） |
+
+### 5.2 实测记录
+
+环境：Windows 11 + Node 22.22.2 + pnpm 11.28.9（`packageManager` 指定版本）+ npmmirror 源。
+
+| 步骤 | 命令 | 结果 |
+|---|---|---|
+| 依赖安装 | `pnpm install` | ✅ 解析 2916 个包、下载 2631 个、链接 2882 个，耗时 21m49s；`re2`/`swc`/`esbuild` 原生模块全部编译成功 |
+| 类型检查 | `pnpm typecheck`（turbo） | ✅ **22/22 任务通过**，含 web、mobile、browser-extension、workers、docs、landing |
+| 构建 | `pnpm exec turbo build` | ✅ **9/9 有产出的任务通过**，耗时 2m34s（web 的 Next 路由表、扩展的 `dist/`、文档站静态文件均生成） |
+| 运行冒烟 | `next start` + `curl /api/health` | ✅ `200 {"status":"ok","message":"Web app is working"}` |
+| 品牌落地 | `curl /signin` | ✅ `<title>VaultDock</title>`，页面内 `VaultDock` 出现 8 次、`Karakeep` 0 次 |
+| 扩展产物 | `dist/manifest.json` | ✅ `name: VaultDock`、`gecko.id: addon@vaultdock.app` |
+
+未覆盖的部分（如实说明）：
+
+- **移动端未执行 `expo export`**：`typecheck` 已通过，但打包需要 Expo/Android 工具链，本轮未验证。
+- **Docker 镜像未实际构建**：`ghcr.io/lzc452/vaultdock*` 尚未发布，`docker build` 需要数 GB 基础镜像与较长时间，本轮只验证了源码级构建。
+- **e2e 测试未跑**：需要 Docker 拉起 web + chrome + meili，与本机 Docker 环境未验证。
+
+---
+
+## 六、开发须知
+
+1. **升级上游**：本仓库是 fork，建议 `git remote add upstream https://github.com/karakeep-app/karakeep.git`，每次 merge 后重跑一次品牌替换，或维护一份替换脚本（`rename_brand.py` 可由提交历史还原）。
+2. **镜像**：`ghcr.io/lzc452/vaultdock*` 目前**并未发布**。要跑容器，要么用 `docker build -f docker/Dockerfile` 本地构建，要么把 compose 里的 `image:` 改回官方 `ghcr.io/karakeep-app/karakeep:release`（功能等价，但界面是 Karakeep 品牌）。
+3. **环境变量改了名**：已有的部署配置（`.env`、compose、systemd）必须同步从 `KARAKEEP_*` 换成 `VAULTDOCK_*`，否则会静默用默认值。
+4. **监控指标改了名**：`karakeep_*` → `vaultdock_*`，已有 Grafana 面板/告警规则需要同步改查询。
+5. **浏览器扩展**：`addon@karakeep.app` → `addon@vaultdock.app`，扩展 ID 变化，已装用户需要重新加载；本地 `chrome.storage.sync` 里的设置不会丢（同 profile 同扩展目录）。

@@ -17,11 +17,11 @@
     "@hono/prometheus": "^1.0.2",
     "@hono/trpc-server": "^0.4.2",
     "@hono/zod-validator": "^0.7.6",
+    "@trpc/server": "^11.9.0",
     "@vaultdock/db": "workspace:*",
     "@vaultdock/shared": "workspace:*",
     "@vaultdock/shared-server": "workspace:*",
     "@vaultdock/trpc": "workspace:*",
-    "@trpc/server": "^11.9.0",
     "drizzle-orm": "^0.45.4",
     "file-type": "^21.3.4",
     "hono": "^4.13.8",
@@ -30,9 +30,9 @@
     "zod": "^4.2.0"
   },
   "devDependencies": {
-    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@types/bcryptjs": "^2.4.6",
     "@types/rss": "^0.0.32",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "typescript": "^7.0.2",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "^4.1.11"

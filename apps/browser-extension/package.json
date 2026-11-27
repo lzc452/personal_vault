@@ -14,9 +14,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@vaultdock/shared": "workspace:^0.1.0",
-    "@vaultdock/shared-react": "workspace:^0.1.0",
-    "@vaultdock/trpc": "workspace:^0.1.0",
     "@radix-ui/react-dialog": "^1.1.14",
     "@radix-ui/react-popover": "^1.1.14",
     "@radix-ui/react-select": "^2.2.5",
@@ -28,6 +25,9 @@
     "@trpc/server": "^11.9.0",
     "@trpc/tanstack-react-query": "^11.9.0",
     "@uidotdev/usehooks": "^2.4.1",
+    "@vaultdock/shared": "workspace:^0.1.0",
+    "@vaultdock/shared-react": "workspace:^0.1.0",
+    "@vaultdock/trpc": "workspace:^0.1.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
     "cmdk": "^1.1.1",
@@ -43,11 +43,11 @@
   },
   "devDependencies": {
     "@crxjs/vite-plugin": "3.0.0",
-    "@vaultdock/tailwind-config": "workspace:^0.1.0",
-    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@types/chrome": "^0.0.260",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
+    "@vaultdock/tailwind-config": "workspace:^0.1.0",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@vitejs/plugin-react-swc": "^4.3.3",
     "autoprefixer": "^10.4.17",
     "postcss": "^8.5.28",

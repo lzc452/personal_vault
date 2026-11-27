@@ -13,9 +13,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@trpc/client": "^11.9.0",
     "@vaultdock/shared": "workspace:^0.1.0",
     "@vaultdock/trpc": "workspace:^0.1.0",
-    "@trpc/client": "^11.9.0",
     "p-limit": "^7.2.0",
     "superjson": "^2.2.1",
     "tinybench": "^6.0.0",

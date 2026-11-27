@@ -14,10 +14,10 @@
     "vaultdock-mcp": "dist/index.js"
   },
   "devDependencies": {
-    "@vaultdock/shared": "workspace:*",
-    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "@tsconfig/node22": "^22.0.0",
     "@types/turndown": "^5.0.5",
+    "@vaultdock/shared": "workspace:*",
+    "@vaultdock/tsconfig": "workspace:^0.1.0",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
     "vite": "^8.3.0",
@@ -40,8 +40,8 @@
     "directory": "apps/mcp"
   },
   "dependencies": {
-    "@vaultdock/sdk": "workspace:*",
     "@modelcontextprotocol/server": "^2.0.0",
+    "@vaultdock/sdk": "workspace:*",
     "turndown": "^7.2.0",
     "zod": "^4.2.0"
   }
