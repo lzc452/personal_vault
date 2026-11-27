@@ -37,6 +37,9 @@ importers:
       '@types/node':
         specifier: ^24
         version: 24.10.3
+      fontkitten:
+        specifier: 1.0.3
+        version: 1.0.3
       husky:
         specifier: ^9.0.11
         version: 9.1.7
@@ -46,6 +49,9 @@ importers:
       oxlint:
         specifier: ^1.87.0
         version: 1.87.0
+      sharp:
+        specifier: ^0.35.5
+        version: 0.35.5(@types/node@24.10.3)
       sherif:
         specifier: ^1.6.1
         version: 1.6.1
@@ -30474,7 +30480,6 @@ snapshots:
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
       '@types/node': 24.10.3
-    optional: true
 
   sharp@0.35.5(@types/node@26.6.1):
     dependencies:

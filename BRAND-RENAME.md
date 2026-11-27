@@ -241,3 +241,45 @@ docker compose up -d
 | e2e 三服务共用镜像名 | `image "docker.io/library/vaultdock-aio:e2e": already exists` | 三个服务并发构建同一个 tag | 改为每个服务独立默认 tag，`VAULTDOCK_IMAGE` 仍可统一覆盖 |
 
 > 第二个问题是我自己引入的，CI 直接拦下了——这也说明把 e2e 放进 CI 是有价值的：本地跑不了的东西，不能靠"看起来对"。
+
+---
+
+## 九、品牌视觉（Logo）替换
+
+### 9.1 源与几何
+
+新标识（圆环 + 竖针 + 红点 + 底部横条）在仓库里**没有矢量源**，只有位图。按设计稿实测比例重建为 SVG，几何写在 `scripts/brand/brand-kit.mjs`：
+
+| 元素 | viewBox 单位（1 单位 = 环外径 1/279） |
+|---|---|
+| 圆环 | 外径 279、线宽 41 |
+| 竖针 | 宽 32（环内顶 → 环心） |
+| 圆点 | φ80（环心） |
+| 横条 | 150 × 32、圆角 16、与环底间距 32 |
+| 组合稿 | 图标 80×96、文字 499×68、间距 52（从 800×760 设计稿像素实测） |
+
+配色：墨黑 `#14130F`、暖白 `#F7F6F2`、砖红 `#C8452E`。
+
+文字标用 **Inter 900** 转曲（与原稿字形最接近的一档，宽度比原稿窄约 3%，用字距补足）。
+
+### 9.2 产物与覆盖范围
+
+`node scripts/brand/build-assets.mjs` 一次写 26 个文件：
+
+| 位置 | 文件 |
+|---|---|
+| `apps/web/public/` | `favicon.svg`、`favicon.ico`（16/32/48）、`icons/vaultdock-full.svg`、`icons/vaultdock-text.svg` |
+| `apps/landing/public/` | `favicon.svg`、`favicon.ico`、`icons/logo-{full,icon,text}.svg`、`icons/vaultdock-{full,text}.svg`、`icons/{icon,apple-icon}.png` |
+| `docs/static/img/` | `logo-full.svg`、`logo-full-white.svg`、`logo.png`、`favicon.ico` |
+| `apps/browser-extension/public/` | `logo-{16,48,128}{,-darkmode}.png`、`logo-full.png`、`logo-full-white.png`、`logo.png` |
+
+`apps/web/components/VaultDockIcon.tsx` 只是 `import` 那个 SVG，**替换资源不需要改组件代码**；Fill 写在 SVG 根节点，页面上的 `fill-foreground` 类仍可覆盖。
+
+### 9.3 小尺寸例外
+
+16px 用另一套光学几何（环更细、省略竖针、圆点略放大、横条加高）：等比缩放会让四个元素糊成一团。仅 `logo-16*.png` 与 favicon 的 16px 条目使用，48/128 与网页仍用标准几何。
+
+### 9.4 已知限制
+
+- 文字标是**重建**而非原稿导出，字形与原设计存在细微差异（笔画端点、个别字母开口）。拿到官方矢量后替换 `scripts/brand/brand-kit.mjs` 的 `lockupSvg` 即可。
+- `docs/static/img/logo-full.svg` 与 landing 的版本是**写死墨色**的（这些地方不在运行时切主题）；Web 端用的那份是 `currentColor`。
