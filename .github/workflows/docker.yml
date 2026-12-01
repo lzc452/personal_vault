@@ -120,3 +120,43 @@ jobs:
               create_manifest "$tag"
             done
           fi
+
+  # 把 ghcr 上已经合并好的多架构镜像镜像一份到阿里云 ACR。
+  # 服务器在国内，直连 ghcr 不可达、公共镜像站对新层不稳定，ACR 可以走内网。
+  #
+  # 需要在仓库里配置（Settings → Secrets and variables → Actions）：
+  #   vars.ACR_REGISTRY    例：registry.cn-shenzhen.aliyuncs.com
+  #   vars.ACR_NAMESPACE   例：vaultdock
+  #   secrets.ACR_USERNAME
+  #   secrets.ACR_PASSWORD
+  # 没配时整段跳过，不会把 CI 弄红。
+  acr:
+    needs: manifest
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    if: ${{ vars.ACR_REGISTRY != '' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        image: [vaultdock, vaultdock-web, vaultdock-workers, vaultdock-cli, vaultdock-mcp]
+    steps:
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3.12.0
+
+      - name: Login to Aliyun ACR
+        uses: docker/login-action@v3.7.0
+        with:
+          registry: ${{ vars.ACR_REGISTRY }}
+          username: ${{ secrets.ACR_USERNAME }}
+          password: ${{ secrets.ACR_PASSWORD }}
+
+      - name: Copy ${{ matrix.image }} to ACR
+        env:
+          SRC: ghcr.io/lzc452/${{ matrix.image }}:latest
+          DST: ${{ vars.ACR_REGISTRY }}/${{ vars.ACR_NAMESPACE }}/${{ matrix.image }}:latest
+        run: |
+          set -euo pipefail
+          # imagetools 直接复制多架构 index，不落盘也不重新构建
+          docker buildx imagetools create -t "${DST}" "${SRC}"
+          echo "copied ${SRC} -> ${DST}"
