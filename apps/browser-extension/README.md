@@ -14,9 +14,14 @@ pnpm ext:chrome                               # 构建 + 打包
 
 ```
 apps/browser-extension/release/
-├── VaultDock-Chrome-v1.3.0/       <- 开发者模式加载这个目录
-└── VaultDock-Chrome-v1.3.0.zip    <- 拷到别的机器上用
+├── VaultDock-Chrome-v1.3.1/       <- 开发者模式加载这个目录
+└── VaultDock-Chrome-v1.3.1.zip    <- 拷到别的机器上用
+
+apps/web/public/downloads/
+└── vaultdock-extension.zip        <- 网站里的下载入口（路径固定，不带版本号）
 ```
+
+最后那个文件是 `package:chrome` 自动同步过去的：Web 端右上角菜单的「应用与扩展」直接指向它，所以**发新版本只要重跑一次打包**，菜单链接不用改。
 
 加载步骤：
 

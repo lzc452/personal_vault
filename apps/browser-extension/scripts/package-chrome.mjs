@@ -175,7 +175,21 @@ eocd.writeUInt32LE(offset, 16);
 const zip = Buffer.concat([...localChunks, ...centralChunks, eocd]);
 fs.writeFileSync(zipPath, zip);
 
-// ---------- 5. 自检：读回 zip 的 EOCD，确认条目数和偏移对得上 ----------
+// ---------- 5. 同步一份到 Web 静态目录 ----------
+// 右上角菜单的「应用与扩展」直接指向这个文件，路径固定不带版本号，
+// 每次打包覆盖，这样菜单链接不用跟着版本改。
+const webDownload = path.join(
+  APP,
+  "..",
+  "web",
+  "public",
+  "downloads",
+  "vaultdock-extension.zip",
+);
+fs.mkdirSync(path.dirname(webDownload), { recursive: true });
+fs.copyFileSync(zipPath, webDownload);
+
+// ---------- 6. 自检：读回 zip 的 EOCD，确认条目数和偏移对得上 ----------
 const written = fs.readFileSync(zipPath);
 const eocdPos = written.length - 22;
 if (written.readUInt32LE(eocdPos) !== 0x06054b50) {
@@ -195,3 +209,6 @@ console.log(
   `[ok] 压缩包: ${path.relative(process.cwd(), zipPath)} (${(zip.length / 1024 / 1024).toFixed(2)} MB, ${files.length} 个文件)`,
 );
 console.log(`[ok] 版本: ${version} | commit: ${gitSha}`);
+console.log(
+  `[ok] 已同步到 Web 静态目录: ${path.relative(process.cwd(), webDownload)}`,
+);

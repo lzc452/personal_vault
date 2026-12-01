@@ -188,11 +188,10 @@ export default function SidebarProfileOptions() {
           )}
           <Separator className="my-2" />
           <DropdownMenuItem asChild>
-            <a
-              href="https://karakeep.com/apps"
-              target="_blank"
-              rel="noreferrer"
-            >
+            {/* 指向本仓库打包好的浏览器扩展，而不是上游的应用列表页。
+                文件由 apps/browser-extension 的 package:chrome 同步到
+                public/downloads/，路径固定不带版本号。 */}
+            <a href="/downloads/vaultdock-extension.zip" download>
               <Puzzle className="size-4" />
               {t("options.apps_extensions")}
             </a>
