@@ -244,9 +244,9 @@ docker compose up -d
 
 ---
 
-## 九、品牌视觉（Logo）替换
+## 八、品牌视觉（Logo）替换
 
-### 9.1 源与几何
+### 8.1 源与几何
 
 新标识（圆环 + 竖针 + 红点 + 底部横条）在仓库里**没有矢量源**，只有位图。按设计稿实测比例重建为 SVG，几何写在 `scripts/brand/brand-kit.mjs`：
 
@@ -262,7 +262,7 @@ docker compose up -d
 
 文字标用 **Inter 900** 转曲（与原稿字形最接近的一档，宽度比原稿窄约 3%，用字距补足）。
 
-### 9.2 产物与覆盖范围
+### 8.2 产物与覆盖范围
 
 `node scripts/brand/build-assets.mjs` 一次写 26 个文件：
 
@@ -275,11 +275,152 @@ docker compose up -d
 
 `apps/web/components/VaultDockIcon.tsx` 只是 `import` 那个 SVG，**替换资源不需要改组件代码**；Fill 写在 SVG 根节点，页面上的 `fill-foreground` 类仍可覆盖。
 
-### 9.3 小尺寸例外
+### 8.3 小尺寸例外
 
 16px 用另一套光学几何（环更细、省略竖针、圆点略放大、横条加高）：等比缩放会让四个元素糊成一团。仅 `logo-16*.png` 与 favicon 的 16px 条目使用，48/128 与网页仍用标准几何。
 
-### 9.4 已知限制
+### 8.4 已知限制
 
 - 文字标是**重建**而非原稿导出，字形与原设计存在细微差异（笔画端点、个别字母开口）。拿到官方矢量后替换 `scripts/brand/brand-kit.mjs` 的 `lockupSvg` 即可。
 - `docs/static/img/logo-full.svg` 与 landing 的版本是**写死墨色**的（这些地方不在运行时切主题）；Web 端用的那份是 `currentColor`。
+
+---
+
+## 九、镜像分发与部署（阿里云 ACR，2026-12-01）
+
+### 9.1 为什么放弃 ghcr 直连
+
+服务器在 `cn-guangzhou`，实测网络情况：
+
+| 目标 | 结果 |
+|---|---|
+| `ghcr.io` | 不可达（TLS 握手超时） |
+| `ghcr.m.daocloud.io` | 可达但只放行白名单，报「这镜像不在白名单」 |
+| `ghcr.1ms.run` | 跳转到 Cloudflare 域名，服务器访问不到 |
+| `ghcr.nju.edu.cn` | 可达，但**对冷层反复超时**：`net/http: timeout awaiting response headers`，连续重试 15 次、每次卡在不同 blob 上 |
+
+镜像约 470 MB / 11 层，只要有一层拉不下来就整次失败。结论：**镜像必须推到一个国内稳定可达的私有仓库**，公共镜像站不可依赖。
+
+### 9.2 ACR 一次性配置
+
+1. **地域必须与 ECS 一致**（本次是 `cn-guangzhou`）。跨地域也能用，但走公网、慢、计流量费。
+2. 开通**个人版**，建命名空间（本次 `vaultdock`，私有）。代码源不用绑——镜像由 GitHub Actions 从外部推送。
+3. 仓库地址是**新版个人版格式**，带实例 ID：
+
+```
+公网  crpi-<实例ID>.cn-guangzhou.personal.cr.aliyuncs.com
+内网  crpi-<实例ID>-vpc.cn-guangzhou.personal.cr.aliyuncs.com   # 同地域 ECS 用这个
+```
+
+4. 设「固定密码」。**注意：新版个人版设完之后页面仍显示「设置固定密码」，不会变成「已设置」**，看起来像没生效。判断标准只有一条：
+
+```bash
+printf '%s' "$PASSWORD" | docker login <registry> -u <username> --password-stdin
+```
+
+### 9.3 GitHub 侧配置
+
+| 类型 | 名称 | 说明 |
+|---|---|---|
+| variable | `ACR_ENABLED` | 总开关，`true` 才跑 acr 任务 |
+| variable | `ACR_REGISTRY` | 公网域名（CI 在 GitHub 上跑，用公网） |
+| variable | `ACR_NAMESPACE` | `vaultdock` |
+| secret | `ACR_USERNAME` | 个人版是 `dt_<数字>` 或账号全名 |
+| secret | `ACR_PASSWORD` | 上面那个固定密码 |
+
+```bash
+gh variable set ACR_REGISTRY  --body "crpi-xxxx.cn-guangzhou.personal.cr.aliyuncs.com"
+gh variable set ACR_NAMESPACE --body "vaultdock"
+gh secret   set ACR_USERNAME  --body "dt_xxxx"
+gh secret   set ACR_PASSWORD  --body "****"
+gh variable set ACR_ENABLED   --body "true"    # 最后再开
+```
+
+`ACR_ENABLED` 是刻意加的总开关：registry 变量是显式的，如果只按它判断，凭据没配好时每次 push 都会把 acr 任务弄红。
+
+### 9.4 坑：ACR 个人版不接受 attestation 清单
+
+第一次同步 5 个镜像全部失败：
+
+```
+denied: unknown manifest class for application/vnd.oci.empty.v1+json
+```
+
+构建带 `sbom: true`（以及默认 provenance）时，镜像索引里会附加 attestation 清单，ACR 个人版不认这个 media type。
+
+定位方法（不用等 CI，10 秒就能确认）：在服务器上推一个 `scratch` 空镜像做对照——
+
+```bash
+cd /tmp && echo ok > hello
+printf 'FROM scratch\nCOPY hello /hello\n' > Dockerfile
+docker build -t <registry>/<ns>/ping:test .      # buildx：失败
+docker push <registry>/<ns>/ping:test            # denied: unknown manifest class
+DOCKER_BUILDKIT=0 docker build -t <registry>/<ns>/ping:test2 .
+docker push <registry>/<ns>/ping:test2           # 成功
+```
+
+解法：`.github/workflows/docker.yml` 的构建步骤关掉附件——
+
+```yaml
+          push: true
+          sbom: false
+          provenance: false
+```
+
+代价是 ghcr 上的镜像不再带 SBOM/来源证明。对自建自用影响很小，换来的是 ACR 能收、索引里只剩 amd64/arm64 两个平台清单。
+
+### 9.5 工作流结构
+
+```
+build (amd64 + arm64，各自 push 到 ghcr)
+  └─ manifest（把 <tag>-amd64/-arm64 合并成多架构 index）
+       └─ acr（buildx imagetools create 直接复制 index 到 ACR，不重新构建）
+```
+
+`acr` 是 matrix job，五个镜像（`vaultdock` / `-web` / `-workers` / `-cli` / `-mcp`）并行复制。
+
+### 9.6 部署脚本
+
+`scripts/deploy/deploy_image.sh <image-ref>`，服务器上执行：
+
+```bash
+bash deploy_image.sh crpi-xxxx-vpc.cn-guangzhou.personal.cr.aliyuncs.com/vaultdock/vaultdock:latest
+```
+
+脚本做的事，按顺序：
+
+| 步骤 | 内容 | 为什么 |
+|---|---|---|
+| 1 | 备份 compose 与 .env 到 `/opt/karakeep/backup-<时间戳>/` | 出问题一条命令回滚 |
+| 2 | 只替换 web 的 `image:` 行 | 用 regex 定位 vaultdock 镜像行，找不到就中止，不会误改 chrome/meili |
+| 3 | `docker pull` | 失败即停，不动线上 |
+| 4 | `docker compose up -d web` | **只重建 web**，chrome/meilisearch 不动 |
+| 5 | 轮询 `/api/health` 30 次 | 起不来直接打印回滚命令 |
+| 6 | 核验 logo `viewBox` 与扩展包可下载 | 这两项能同时反映「镜像真的换了」和「静态资源没丢」 |
+
+**两条硬约束，改脚本时别踩：**
+
+- **不要改部署目录名**（`/opt/karakeep`）和**数据卷名**（`karakeep_data`）。compose 的 project 名由目录推导，改名会挂到一个新的空卷上，等于丢数据。品牌切换时只改了容器名，目录和卷故意保留。
+- **不要用 `docker compose down`**。会连带停掉 meilisearch 与 chrome，且 `down` 默认保留卷但容易误加 `-v`。
+
+### 9.7 部署前置：ACR 登录
+
+私有仓库要先登录，凭据会持久化在 `~/.docker/config.json`（root），一次即可：
+
+```bash
+printf '%s' "$PASSWORD" | docker login <registry-vpc> -u <username> --password-stdin
+```
+
+### 9.8 部署后核验清单
+
+```bash
+curl -s http://127.0.0.1:3000/api/health                       # {"status":"ok"}
+curl -s http://127.0.0.1:3000/signin | grep -o 'viewBox="0 0 [0-9.]* [0-9.]*"'   # 0 0 2298.5 343
+curl -s -o /tmp/e.zip -w '%{http_code} %{size_download}\n' \
+  http://127.0.0.1:3000/downloads/vaultdock-extension.zip      # 200 489345
+```
+
+菜单类改动（隐藏项、下载入口）无法用 HTML 验证——都在登录态之后才渲染。实测走浏览器的可见 DOM：
+
+- `/settings` 侧栏逐项核对（RSS/规则/网络钩子应缺席，API 密钥应在场）
+- 用户菜单需先点头像触发 Radix 下拉，再读一次 DOM；「键盘快捷键」只在 `/dashboard/bookmarks` 的网格分支里出现，**必须在书签页测**才有效
