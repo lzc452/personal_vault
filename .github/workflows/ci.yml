@@ -57,6 +57,23 @@ jobs:
       - name: Format
         run: pnpm format
 
+  extension-artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Setup
+        uses: $/tooling/github/setup
+
+      # 线上「下载浏览器插件」发的是仓库里的静态 zip。改了扩展代码却忘了重新
+      # 打包时，下载到的会是旧包，肉眼很难发现，所以这里重建一遍比对指纹。
+      - name: Rebuild the extension and compare it with the committed bundle
+        run: |
+          pnpm --filter @vaultdock/browser-extension build
+          node apps/browser-extension/scripts/verify-artifact.mjs
+
   typecheck:
     runs-on: ubuntu-latest
     steps:

@@ -29,7 +29,8 @@
     "typecheck": "turbo typecheck",
     "preflight": "turbo run typecheck lint format",
     "preflight:fix": "turbo run typecheck lint:fix format:fix",
-    "ext:chrome": "pnpm --filter @vaultdock/browser-extension run build:chrome"
+    "ext:chrome": "pnpm --filter @vaultdock/browser-extension run build:chrome",
+    "ext:verify": "pnpm --filter @vaultdock/browser-extension run verify:artifact"
   },
   "devDependencies": {
     "@types/node": "^24",

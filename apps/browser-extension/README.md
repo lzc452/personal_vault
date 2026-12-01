@@ -21,7 +21,15 @@ apps/web/public/downloads/
 └── vaultdock-extension.zip        <- 网站里的下载入口（路径固定，不带版本号）
 ```
 
-最后那个文件是 `package:chrome` 自动同步过去的：Web 端右上角菜单的「应用与扩展」直接指向它，所以**发新版本只要重跑一次打包**，菜单链接不用改。
+最后两个文件是 `package:chrome` 自动同步过去的：Web 端右上角菜单的「下载浏览器插件」直接指向 `vaultdock-extension.zip`，所以**发新版本只要重跑一次打包**，菜单链接不用改。
+
+`extension-artifact.json` 是产物的指纹清单，CI 会重建一遍并比对：
+
+```bash
+pnpm ext:verify   # 提交的包和源码不一致时退出码非 0，并列出变化文件
+```
+
+改了扩展代码却忘了打包时，这个检查会把 CI 拦下来——否则线上会一直下发旧包。
 
 加载步骤：
 

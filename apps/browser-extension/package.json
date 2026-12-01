@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "package:chrome": "node scripts/package-chrome.mjs",
     "build:chrome": "tsc && vite build && node scripts/package-chrome.mjs",
-    "watch:chrome": "vite build --watch"
+    "watch:chrome": "vite build --watch",
+    "verify:artifact": "node scripts/verify-artifact.mjs"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.14",

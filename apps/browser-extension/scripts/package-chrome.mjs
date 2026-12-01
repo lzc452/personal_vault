@@ -16,6 +16,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import zlib from "node:zlib";
 
+import { hashEntries, prepareArtifact } from "./artifact.mjs";
+
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const APP = path.resolve(HERE, "..");
 const DIST = path.join(APP, "dist");
@@ -34,21 +36,7 @@ const name = `VaultDock-Chrome-v${version}`;
 const outDir = path.join(RELEASE_DIR, name);
 const zipPath = path.join(RELEASE_DIR, `${name}.zip`);
 
-// ---------- 1. 复制 dist ----------
-fs.rmSync(outDir, { recursive: true, force: true });
-fs.mkdirSync(outDir, { recursive: true });
-fs.cpSync(DIST, outDir, { recursive: true });
-
-// ---------- 2. 去掉只在 Firefox 有意义的键 ----------
-// Chrome 会报 "Unrecognized manifest key 'browser_specific_settings'" 的黄色警告，
-// 不影响加载，但开发者模式里一直挂着警告容易淹没真正的问题，这里直接删掉。
-delete manifest.browser_specific_settings;
-fs.writeFileSync(
-  path.join(outDir, "manifest.json"),
-  JSON.stringify(manifest, null, 2) + "\n",
-);
-
-// ---------- 3. 写构建信息，便于确认"我现在加载的是哪一版" ----------
+// ---------- 1. 准备产物目录（复制 + 去 Firefox 键 + 写 BUILD_INFO） ----------
 let gitSha = "unknown";
 try {
   gitSha = execFileSync("git", ["rev-parse", "--short", "HEAD"], {
@@ -59,21 +47,7 @@ try {
   /* 非 git 环境（比如从 zip 解压出来的源码）忽略 */
 }
 
-const info = [
-  `name: ${name}`,
-  `version: ${version}`,
-  `builtAt: ${new Date().toISOString()}`,
-  `git: ${gitSha}`,
-  "",
-  "defaults:",
-  "  server address : https://vault.appdockai.cn",
-  "  autoSave       : false  (打开面板只预填，必须点 Save bookmark)",
-  "  useSingleFile  : true   (客户端整页快照)",
-  "",
-  "load:",
-  "  chrome://extensions -> 打开右上角「开发者模式」-> 加载已解压的扩展程序 -> 选本目录",
-].join("\n");
-fs.writeFileSync(path.join(outDir, "BUILD_INFO.txt"), info + "\n");
+prepareArtifact({ distDir: DIST, outDir, name, version, gitSha });
 
 // ---------- 4. 生成 zip（store 模式） ----------
 const CRC_TABLE = (() => {
@@ -189,7 +163,19 @@ const webDownload = path.join(
 fs.mkdirSync(path.dirname(webDownload), { recursive: true });
 fs.copyFileSync(zipPath, webDownload);
 
-// ---------- 6. 自检：读回 zip 的 EOCD，确认条目数和偏移对得上 ----------
+// ---------- 6. 写指纹清单 ----------
+// 防呆用：CI 会重新构建一遍扩展，算出的指纹和这份 JSON 不一致就说明提交的
+// zip 已经过期（改了代码忘了打包）。
+const fingerprintPath = path.join(
+  path.dirname(webDownload),
+  "extension-artifact.json",
+);
+fs.writeFileSync(
+  fingerprintPath,
+  JSON.stringify({ version, entries: hashEntries(outDir) }, null, 2) + "\n",
+);
+
+// ---------- 7. 自检：读回 zip 的 EOCD，确认条目数和偏移对得上 ----------
 const written = fs.readFileSync(zipPath);
 const eocdPos = written.length - 22;
 if (written.readUInt32LE(eocdPos) !== 0x06054b50) {
@@ -212,3 +198,4 @@ console.log(`[ok] 版本: ${version} | commit: ${gitSha}`);
 console.log(
   `[ok] 已同步到 Web 静态目录: ${path.relative(process.cwd(), webDownload)}`,
 );
+console.log(`[ok] 指纹清单: ${path.relative(process.cwd(), fingerprintPath)}`);
