@@ -3,13 +3,20 @@ import path from "node:path";
 import { isCuid } from "@paralleldrive/cuid2";
 import bcrypt from "bcryptjs";
 import { eq } from "drizzle-orm";
-import { afterEach, describe, expect, test, vi } from "vitest";
+import { afterEach, beforeAll, describe, expect, test, vi } from "vitest";
 import { z } from "zod";
 
 import type { RateLimitConfig } from "@vaultdock/shared/ratelimiting";
 
 import { getInMemoryDB } from "@vaultdock/db/drizzle";
 import { accounts, sessions, users } from "@vaultdock/db/schema";
+
+// 这个文件里的用例普遍要做 bcrypt 校验并建临时库，CI runner 负载高时会被
+// vitest 默认的 5s 超时打穿（实测出现过 5.03s、以及 signup 用例超时各一次）。
+// 只放宽本文件的超时，不影响其它测试的严格程度。
+beforeAll(() => {
+  vi.setConfig({ testTimeout: 30_000 });
+});
 
 const BASE_URL = "http://localhost:3000";
 
@@ -694,9 +701,7 @@ describe("rate limiting", () => {
       expect((await attempt(i)).status).toBe(401);
     }
     expect((await attempt(50)).status).toBe(429);
-    // 51 次登录每次都要做一次密码校验，CI runner 负载高时会超过 vitest 默认的
-    // 5s 上限（实测 5.03s 卡线失败两次）。断言不变，只给足执行时间。
-  }, 30_000);
+  });
 
   test("limits password reset requests per email, even without an IP", async () => {
     const { call } = await setupWithRateLimits();
