@@ -694,7 +694,9 @@ describe("rate limiting", () => {
       expect((await attempt(i)).status).toBe(401);
     }
     expect((await attempt(50)).status).toBe(429);
-  });
+    // 51 次登录每次都要做一次密码校验，CI runner 负载高时会超过 vitest 默认的
+    // 5s 上限（实测 5.03s 卡线失败两次）。断言不变，只给足执行时间。
+  }, 30_000);
 
   test("limits password reset requests per email, even without an IP", async () => {
     const { call } = await setupWithRateLimits();
