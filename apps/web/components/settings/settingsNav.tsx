@@ -19,6 +19,8 @@ import {
 
 import serverConfig from "@vaultdock/shared/config";
 
+import { HIDDEN_SETTINGS_PATHS } from "@/lib/menuVisibility";
+
 import type { SectionNavGroup } from "./SectionNav";
 
 /** Where `/settings` lands when there's room for the sidebar. */
@@ -133,5 +135,13 @@ export function settingsNavGroups(t: TFunction): SectionNavGroup[] {
   ];
   // A group can be empty when the server has a feature off, such as AI
   // settings without inference configured.
-  return groups.filter((group) => group.items.length > 0);
+  // 隐藏的菜单入口在这里统一过滤：源码和路由都保留，只改可见性。
+  return groups
+    .map((group) => ({
+      ...group,
+      items: group.items.filter(
+        (item) => !HIDDEN_SETTINGS_PATHS.has(item.path),
+      ),
+    }))
+    .filter((group) => group.items.length > 0);
 }

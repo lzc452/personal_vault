@@ -15,6 +15,7 @@ import { UserAvatar } from "@/components/ui/user-avatar";
 import { useSession } from "@/lib/auth/client";
 import { useClientConfig } from "@/lib/clientConfig";
 import { useTranslation } from "@/lib/i18n/client";
+import { isProfileMenuItemVisible } from "@/lib/menuVisibility";
 import { useInBookmarkGridStore } from "@/lib/store/useInBookmarkGridStore";
 import { useKeyboardNavigationStore } from "@/lib/store/useKeyboardNavigationStore";
 import { useProblemReportStore } from "@/lib/store/useProblemReportStore";
@@ -177,7 +178,7 @@ export default function SidebarProfileOptions() {
             </Link>
           </DropdownMenuItem>
           <ThemeSelector />
-          {inBookmarkGrid && (
+          {inBookmarkGrid && isProfileMenuItemVisible("keyboard_shortcuts") && (
             <DropdownMenuItem
               onSelect={openAfterMenuCloses(() => setShortcutsDialogOpen(true))}
             >
@@ -196,26 +197,30 @@ export default function SidebarProfileOptions() {
               {t("options.apps_extensions")}
             </a>
           </DropdownMenuItem>
-          <DropdownMenuItem asChild>
-            <a
-              href="https://docs.karakeep.com"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <BookOpen className="size-4" />
-              {t("options.documentation")}
-            </a>
-          </DropdownMenuItem>
-          <DropdownMenuItem asChild>
-            <a
-              href="https://x.com/karakeep_app"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Twitter className="size-4" />
-              {t("options.follow_us_on_x")}
-            </a>
-          </DropdownMenuItem>
+          {isProfileMenuItemVisible("documentation") && (
+            <DropdownMenuItem asChild>
+              <a
+                href="https://docs.karakeep.com"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <BookOpen className="size-4" />
+                {t("options.documentation")}
+              </a>
+            </DropdownMenuItem>
+          )}
+          {isProfileMenuItemVisible("follow_us_on_x") && (
+            <DropdownMenuItem asChild>
+              <a
+                href="https://x.com/karakeep_app"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Twitter className="size-4" />
+                {t("options.follow_us_on_x")}
+              </a>
+            </DropdownMenuItem>
+          )}
           {clientConfig.problemReports.enabled && (
             <DropdownMenuItem
               onSelect={openAfterMenuCloses(() => setReportProblemOpen(true))}
