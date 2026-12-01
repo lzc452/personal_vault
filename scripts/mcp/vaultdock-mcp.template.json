@@ -1,0 +1,18 @@
+{
+  "_comment": [
+    "VaultDock MCP 服务器的通用配置片段（stdio 传输）。",
+    "把 mcpServers 这一段整体合并进你所用客户端的配置文件即可。",
+    "路径必须写成绝对路径；Windows 下 JSON 里用双反斜杠 \\\\ 或正斜杠 /。",
+    "VAULTDOCK_API_KEY 在 VaultDock 的 /settings/api-keys 生成。"
+  ],
+  "mcpServers": {
+    "vaultdock": {
+      "command": "node",
+      "args": ["D:/path/to/vaultdock/apps/mcp/dist/index.js"],
+      "env": {
+        "VAULTDOCK_API_ADDR": "https://vault.appdockai.cn",
+        "VAULTDOCK_API_KEY": "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}

@@ -30,24 +30,30 @@ VaultDock comes with a Model Context Protocol server that can allow LLMs (like c
 
 ## Usage with Claude Desktop
 
-From NPM:
+From this repository (the package is not published to npm, so `npx @vaultdock/mcp`
+does not resolve — build it once and point the client at the output):
+
+```bash
+pnpm --filter @vaultdock/mcp build   # produces apps/mcp/dist/index.js
+```
 
 ```json
 {
   "mcpServers": {
     "vaultdock": {
-      "command": "npx",
-      "args": [
-        "@vaultdock/mcp"
-      ],
+      "command": "node",
+      "args": ["/absolute/path/to/apps/mcp/dist/index.js"],
       "env": {
-        "VAULTDOCK_API_ADDR": "https://cloud.karakeep.com",
+        "VAULTDOCK_API_ADDR": "https://your-vaultdock-host",
         "VAULTDOCK_API_KEY": "<YOUR_TOKEN>"
       }
     }
   }
 }
 ```
+
+The address must be the bare host — the server appends `/api/v1` itself.
+A ready-to-edit template lives in `scripts/mcp/vaultdock-mcp.template.json`.
 
 From Docker:
 
