@@ -135,7 +135,9 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-    if: ${{ vars.ACR_REGISTRY != '' }}
+    # 总开关：四个值（registry/namespace/username/password）都配好后再把
+    # ACR_ENABLED 置为 true，避免半配置状态下把 CI 弄红。
+    if: ${{ vars.ACR_ENABLED == 'true' && vars.ACR_REGISTRY != '' }}
     strategy:
       fail-fast: false
       matrix:
