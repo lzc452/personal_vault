@@ -50,7 +50,11 @@ jobs:
           source: .
           files: docker/docker-bake.hcl
           push: true
-          sbom: true
+          # ACR 个人版不接受 attestation 清单
+          # （application/vnd.oci.empty.v1+json），带上它就推不过去。
+          # 关掉后索引里只有 amd64/arm64 两个镜像清单。
+          sbom: false
+          provenance: false
 
   manifest:
     needs: build
@@ -155,10 +159,11 @@ jobs:
 
       - name: Copy ${{ matrix.image }} to ACR
         env:
-          SRC: ghcr.io/lzc452/${{ matrix.image }}:latest
+          SRC: ghcr.io/lzc452/${{ matrix.image }}
           DST: ${{ vars.ACR_REGISTRY }}/${{ vars.ACR_NAMESPACE }}/${{ matrix.image }}:latest
         run: |
           set -euo pipefail
-          # imagetools 直接复制多架构 index，不落盘也不重新构建
-          docker buildx imagetools create -t "${DST}" "${SRC}"
-          echo "copied ${SRC} -> ${DST}"
+          # 构建已关掉 sbom/provenance，索引里只有两个平台镜像，可以直接复制
+          docker buildx imagetools create -t "${DST}" "${SRC}:latest"
+          docker buildx imagetools inspect "${DST}" | head -12
+          echo "copied ${SRC}:latest -> ${DST}"
